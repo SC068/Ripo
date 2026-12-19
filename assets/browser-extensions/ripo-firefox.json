@@ -1,0 +1,7 @@
+{
+  "id": "collector@foldera.local",
+  "version": "1.0.13",
+  "distribution": "unlisted",
+  "signing_tool": "web-ext@9.4.0",
+  "sha256": "ab97db37d7b99629834e545da085d92b794b85ac9828f7508113e74f40e61dfa"
+}

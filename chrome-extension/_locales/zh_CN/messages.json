@@ -1,0 +1,11 @@
+{
+  "extension_name": {
+    "message": "Ripo · 图片收集"
+  },
+  "extension_description": {
+    "message": "拖动网页图片到投递面板，保存到 Ripo 当前素材库，保留来源网页。"
+  },
+  "extension_action_title": {
+    "message": "Ripo 图片收集"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "extension_name": {
+    "message": "Ripo · 사진 모음"
+  },
+  "extension_description": {
+    "message": "웹 페이지 이미지를 배달 패널로 끌어 놓고 Ripo의 현재 자산 라이브러리에 저장한 다음 원본 웹 페이지를 유지합니다."
+  },
+  "extension_action_title": {
+    "message": "Ripo 사진 모음"
+  }
+}

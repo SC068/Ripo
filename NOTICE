@@ -1,0 +1,11 @@
+Ripo
+Copyright (c) 2026 SC068 and Ripo contributors (Ripo, https://github.com/SC068/Ripo)
+SPDX-License-Identifier: MIT
+
+上游项目：https://github.com/SC068/Ripo
+如需在衍生项目中标注来源，推荐使用：
+基于 SC068 的 Ripo 开源项目：https://github.com/SC068/Ripo
+
+Ripo 原创代码的许可条款见 LICENSE。第三方组件沿用各自的许可证。
+Third-party components retain their own licenses. See cpp/third_party in
+the source tree and licenses in the Windows installation.

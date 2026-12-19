@@ -1,0 +1,27 @@
+[
+  {
+    "path": "cpp/src/ai_settings.cpp",
+    "source": "API User",
+    "reason": "Provider-defined credential field name"
+  },
+  {
+    "path": "cpp/src/ai_settings.cpp",
+    "source": "API Secret",
+    "reason": "Provider-defined credential field name"
+  },
+  {
+    "path": "cpp/src/ai_tag_settings.cpp",
+    "source": "https://api.openai.com/v1",
+    "reason": "Literal service URL example; not prose"
+  },
+  {
+    "path": "cpp/src/main_window.cpp",
+    "source": "Ripo",
+    "reason": "Product name"
+  },
+  {
+    "path": "cpp/src/workspace_widgets.cpp",
+    "source": "Ripo",
+    "reason": "Product name"
+  }
+]

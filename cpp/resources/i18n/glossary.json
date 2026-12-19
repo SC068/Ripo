@@ -1,0 +1,2998 @@
+{
+  "version": 1,
+  "columns": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko",
+    "es",
+    "fr",
+    "de",
+    "ru"
+  ],
+  "terms": [
+    {
+      "source": "保存",
+      "translations": {
+        "zh-Hans": "保存",
+        "zh-Hant": "儲存",
+        "en": "Save",
+        "ja": "保存",
+        "ko": "저장",
+        "es": "Guardar",
+        "fr": "Enregistrer",
+        "de": "Speichern",
+        "ru": "Сохранить"
+      }
+    },
+    {
+      "source": "打开",
+      "translations": {
+        "zh-Hans": "打开",
+        "zh-Hant": "開啟",
+        "en": "Open",
+        "ja": "開く",
+        "ko": "열기",
+        "es": "Abrir",
+        "fr": "Ouvrir",
+        "de": "Öffnen",
+        "ru": "Открыть"
+      }
+    },
+    {
+      "source": "选择",
+      "translations": {
+        "zh-Hans": "选择",
+        "zh-Hant": "選擇",
+        "en": "Choose",
+        "ja": "選択",
+        "ko": "선택",
+        "es": "Elegir",
+        "fr": "Choisir",
+        "de": "Auswählen",
+        "ru": "Выбрать"
+      }
+    },
+    {
+      "source": "应用",
+      "translations": {
+        "zh-Hans": "应用",
+        "zh-Hant": "套用",
+        "en": "Apply",
+        "ja": "適用",
+        "ko": "적용",
+        "es": "Aplicar",
+        "fr": "Appliquer",
+        "de": "Anwenden",
+        "ru": "Применить"
+      }
+    },
+    {
+      "source": "完成",
+      "translations": {
+        "zh-Hans": "完成",
+        "zh-Hant": "完成",
+        "en": "Done",
+        "ja": "完了",
+        "ko": "완료",
+        "es": "Listo",
+        "fr": "Terminé",
+        "de": "Fertig",
+        "ru": "Готово"
+      }
+    },
+    {
+      "source": "继续",
+      "translations": {
+        "zh-Hans": "继续",
+        "zh-Hant": "繼續",
+        "en": "Continue",
+        "ja": "続行",
+        "ko": "계속",
+        "es": "Continuar",
+        "fr": "Continuer",
+        "de": "Fortfahren",
+        "ru": "Продолжить"
+      }
+    },
+    {
+      "source": "重试",
+      "translations": {
+        "zh-Hans": "重试",
+        "zh-Hant": "重試",
+        "en": "Retry",
+        "ja": "再試行",
+        "ko": "다시 시도",
+        "es": "Reintentar",
+        "fr": "Réessayer",
+        "de": "Erneut versuchen",
+        "ru": "Повторить"
+      }
+    },
+    {
+      "source": "停止",
+      "translations": {
+        "zh-Hans": "停止",
+        "zh-Hant": "停止",
+        "en": "Stop",
+        "ja": "停止",
+        "ko": "중지",
+        "es": "Detener",
+        "fr": "Arrêter",
+        "de": "Stoppen",
+        "ru": "Остановить"
+      }
+    },
+    {
+      "source": "清除",
+      "translations": {
+        "zh-Hans": "清除",
+        "zh-Hant": "清除",
+        "en": "Clear",
+        "ja": "クリア",
+        "ko": "지우기",
+        "es": "Borrar",
+        "fr": "Effacer",
+        "de": "Leeren",
+        "ru": "Очистить"
+      }
+    },
+    {
+      "source": "重置",
+      "translations": {
+        "zh-Hans": "重置",
+        "zh-Hant": "重設",
+        "en": "Reset",
+        "ja": "リセット",
+        "ko": "초기화",
+        "es": "Restablecer",
+        "fr": "Réinitialiser",
+        "de": "Zurücksetzen",
+        "ru": "Сбросить"
+      }
+    },
+    {
+      "source": "关闭",
+      "translations": {
+        "zh-Hans": "关闭",
+        "zh-Hant": "關閉",
+        "en": "Close",
+        "ja": "閉じる",
+        "ko": "닫기",
+        "es": "Cerrar",
+        "fr": "Fermer",
+        "de": "Schließen",
+        "ru": "Закрыть"
+      }
+    },
+    {
+      "source": "删除",
+      "translations": {
+        "zh-Hans": "删除",
+        "zh-Hant": "刪除",
+        "en": "Delete",
+        "ja": "削除",
+        "ko": "삭제",
+        "es": "Eliminar",
+        "fr": "Supprimer",
+        "de": "Löschen",
+        "ru": "Удалить"
+      }
+    },
+    {
+      "source": "移动",
+      "translations": {
+        "zh-Hans": "移动",
+        "zh-Hant": "移動",
+        "en": "Move",
+        "ja": "移動",
+        "ko": "이동",
+        "es": "Mover",
+        "fr": "Déplacer",
+        "de": "Verschieben",
+        "ru": "Переместить"
+      }
+    },
+    {
+      "source": "恢复",
+      "translations": {
+        "zh-Hans": "恢复",
+        "zh-Hant": "還原",
+        "en": "Restore",
+        "ja": "復元",
+        "ko": "복원",
+        "es": "Restaurar",
+        "fr": "Restaurer",
+        "de": "Wiederherstellen",
+        "ru": "Восстановить"
+      }
+    },
+    {
+      "source": "撤销",
+      "translations": {
+        "zh-Hans": "撤销",
+        "zh-Hant": "復原",
+        "en": "Undo",
+        "ja": "元に戻す",
+        "ko": "실행 취소",
+        "es": "Deshacer",
+        "fr": "Annuler",
+        "de": "Rückgängig",
+        "ru": "Отменить действие"
+      }
+    },
+    {
+      "source": "重做",
+      "translations": {
+        "zh-Hans": "重做",
+        "zh-Hant": "重做",
+        "en": "Redo",
+        "ja": "やり直す",
+        "ko": "다시 실행",
+        "es": "Rehacer",
+        "fr": "Rétablir",
+        "de": "Wiederholen",
+        "ru": "Повторить действие"
+      }
+    },
+    {
+      "source": "全选",
+      "translations": {
+        "zh-Hans": "全选",
+        "zh-Hant": "全選",
+        "en": "Select all",
+        "ja": "すべて選択",
+        "ko": "모두 선택",
+        "es": "Seleccionar todo",
+        "fr": "Tout sélectionner",
+        "de": "Alles auswählen",
+        "ru": "Выбрать всё"
+      }
+    },
+    {
+      "source": "粘贴",
+      "translations": {
+        "zh-Hans": "粘贴",
+        "zh-Hant": "貼上",
+        "en": "Paste",
+        "ja": "貼り付け",
+        "ko": "붙여넣기",
+        "es": "Pegar",
+        "fr": "Coller",
+        "de": "Einfügen",
+        "ru": "Вставить"
+      }
+    },
+    {
+      "source": "复制路径",
+      "translations": {
+        "zh-Hans": "复制路径",
+        "zh-Hant": "複製路徑",
+        "en": "Copy path",
+        "ja": "パスをコピー",
+        "ko": "경로 복사",
+        "es": "Copiar ruta",
+        "fr": "Copier le chemin",
+        "de": "Pfad kopieren",
+        "ru": "Копировать путь"
+      }
+    },
+    {
+      "source": "复制文件",
+      "translations": {
+        "zh-Hans": "复制文件",
+        "zh-Hant": "複製檔案",
+        "en": "Copy files",
+        "ja": "ファイルをコピー",
+        "ko": "파일 복사",
+        "es": "Copiar archivos",
+        "fr": "Copier les fichiers",
+        "de": "Dateien kopieren",
+        "ru": "Копировать файлы"
+      }
+    },
+    {
+      "source": "导出…",
+      "translations": {
+        "zh-Hans": "导出…",
+        "zh-Hant": "匯出…",
+        "en": "Export…",
+        "ja": "エクスポート…",
+        "ko": "내보내기…",
+        "es": "Exportar…",
+        "fr": "Exporter…",
+        "de": "Exportieren…",
+        "ru": "Экспорт…"
+      }
+    },
+    {
+      "source": "重命名",
+      "translations": {
+        "zh-Hans": "重命名",
+        "zh-Hant": "重新命名",
+        "en": "Rename",
+        "ja": "名前を変更",
+        "ko": "이름 바꾸기",
+        "es": "Cambiar nombre",
+        "fr": "Renommer",
+        "de": "Umbenennen",
+        "ru": "Переименовать"
+      }
+    },
+    {
+      "source": "设置",
+      "translations": {
+        "zh-Hans": "设置",
+        "zh-Hant": "設定",
+        "en": "Settings",
+        "ja": "設定",
+        "ko": "설정",
+        "es": "Configuración",
+        "fr": "Paramètres",
+        "de": "Einstellungen",
+        "ru": "Настройки"
+      }
+    },
+    {
+      "source": "设置 · Ripo",
+      "translations": {
+        "zh-Hans": "设置 · Ripo",
+        "zh-Hant": "設定 · Ripo",
+        "en": "Settings · Ripo",
+        "ja": "設定 · Ripo",
+        "ko": "설정 · Ripo",
+        "es": "Configuración · Ripo",
+        "fr": "Paramètres · Ripo",
+        "de": "Einstellungen · Ripo",
+        "ru": "Настройки · Ripo"
+      }
+    },
+    {
+      "source": "设置分类",
+      "translations": {
+        "zh-Hans": "设置分类",
+        "zh-Hant": "設定分類",
+        "en": "Settings categories",
+        "ja": "設定カテゴリー",
+        "ko": "설정 항목",
+        "es": "Categorías de configuración",
+        "fr": "Catégories des paramètres",
+        "de": "Einstellungskategorien",
+        "ru": "Разделы настроек"
+      }
+    },
+    {
+      "source": "常规",
+      "translations": {
+        "zh-Hans": "常规",
+        "zh-Hant": "一般",
+        "en": "General",
+        "ja": "一般",
+        "ko": "일반",
+        "es": "General",
+        "fr": "Général",
+        "de": "Allgemein",
+        "ru": "Общие"
+      }
+    },
+    {
+      "source": "语言",
+      "translations": {
+        "zh-Hans": "语言",
+        "zh-Hant": "語言",
+        "en": "Language",
+        "ja": "言語",
+        "ko": "언어",
+        "es": "Idioma",
+        "fr": "Langue",
+        "de": "Sprache",
+        "ru": "Язык"
+      }
+    },
+    {
+      "source": "外观",
+      "translations": {
+        "zh-Hans": "外观",
+        "zh-Hant": "外觀",
+        "en": "Appearance",
+        "ja": "外観",
+        "ko": "모양",
+        "es": "Apariencia",
+        "fr": "Apparence",
+        "de": "Darstellung",
+        "ru": "Оформление"
+      }
+    },
+    {
+      "source": "深色",
+      "translations": {
+        "zh-Hans": "深色",
+        "zh-Hant": "深色",
+        "en": "Dark",
+        "ja": "ダーク",
+        "ko": "어둡게",
+        "es": "Oscuro",
+        "fr": "Sombre",
+        "de": "Dunkel",
+        "ru": "Тёмная"
+      }
+    },
+    {
+      "source": "浅色",
+      "translations": {
+        "zh-Hans": "浅色",
+        "zh-Hant": "淺色",
+        "en": "Light",
+        "ja": "ライト",
+        "ko": "밝게",
+        "es": "Claro",
+        "fr": "Clair",
+        "de": "Hell",
+        "ru": "Светлая"
+      }
+    },
+    {
+      "source": "帮助",
+      "translations": {
+        "zh-Hans": "帮助",
+        "zh-Hant": "說明",
+        "en": "Help",
+        "ja": "ヘルプ",
+        "ko": "도움말",
+        "es": "Ayuda",
+        "fr": "Aide",
+        "de": "Hilfe",
+        "ru": "Справка"
+      }
+    },
+    {
+      "source": "文件",
+      "translations": {
+        "zh-Hans": "文件",
+        "zh-Hant": "檔案",
+        "en": "File",
+        "ja": "ファイル",
+        "ko": "파일",
+        "es": "Archivo",
+        "fr": "Fichier",
+        "de": "Datei",
+        "ru": "Файл"
+      }
+    },
+    {
+      "source": "编辑",
+      "translations": {
+        "zh-Hans": "编辑",
+        "zh-Hant": "編輯",
+        "en": "Edit",
+        "ja": "編集",
+        "ko": "편집",
+        "es": "Editar",
+        "fr": "Modifier",
+        "de": "Bearbeiten",
+        "ru": "Правка"
+      }
+    },
+    {
+      "source": "视图",
+      "translations": {
+        "zh-Hans": "视图",
+        "zh-Hant": "檢視",
+        "en": "View",
+        "ja": "表示",
+        "ko": "보기",
+        "es": "Ver",
+        "fr": "Affichage",
+        "de": "Ansicht",
+        "ru": "Вид"
+      }
+    },
+    {
+      "source": "素材库",
+      "translations": {
+        "zh-Hans": "素材库",
+        "zh-Hant": "素材庫",
+        "en": "Library",
+        "ja": "ライブラリ",
+        "ko": "라이브러리",
+        "es": "Biblioteca",
+        "fr": "Bibliothèque",
+        "de": "Bibliothek",
+        "ru": "Библиотека"
+      }
+    },
+    {
+      "source": "文件夹",
+      "translations": {
+        "zh-Hans": "文件夹",
+        "zh-Hant": "資料夾",
+        "en": "Folder",
+        "ja": "フォルダー",
+        "ko": "폴더",
+        "es": "Carpeta",
+        "fr": "Dossier",
+        "de": "Ordner",
+        "ru": "Папка"
+      }
+    },
+    {
+      "source": "根目录",
+      "translations": {
+        "zh-Hans": "根目录",
+        "zh-Hant": "根目錄",
+        "en": "Root folder",
+        "ja": "ルートフォルダー",
+        "ko": "루트 폴더",
+        "es": "Carpeta raíz",
+        "fr": "Dossier racine",
+        "de": "Stammordner",
+        "ru": "Корневая папка"
+      }
+    },
+    {
+      "source": "主文件夹",
+      "translations": {
+        "zh-Hans": "主文件夹",
+        "zh-Hant": "個人資料夾",
+        "en": "Home folder",
+        "ja": "ホームフォルダー",
+        "ko": "홈 폴더",
+        "es": "Carpeta personal",
+        "fr": "Dossier personnel",
+        "de": "Persönlicher Ordner",
+        "ru": "Домашняя папка"
+      }
+    },
+    {
+      "source": "此电脑",
+      "translations": {
+        "zh-Hans": "此电脑",
+        "zh-Hant": "本機",
+        "en": "This PC",
+        "ja": "PC",
+        "ko": "내 PC",
+        "es": "Este equipo",
+        "fr": "Ce PC",
+        "de": "Dieser PC",
+        "ru": "Этот компьютер"
+      }
+    },
+    {
+      "source": "桌面",
+      "translations": {
+        "zh-Hans": "桌面",
+        "zh-Hant": "桌面",
+        "en": "Desktop",
+        "ja": "デスクトップ",
+        "ko": "바탕 화면",
+        "es": "Escritorio",
+        "fr": "Bureau",
+        "de": "Desktop",
+        "ru": "Рабочий стол"
+      }
+    },
+    {
+      "source": "下载",
+      "translations": {
+        "zh-Hans": "下载",
+        "zh-Hant": "下載",
+        "en": "Downloads",
+        "ja": "ダウンロード",
+        "ko": "다운로드",
+        "es": "Descargas",
+        "fr": "Téléchargements",
+        "de": "Downloads",
+        "ru": "Загрузки"
+      }
+    },
+    {
+      "source": "文档",
+      "translations": {
+        "zh-Hans": "文档",
+        "zh-Hant": "文件",
+        "en": "Documents",
+        "ja": "ドキュメント",
+        "ko": "문서",
+        "es": "Documentos",
+        "fr": "Documents",
+        "de": "Dokumente",
+        "ru": "Документы"
+      }
+    },
+    {
+      "source": "图片",
+      "translations": {
+        "zh-Hans": "图片",
+        "zh-Hant": "圖片",
+        "en": "Pictures",
+        "ja": "ピクチャ",
+        "ko": "사진",
+        "es": "Imágenes",
+        "fr": "Images",
+        "de": "Bilder",
+        "ru": "Изображения"
+      }
+    },
+    {
+      "source": "音乐",
+      "translations": {
+        "zh-Hans": "音乐",
+        "zh-Hant": "音樂",
+        "en": "Music",
+        "ja": "ミュージック",
+        "ko": "음악",
+        "es": "Música",
+        "fr": "Musique",
+        "de": "Musik",
+        "ru": "Музыка"
+      }
+    },
+    {
+      "source": "视频",
+      "translations": {
+        "zh-Hans": "视频",
+        "zh-Hant": "影片",
+        "en": "Videos",
+        "ja": "ビデオ",
+        "ko": "동영상",
+        "es": "Vídeos",
+        "fr": "Vidéos",
+        "de": "Videos",
+        "ru": "Видео"
+      }
+    },
+    {
+      "source": "全部素材",
+      "translations": {
+        "zh-Hans": "全部素材",
+        "zh-Hant": "全部素材",
+        "en": "All assets",
+        "ja": "すべての素材",
+        "ko": "모든 소재",
+        "es": "Todos los recursos",
+        "fr": "Toutes les ressources",
+        "de": "Alle Medien",
+        "ru": "Все материалы"
+      }
+    },
+    {
+      "source": "未打标签",
+      "translations": {
+        "zh-Hans": "未打标签",
+        "zh-Hant": "未加標籤",
+        "en": "Untagged",
+        "ja": "タグなし",
+        "ko": "태그 없음",
+        "es": "Sin etiquetas",
+        "fr": "Sans étiquette",
+        "de": "Ohne Tags",
+        "ru": "Без тегов"
+      }
+    },
+    {
+      "source": "回收站",
+      "translations": {
+        "zh-Hans": "回收站",
+        "zh-Hant": "回收桶",
+        "en": "Trash",
+        "ja": "ごみ箱",
+        "ko": "휴지통",
+        "es": "Papelera",
+        "fr": "Corbeille",
+        "de": "Papierkorb",
+        "ru": "Корзина"
+      }
+    },
+    {
+      "source": "智能文件夹",
+      "translations": {
+        "zh-Hans": "智能文件夹",
+        "zh-Hant": "智慧型資料夾",
+        "en": "Smart folders",
+        "ja": "スマートフォルダー",
+        "ko": "스마트 폴더",
+        "es": "Carpetas inteligentes",
+        "fr": "Dossiers intelligents",
+        "de": "Intelligente Ordner",
+        "ru": "Умные папки"
+      }
+    },
+    {
+      "source": "最近添加",
+      "translations": {
+        "zh-Hans": "最近添加",
+        "zh-Hant": "最近新增",
+        "en": "Recently added",
+        "ja": "最近追加した素材",
+        "ko": "최근 추가",
+        "es": "Añadidos recientemente",
+        "fr": "Ajouts récents",
+        "de": "Zuletzt hinzugefügt",
+        "ru": "Недавно добавленные"
+      }
+    },
+    {
+      "source": "最近使用",
+      "translations": {
+        "zh-Hans": "最近使用",
+        "zh-Hant": "最近使用",
+        "en": "Recently used",
+        "ja": "最近使用した素材",
+        "ko": "최근 사용",
+        "es": "Usados recientemente",
+        "fr": "Utilisations récentes",
+        "de": "Zuletzt verwendet",
+        "ru": "Недавно использованные"
+      }
+    },
+    {
+      "source": "高评分",
+      "translations": {
+        "zh-Hans": "高评分",
+        "zh-Hant": "高評分",
+        "en": "Highly rated",
+        "ja": "高評価",
+        "ko": "높은 평점",
+        "es": "Mejor valorados",
+        "fr": "Mieux notées",
+        "de": "Hoch bewertet",
+        "ru": "Высокая оценка"
+      }
+    },
+    {
+      "source": "我的收藏",
+      "translations": {
+        "zh-Hans": "我的收藏",
+        "zh-Hant": "我的收藏",
+        "en": "Favorites",
+        "ja": "お気に入り",
+        "ko": "즐겨찾기",
+        "es": "Favoritos",
+        "fr": "Favoris",
+        "de": "Favoriten",
+        "ru": "Избранное"
+      }
+    },
+    {
+      "source": "重复文件",
+      "translations": {
+        "zh-Hans": "重复文件",
+        "zh-Hant": "重複檔案",
+        "en": "Duplicates",
+        "ja": "重複ファイル",
+        "ko": "중복 파일",
+        "es": "Duplicados",
+        "fr": "Doublons",
+        "de": "Duplikate",
+        "ru": "Дубликаты"
+      }
+    },
+    {
+      "source": "标签",
+      "translations": {
+        "zh-Hans": "标签",
+        "zh-Hant": "標籤",
+        "en": "Tags",
+        "ja": "タグ",
+        "ko": "태그",
+        "es": "Etiquetas",
+        "fr": "Étiquettes",
+        "de": "Tags",
+        "ru": "Теги"
+      }
+    },
+    {
+      "source": "共有标签",
+      "translations": {
+        "zh-Hans": "共有标签",
+        "zh-Hant": "共用標籤",
+        "en": "Shared tags",
+        "ja": "共通のタグ",
+        "ko": "공통 태그",
+        "es": "Etiquetas comunes",
+        "fr": "Étiquettes communes",
+        "de": "Gemeinsame Tags",
+        "ru": "Общие теги"
+      }
+    },
+    {
+      "source": "评分",
+      "translations": {
+        "zh-Hans": "评分",
+        "zh-Hant": "評分",
+        "en": "Rating",
+        "ja": "評価",
+        "ko": "평점",
+        "es": "Valoración",
+        "fr": "Note",
+        "de": "Bewertung",
+        "ru": "Оценка"
+      }
+    },
+    {
+      "source": "评分不同",
+      "translations": {
+        "zh-Hans": "评分不同",
+        "zh-Hant": "評分不同",
+        "en": "Mixed ratings",
+        "ja": "評価が異なります",
+        "ko": "평점이 다름",
+        "es": "Valoraciones diferentes",
+        "fr": "Notes différentes",
+        "de": "Unterschiedliche Bewertungen",
+        "ru": "Разные оценки"
+      }
+    },
+    {
+      "source": "清除评分",
+      "translations": {
+        "zh-Hans": "清除评分",
+        "zh-Hant": "清除評分",
+        "en": "Clear rating",
+        "ja": "評価をクリア",
+        "ko": "평점 지우기",
+        "es": "Borrar valoración",
+        "fr": "Effacer la note",
+        "de": "Bewertung löschen",
+        "ru": "Убрать оценку"
+      }
+    },
+    {
+      "source": "文件大小",
+      "translations": {
+        "zh-Hans": "文件大小",
+        "zh-Hant": "檔案大小",
+        "en": "File size",
+        "ja": "ファイルサイズ",
+        "ko": "파일 크기",
+        "es": "Tamaño del archivo",
+        "fr": "Taille du fichier",
+        "de": "Dateigröße",
+        "ru": "Размер файла"
+      }
+    },
+    {
+      "source": "尺寸",
+      "translations": {
+        "zh-Hans": "尺寸",
+        "zh-Hant": "尺寸",
+        "en": "Dimensions",
+        "ja": "画像サイズ",
+        "ko": "이미지 크기",
+        "es": "Dimensiones",
+        "fr": "Dimensions",
+        "de": "Abmessungen",
+        "ru": "Разрешение"
+      }
+    },
+    {
+      "source": "类型",
+      "translations": {
+        "zh-Hans": "类型",
+        "zh-Hant": "類型",
+        "en": "Type",
+        "ja": "種類",
+        "ko": "종류",
+        "es": "Tipo",
+        "fr": "Type",
+        "de": "Typ",
+        "ru": "Тип"
+      }
+    },
+    {
+      "source": "加入时间",
+      "translations": {
+        "zh-Hans": "加入时间",
+        "zh-Hant": "加入時間",
+        "en": "Date added",
+        "ja": "追加日時",
+        "ko": "추가 날짜",
+        "es": "Fecha de adición",
+        "fr": "Date d’ajout",
+        "de": "Hinzugefügt am",
+        "ru": "Дата добавления"
+      }
+    },
+    {
+      "source": "修改时间",
+      "translations": {
+        "zh-Hans": "修改时间",
+        "zh-Hant": "修改時間",
+        "en": "Date modified",
+        "ja": "更新日時",
+        "ko": "수정 날짜",
+        "es": "Fecha de modificación",
+        "fr": "Date de modification",
+        "de": "Geändert am",
+        "ru": "Дата изменения"
+      }
+    },
+    {
+      "source": "主色调",
+      "translations": {
+        "zh-Hans": "主色调",
+        "zh-Hant": "主色調",
+        "en": "Dominant colors",
+        "ja": "主な色",
+        "ko": "주요 색상",
+        "es": "Colores dominantes",
+        "fr": "Couleurs dominantes",
+        "de": "Dominante Farben",
+        "ru": "Основные цвета"
+      }
+    },
+    {
+      "source": "来源链接",
+      "translations": {
+        "zh-Hans": "来源链接",
+        "zh-Hant": "來源連結",
+        "en": "Source URL",
+        "ja": "出典リンク",
+        "ko": "출처 링크",
+        "es": "Enlace de origen",
+        "fr": "Lien source",
+        "de": "Quelllink",
+        "ru": "Ссылка на источник"
+      }
+    },
+    {
+      "source": "不同",
+      "translations": {
+        "zh-Hans": "不同",
+        "zh-Hant": "不同",
+        "en": "Mixed",
+        "ja": "異なります",
+        "ko": "서로 다름",
+        "es": "Diferentes",
+        "fr": "Différent",
+        "de": "Unterschiedlich",
+        "ru": "Различается"
+      }
+    },
+    {
+      "source": "收藏",
+      "translations": {
+        "zh-Hans": "收藏",
+        "zh-Hant": "收藏",
+        "en": "Add to favorites",
+        "ja": "お気に入りに追加",
+        "ko": "즐겨찾기에 추가",
+        "es": "Añadir a favoritos",
+        "fr": "Ajouter aux favoris",
+        "de": "Zu Favoriten hinzufügen",
+        "ru": "В избранное"
+      }
+    },
+    {
+      "source": "取消收藏",
+      "translations": {
+        "zh-Hans": "取消收藏",
+        "zh-Hant": "取消收藏",
+        "en": "Remove from favorites",
+        "ja": "お気に入りから削除",
+        "ko": "즐겨찾기에서 제거",
+        "es": "Quitar de favoritos",
+        "fr": "Retirer des favoris",
+        "de": "Aus Favoriten entfernen",
+        "ru": "Убрать из избранного"
+      }
+    },
+    {
+      "source": "移入回收站",
+      "translations": {
+        "zh-Hans": "移入回收站",
+        "zh-Hant": "移至回收桶",
+        "en": "Move to Trash",
+        "ja": "ごみ箱に移動",
+        "ko": "휴지통으로 이동",
+        "es": "Mover a la papelera",
+        "fr": "Mettre à la corbeille",
+        "de": "In den Papierkorb verschieben",
+        "ru": "В корзину"
+      }
+    },
+    {
+      "source": "彻底删除",
+      "translations": {
+        "zh-Hans": "彻底删除",
+        "zh-Hant": "永久刪除",
+        "en": "Delete permanently",
+        "ja": "完全に削除",
+        "ko": "영구 삭제",
+        "es": "Eliminar permanentemente",
+        "fr": "Supprimer définitivement",
+        "de": "Endgültig löschen",
+        "ru": "Удалить навсегда"
+      }
+    },
+    {
+      "source": "彻底删除？",
+      "translations": {
+        "zh-Hans": "彻底删除？",
+        "zh-Hant": "永久刪除？",
+        "en": "Delete permanently?",
+        "ja": "完全に削除しますか？",
+        "ko": "영구 삭제할까요?",
+        "es": "¿Eliminar permanentemente?",
+        "fr": "Supprimer définitivement ?",
+        "de": "Endgültig löschen?",
+        "ru": "Удалить навсегда?"
+      }
+    },
+    {
+      "source": "移动到此处",
+      "translations": {
+        "zh-Hans": "移动到此处",
+        "zh-Hant": "移至此處",
+        "en": "Move here",
+        "ja": "ここに移動",
+        "ko": "여기로 이동",
+        "es": "Mover aquí",
+        "fr": "Déplacer ici",
+        "de": "Hierher verschieben",
+        "ru": "Переместить сюда"
+      }
+    },
+    {
+      "source": "新建文件夹",
+      "translations": {
+        "zh-Hans": "新建文件夹",
+        "zh-Hant": "新增資料夾",
+        "en": "New folder",
+        "ja": "新規フォルダー",
+        "ko": "새 폴더",
+        "es": "Nueva carpeta",
+        "fr": "Nouveau dossier",
+        "de": "Neuer Ordner",
+        "ru": "Новая папка"
+      }
+    },
+    {
+      "source": "文件夹颜色",
+      "translations": {
+        "zh-Hans": "文件夹颜色",
+        "zh-Hant": "資料夾顏色",
+        "en": "Folder color",
+        "ja": "フォルダーの色",
+        "ko": "폴더 색상",
+        "es": "Color de carpeta",
+        "fr": "Couleur du dossier",
+        "de": "Ordnerfarbe",
+        "ru": "Цвет папки"
+      }
+    },
+    {
+      "source": "自定义颜色…",
+      "translations": {
+        "zh-Hans": "自定义颜色…",
+        "zh-Hant": "自訂顏色…",
+        "en": "Custom color…",
+        "ja": "カスタムカラー…",
+        "ko": "사용자 지정 색상…",
+        "es": "Color personalizado…",
+        "fr": "Couleur personnalisée…",
+        "de": "Eigene Farbe…",
+        "ru": "Свой цвет…"
+      }
+    },
+    {
+      "source": "新建库",
+      "translations": {
+        "zh-Hans": "新建库",
+        "zh-Hant": "新增素材庫",
+        "en": "New library",
+        "ja": "新規ライブラリ",
+        "ko": "새 라이브러리",
+        "es": "Nueva biblioteca",
+        "fr": "Nouvelle bibliothèque",
+        "de": "Neue Bibliothek",
+        "ru": "Новая библиотека"
+      }
+    },
+    {
+      "source": "打开库",
+      "translations": {
+        "zh-Hans": "打开库",
+        "zh-Hant": "開啟素材庫",
+        "en": "Open library",
+        "ja": "ライブラリを開く",
+        "ko": "라이브러리 열기",
+        "es": "Abrir biblioteca",
+        "fr": "Ouvrir une bibliothèque",
+        "de": "Bibliothek öffnen",
+        "ru": "Открыть библиотеку"
+      }
+    },
+    {
+      "source": "打开素材库",
+      "translations": {
+        "zh-Hans": "打开素材库",
+        "zh-Hant": "開啟素材庫",
+        "en": "Open library",
+        "ja": "ライブラリを開く",
+        "ko": "라이브러리 열기",
+        "es": "Abrir biblioteca",
+        "fr": "Ouvrir une bibliothèque",
+        "de": "Bibliothek öffnen",
+        "ru": "Открыть библиотеку"
+      }
+    },
+    {
+      "source": "打开素材库…",
+      "translations": {
+        "zh-Hans": "打开素材库…",
+        "zh-Hant": "開啟素材庫…",
+        "en": "Open library…",
+        "ja": "ライブラリを開く…",
+        "ko": "라이브러리 열기…",
+        "es": "Abrir biblioteca…",
+        "fr": "Ouvrir une bibliothèque…",
+        "de": "Bibliothek öffnen…",
+        "ru": "Открыть библиотеку…"
+      }
+    },
+    {
+      "source": "导入素材",
+      "translations": {
+        "zh-Hans": "导入素材",
+        "zh-Hant": "匯入素材",
+        "en": "Import assets",
+        "ja": "素材をインポート",
+        "ko": "소재 가져오기",
+        "es": "Importar recursos",
+        "fr": "Importer des ressources",
+        "de": "Medien importieren",
+        "ru": "Импорт материалов"
+      }
+    },
+    {
+      "source": "导入素材…",
+      "translations": {
+        "zh-Hans": "导入素材…",
+        "zh-Hant": "匯入素材…",
+        "en": "Import assets…",
+        "ja": "素材をインポート…",
+        "ko": "소재 가져오기…",
+        "es": "Importar recursos…",
+        "fr": "Importer des ressources…",
+        "de": "Medien importieren…",
+        "ru": "Импорт материалов…"
+      }
+    },
+    {
+      "source": "整理信息",
+      "translations": {
+        "zh-Hans": "整理信息",
+        "zh-Hant": "整理資訊",
+        "en": "Organization data",
+        "ja": "整理情報",
+        "ko": "정리 정보",
+        "es": "Datos de organización",
+        "fr": "Données d’organisation",
+        "de": "Organisationsdaten",
+        "ru": "Данные организации"
+      }
+    },
+    {
+      "source": "搜索素材…",
+      "translations": {
+        "zh-Hans": "搜索素材…",
+        "zh-Hant": "搜尋素材…",
+        "en": "Search assets…",
+        "ja": "素材を検索…",
+        "ko": "소재 검색…",
+        "es": "Buscar recursos…",
+        "fr": "Rechercher des ressources…",
+        "de": "Medien suchen…",
+        "ru": "Поиск материалов…"
+      }
+    },
+    {
+      "source": "筛选",
+      "translations": {
+        "zh-Hans": "筛选",
+        "zh-Hant": "篩選",
+        "en": "Filter",
+        "ja": "フィルター",
+        "ko": "필터",
+        "es": "Filtrar",
+        "fr": "Filtrer",
+        "de": "Filtern",
+        "ru": "Фильтр"
+      }
+    },
+    {
+      "source": "全部类型",
+      "translations": {
+        "zh-Hans": "全部类型",
+        "zh-Hant": "所有類型",
+        "en": "All types",
+        "ja": "すべての種類",
+        "ko": "모든 종류",
+        "es": "Todos los tipos",
+        "fr": "Tous les types",
+        "de": "Alle Typen",
+        "ru": "Все типы"
+      }
+    },
+    {
+      "source": "全部标签",
+      "translations": {
+        "zh-Hans": "全部标签",
+        "zh-Hant": "所有標籤",
+        "en": "All tags",
+        "ja": "すべてのタグ",
+        "ko": "모든 태그",
+        "es": "Todas las etiquetas",
+        "fr": "Toutes les étiquettes",
+        "de": "Alle Tags",
+        "ru": "Все теги"
+      }
+    },
+    {
+      "source": "全部颜色",
+      "translations": {
+        "zh-Hans": "全部颜色",
+        "zh-Hant": "所有顏色",
+        "en": "All colors",
+        "ja": "すべての色",
+        "ko": "모든 색상",
+        "es": "Todos los colores",
+        "fr": "Toutes les couleurs",
+        "de": "Alle Farben",
+        "ru": "Все цвета"
+      }
+    },
+    {
+      "source": "颜色",
+      "translations": {
+        "zh-Hans": "颜色",
+        "zh-Hant": "顏色",
+        "en": "Color",
+        "ja": "色",
+        "ko": "색상",
+        "es": "Color",
+        "fr": "Couleur",
+        "de": "Farbe",
+        "ru": "Цвет"
+      }
+    },
+    {
+      "source": "宽度",
+      "translations": {
+        "zh-Hans": "宽度",
+        "zh-Hant": "寬度",
+        "en": "Width",
+        "ja": "幅",
+        "ko": "너비",
+        "es": "Ancho",
+        "fr": "Largeur",
+        "de": "Breite",
+        "ru": "Ширина"
+      }
+    },
+    {
+      "source": "不限",
+      "translations": {
+        "zh-Hans": "不限",
+        "zh-Hant": "不限",
+        "en": "Any",
+        "ja": "指定なし",
+        "ko": "제한 없음",
+        "es": "Cualquiera",
+        "fr": "Sans limite",
+        "de": "Beliebig",
+        "ru": "Любое"
+      }
+    },
+    {
+      "source": "排序",
+      "translations": {
+        "zh-Hans": "排序",
+        "zh-Hant": "排序",
+        "en": "Sort",
+        "ja": "並べ替え",
+        "ko": "정렬",
+        "es": "Ordenar",
+        "fr": "Trier",
+        "de": "Sortieren",
+        "ru": "Сортировка"
+      }
+    },
+    {
+      "source": "预览",
+      "translations": {
+        "zh-Hans": "预览",
+        "zh-Hant": "預覽",
+        "en": "Preview",
+        "ja": "プレビュー",
+        "ko": "미리 보기",
+        "es": "Vista previa",
+        "fr": "Aperçu",
+        "de": "Vorschau",
+        "ru": "Предпросмотр"
+      }
+    },
+    {
+      "source": "上一项",
+      "translations": {
+        "zh-Hans": "上一项",
+        "zh-Hant": "上一項",
+        "en": "Previous item",
+        "ja": "前の項目",
+        "ko": "이전 항목",
+        "es": "Elemento anterior",
+        "fr": "Élément précédent",
+        "de": "Vorheriges Element",
+        "ru": "Предыдущий элемент"
+      }
+    },
+    {
+      "source": "下一项",
+      "translations": {
+        "zh-Hans": "下一项",
+        "zh-Hant": "下一項",
+        "en": "Next item",
+        "ja": "次の項目",
+        "ko": "다음 항목",
+        "es": "Elemento siguiente",
+        "fr": "Élément suivant",
+        "de": "Nächstes Element",
+        "ru": "Следующий элемент"
+      }
+    },
+    {
+      "source": "播放 / 暂停",
+      "translations": {
+        "zh-Hans": "播放 / 暂停",
+        "zh-Hant": "播放 / 暫停",
+        "en": "Play / pause",
+        "ja": "再生 / 一時停止",
+        "ko": "재생 / 일시 정지",
+        "es": "Reproducir / pausar",
+        "fr": "Lecture / pause",
+        "de": "Wiedergabe / Pause",
+        "ru": "Воспроизвести / пауза"
+      }
+    },
+    {
+      "source": "音量",
+      "translations": {
+        "zh-Hans": "音量",
+        "zh-Hant": "音量",
+        "en": "Volume",
+        "ja": "音量",
+        "ko": "음량",
+        "es": "Volumen",
+        "fr": "Volume",
+        "de": "Lautstärke",
+        "ru": "Громкость"
+      }
+    },
+    {
+      "source": "适应",
+      "translations": {
+        "zh-Hans": "适应",
+        "zh-Hant": "符合視窗",
+        "en": "Fit",
+        "ja": "ウィンドウに合わせる",
+        "ko": "창에 맞추기",
+        "es": "Ajustar",
+        "fr": "Ajuster",
+        "de": "Einpassen",
+        "ru": "Вписать"
+      }
+    },
+    {
+      "source": "顺时针旋转",
+      "translations": {
+        "zh-Hans": "顺时针旋转",
+        "zh-Hant": "順時針旋轉",
+        "en": "Rotate clockwise",
+        "ja": "右に回転",
+        "ko": "시계 방향 회전",
+        "es": "Girar a la derecha",
+        "fr": "Pivoter à droite",
+        "de": "Im Uhrzeigersinn drehen",
+        "ru": "Повернуть по часовой стрелке"
+      }
+    },
+    {
+      "source": "上下翻转",
+      "translations": {
+        "zh-Hans": "上下翻转",
+        "zh-Hant": "上下翻轉",
+        "en": "Flip vertically",
+        "ja": "上下反転",
+        "ko": "상하 뒤집기",
+        "es": "Voltear verticalmente",
+        "fr": "Retourner verticalement",
+        "de": "Vertikal spiegeln",
+        "ru": "Отразить по вертикали"
+      }
+    },
+    {
+      "source": "左右翻转",
+      "translations": {
+        "zh-Hans": "左右翻转",
+        "zh-Hant": "左右翻轉",
+        "en": "Flip horizontally",
+        "ja": "左右反転",
+        "ko": "좌우 뒤집기",
+        "es": "Voltear horizontalmente",
+        "fr": "Retourner horizontalement",
+        "de": "Horizontal spiegeln",
+        "ru": "Отразить по горизонтали"
+      }
+    },
+    {
+      "source": "AI 生成检测",
+      "translations": {
+        "zh-Hans": "AI 生成检测",
+        "zh-Hant": "AI 生成偵測",
+        "en": "AI generation detection",
+        "ja": "AI生成検出",
+        "ko": "AI 생성 감지",
+        "es": "Detección de imágenes de IA",
+        "fr": "Détection d’images IA",
+        "de": "KI-Bilderkennung",
+        "ru": "Проверка на генерацию ИИ"
+      }
+    },
+    {
+      "source": "AI 打标签",
+      "translations": {
+        "zh-Hans": "AI 打标签",
+        "zh-Hant": "AI 標籤",
+        "en": "AI tagging",
+        "ja": "AIタグ付け",
+        "ko": "AI 태그 지정",
+        "es": "Etiquetado con IA",
+        "fr": "Étiquetage IA",
+        "de": "KI-Tagging",
+        "ru": "Теги с помощью ИИ"
+      }
+    },
+    {
+      "source": "AI 合并标签",
+      "translations": {
+        "zh-Hans": "AI 合并标签",
+        "zh-Hant": "AI 合併標籤",
+        "en": "AI tag merging",
+        "ja": "AIタグ統合",
+        "ko": "AI 태그 병합",
+        "es": "Combinar etiquetas con IA",
+        "fr": "Fusion d’étiquettes IA",
+        "de": "Tags mit KI zusammenführen",
+        "ru": "Объединение тегов с ИИ"
+      }
+    },
+    {
+      "source": "模型",
+      "translations": {
+        "zh-Hans": "模型",
+        "zh-Hant": "模型",
+        "en": "Model",
+        "ja": "モデル",
+        "ko": "모델",
+        "es": "Modelo",
+        "fr": "Modèle",
+        "de": "Modell",
+        "ru": "Модель"
+      }
+    },
+    {
+      "source": "最少",
+      "translations": {
+        "zh-Hans": "最少",
+        "zh-Hant": "最少",
+        "en": "Minimum",
+        "ja": "最小",
+        "ko": "최소",
+        "es": "Mínimo",
+        "fr": "Minimum",
+        "de": "Minimum",
+        "ru": "Минимум"
+      }
+    },
+    {
+      "source": "最多",
+      "translations": {
+        "zh-Hans": "最多",
+        "zh-Hant": "最多",
+        "en": "Maximum",
+        "ja": "最大",
+        "ko": "최대",
+        "es": "Máximo",
+        "fr": "Maximum",
+        "de": "Maximum",
+        "ru": "Максимум"
+      }
+    },
+    {
+      "source": "已保存",
+      "translations": {
+        "zh-Hans": "已保存",
+        "zh-Hant": "已儲存",
+        "en": "Saved",
+        "ja": "保存済み",
+        "ko": "저장됨",
+        "es": "Guardado",
+        "fr": "Enregistré",
+        "de": "Gespeichert",
+        "ru": "Сохранено"
+      }
+    },
+    {
+      "source": "未保存",
+      "translations": {
+        "zh-Hans": "未保存",
+        "zh-Hant": "未儲存",
+        "en": "Unsaved",
+        "ja": "未保存",
+        "ko": "저장되지 않음",
+        "es": "Sin guardar",
+        "fr": "Non enregistré",
+        "de": "Nicht gespeichert",
+        "ru": "Не сохранено"
+      }
+    },
+    {
+      "source": "显示",
+      "translations": {
+        "zh-Hans": "显示",
+        "zh-Hant": "顯示",
+        "en": "Show",
+        "ja": "表示",
+        "ko": "표시",
+        "es": "Mostrar",
+        "fr": "Afficher",
+        "de": "Anzeigen",
+        "ru": "Показать"
+      }
+    },
+    {
+      "source": "浏览器插件",
+      "translations": {
+        "zh-Hans": "浏览器插件",
+        "zh-Hant": "瀏覽器擴充功能",
+        "en": "Browser extension",
+        "ja": "ブラウザー拡張機能",
+        "ko": "브라우저 확장 프로그램",
+        "es": "Extensión del navegador",
+        "fr": "Extension du navigateur",
+        "de": "Browser-Erweiterung",
+        "ru": "Расширение браузера"
+      }
+    },
+    {
+      "source": "安装插件",
+      "translations": {
+        "zh-Hans": "安装插件",
+        "zh-Hant": "安裝擴充功能",
+        "en": "Install extension",
+        "ja": "拡張機能をインストール",
+        "ko": "확장 프로그램 설치",
+        "es": "Instalar extensión",
+        "fr": "Installer l’extension",
+        "de": "Erweiterung installieren",
+        "ru": "Установить расширение"
+      }
+    },
+    {
+      "source": "检查连接",
+      "translations": {
+        "zh-Hans": "检查连接",
+        "zh-Hant": "檢查連線",
+        "en": "Check connection",
+        "ja": "接続を確認",
+        "ko": "연결 확인",
+        "es": "Comprobar conexión",
+        "fr": "Vérifier la connexion",
+        "de": "Verbindung prüfen",
+        "ru": "Проверить соединение"
+      }
+    },
+    {
+      "source": "使用帮助",
+      "translations": {
+        "zh-Hans": "使用帮助",
+        "zh-Hant": "使用說明",
+        "en": "Help",
+        "ja": "使い方",
+        "ko": "사용 도움말",
+        "es": "Ayuda",
+        "fr": "Aide",
+        "de": "Hilfe",
+        "ru": "Справка"
+      }
+    },
+    {
+      "source": "退出",
+      "translations": {
+        "zh-Hans": "退出",
+        "zh-Hant": "結束",
+        "en": "Exit",
+        "ja": "終了",
+        "ko": "종료",
+        "es": "Salir",
+        "fr": "Quitter",
+        "de": "Beenden",
+        "ru": "Выход"
+      }
+    },
+    {
+      "source": "最小化",
+      "translations": {
+        "zh-Hans": "最小化",
+        "zh-Hant": "最小化",
+        "en": "Minimize",
+        "ja": "最小化",
+        "ko": "최소화",
+        "es": "Minimizar",
+        "fr": "Réduire",
+        "de": "Minimieren",
+        "ru": "Свернуть"
+      }
+    },
+    {
+      "source": "隐藏到托盘",
+      "translations": {
+        "zh-Hans": "隐藏到托盘",
+        "zh-Hant": "隱藏至系統匣",
+        "en": "Hide to tray",
+        "ja": "トレイに隠す",
+        "ko": "트레이로 숨기기",
+        "es": "Ocultar en la bandeja",
+        "fr": "Masquer dans la zone de notification",
+        "de": "In den Infobereich ausblenden",
+        "ru": "Скрыть в трей"
+      }
+    },
+    {
+      "source": "最大化 / 还原",
+      "translations": {
+        "zh-Hans": "最大化 / 还原",
+        "zh-Hant": "最大化 / 還原",
+        "en": "Maximize / restore",
+        "ja": "最大化 / 元に戻す",
+        "ko": "최대화 / 복원",
+        "es": "Maximizar / restaurar",
+        "fr": "Agrandir / restaurer",
+        "de": "Maximieren / Wiederherstellen",
+        "ru": "Развернуть / восстановить"
+      }
+    },
+    {
+      "source": "关闭提示",
+      "translations": {
+        "zh-Hans": "关闭提示",
+        "zh-Hant": "關閉提示",
+        "en": "Dismiss",
+        "ja": "通知を閉じる",
+        "ko": "알림 닫기",
+        "es": "Cerrar aviso",
+        "fr": "Fermer la notification",
+        "de": "Hinweis schließen",
+        "ru": "Закрыть уведомление"
+      }
+    },
+    {
+      "source": "选中文件夹",
+      "translations": {
+        "zh-Hans": "选中文件夹",
+        "zh-Hant": "已選資料夾",
+        "en": "Selected folder",
+        "ja": "選択中のフォルダー",
+        "ko": "선택한 폴더",
+        "es": "Carpeta seleccionada",
+        "fr": "Dossier sélectionné",
+        "de": "Ausgewählter Ordner",
+        "ru": "Выбранная папка"
+      }
+    },
+    {
+      "source": "文件名称",
+      "translations": {
+        "zh-Hans": "文件名称",
+        "zh-Hant": "檔案名稱",
+        "en": "File name",
+        "ja": "ファイル名",
+        "ko": "파일 이름",
+        "es": "Nombre de archivo",
+        "fr": "Nom du fichier",
+        "de": "Dateiname",
+        "ru": "Имя файла"
+      }
+    },
+    {
+      "source": "文件类型",
+      "translations": {
+        "zh-Hans": "文件类型",
+        "zh-Hant": "檔案類型",
+        "en": "File type",
+        "ja": "ファイルの種類",
+        "ko": "파일 종류",
+        "es": "Tipo de archivo",
+        "fr": "Type de fichier",
+        "de": "Dateityp",
+        "ru": "Тип файла"
+      }
+    },
+    {
+      "source": "加入日期",
+      "translations": {
+        "zh-Hans": "加入日期",
+        "zh-Hant": "加入日期",
+        "en": "Date added",
+        "ja": "追加日",
+        "ko": "추가 날짜",
+        "es": "Fecha de adición",
+        "fr": "Date d’ajout",
+        "de": "Hinzugefügt am",
+        "ru": "Дата добавления"
+      }
+    },
+    {
+      "source": "名称 A→Z",
+      "translations": {
+        "zh-Hans": "名称 A→Z",
+        "zh-Hant": "名稱 A→Z",
+        "en": "Name A→Z",
+        "ja": "名前 A→Z",
+        "ko": "이름 A→Z",
+        "es": "Nombre A→Z",
+        "fr": "Nom A→Z",
+        "de": "Name A→Z",
+        "ru": "Имя А→Я"
+      }
+    },
+    {
+      "source": "名称 Z→A",
+      "translations": {
+        "zh-Hans": "名称 Z→A",
+        "zh-Hant": "名稱 Z→A",
+        "en": "Name Z→A",
+        "ja": "名前 Z→A",
+        "ko": "이름 Z→A",
+        "es": "Nombre Z→A",
+        "fr": "Nom Z→A",
+        "de": "Name Z→A",
+        "ru": "Имя Я→А"
+      }
+    },
+    {
+      "source": "最新在前",
+      "translations": {
+        "zh-Hans": "最新在前",
+        "zh-Hant": "最新在前",
+        "en": "Newest first",
+        "ja": "新しい順",
+        "ko": "최신순",
+        "es": "Más recientes primero",
+        "fr": "Plus récents d’abord",
+        "de": "Neueste zuerst",
+        "ru": "Сначала новые"
+      }
+    },
+    {
+      "source": "最早在前",
+      "translations": {
+        "zh-Hans": "最早在前",
+        "zh-Hant": "最早在前",
+        "en": "Oldest first",
+        "ja": "古い順",
+        "ko": "오래된순",
+        "es": "Más antiguos primero",
+        "fr": "Plus anciens d’abord",
+        "de": "Älteste zuerst",
+        "ru": "Сначала старые"
+      }
+    },
+    {
+      "source": "自定义顺序",
+      "translations": {
+        "zh-Hans": "自定义顺序",
+        "zh-Hant": "自訂順序",
+        "en": "Manual order",
+        "ja": "手動の順序",
+        "ko": "수동 순서",
+        "es": "Orden manual",
+        "fr": "Ordre manuel",
+        "de": "Manuelle Reihenfolge",
+        "ru": "Ручной порядок"
+      }
+    },
+    {
+      "source": "清除选择",
+      "translations": {
+        "zh-Hans": "清除选择",
+        "zh-Hant": "清除選取",
+        "en": "Clear selection",
+        "ja": "選択を解除",
+        "ko": "선택 해제",
+        "es": "Quitar selección",
+        "fr": "Désélectionner",
+        "de": "Auswahl aufheben",
+        "ru": "Снять выделение"
+      }
+    },
+    {
+      "source": "上移",
+      "translations": {
+        "zh-Hans": "上移",
+        "zh-Hant": "上移",
+        "en": "Move up",
+        "ja": "上へ移動",
+        "ko": "위로 이동",
+        "es": "Subir",
+        "fr": "Monter",
+        "de": "Nach oben",
+        "ru": "Выше"
+      }
+    },
+    {
+      "source": "下移",
+      "translations": {
+        "zh-Hans": "下移",
+        "zh-Hant": "下移",
+        "en": "Move down",
+        "ja": "下へ移動",
+        "ko": "아래로 이동",
+        "es": "Bajar",
+        "fr": "Descendre",
+        "de": "Nach unten",
+        "ru": "Ниже"
+      }
+    },
+    {
+      "source": "呼出Ripo",
+      "translations": {
+        "zh-Hans": "呼出Ripo",
+        "zh-Hant": "呼叫 Ripo",
+        "en": "Show Ripo",
+        "ja": "Ripo を呼び出す",
+        "ko": "Ripo 호출",
+        "es": "Mostrar Ripo",
+        "fr": "Afficher Ripo",
+        "de": "Ripo aufrufen",
+        "ru": "Показать Ripo"
+      }
+    },
+    {
+      "source": "关闭设置",
+      "translations": {
+        "zh-Hans": "关闭设置",
+        "zh-Hant": "關閉設定",
+        "en": "Close settings",
+        "ja": "設定を閉じる",
+        "ko": "설정 닫기",
+        "es": "Cerrar ajustes",
+        "fr": "Fermer les paramètres",
+        "de": "Einstellungen schließen",
+        "ru": "Закрыть настройки"
+      }
+    },
+    {
+      "source": "重新启动以应用",
+      "translations": {
+        "zh-Hans": "重新启动以应用",
+        "zh-Hant": "重新啟動以套用",
+        "en": "Restart to apply",
+        "ja": "再起動して適用",
+        "ko": "다시 시작하여 적용",
+        "es": "Reiniciar y aplicar",
+        "fr": "Redémarrer pour appliquer",
+        "de": "Zum Anwenden neu starten",
+        "ru": "Перезапустить и применить"
+      }
+    },
+    {
+      "source": "替换所有标签",
+      "translations": {
+        "zh-Hans": "替换所有标签",
+        "zh-Hant": "取代所有標籤",
+        "en": "Replace all tags",
+        "ja": "すべてのタグを置き換える",
+        "ko": "모든 태그 바꾸기",
+        "es": "Reemplazar todas las etiquetas",
+        "fr": "Remplacer toutes les étiquettes",
+        "de": "Alle Tags ersetzen",
+        "ru": "Заменить все теги"
+      }
+    },
+    {
+      "source": "编辑备注",
+      "translations": {
+        "zh-Hans": "编辑备注",
+        "zh-Hant": "編輯備註",
+        "en": "Edit note",
+        "ja": "メモを編集",
+        "ko": "메모 편집",
+        "es": "Editar nota",
+        "fr": "Modifier la note",
+        "de": "Notiz bearbeiten",
+        "ru": "Изменить заметку"
+      }
+    },
+    {
+      "source": "编辑来源",
+      "translations": {
+        "zh-Hans": "编辑来源",
+        "zh-Hant": "編輯來源",
+        "en": "Edit source",
+        "ja": "出典を編集",
+        "ko": "출처 편집",
+        "es": "Editar origen",
+        "fr": "Modifier la source",
+        "de": "Quelle bearbeiten",
+        "ru": "Изменить источник"
+      }
+    },
+    {
+      "source": "添加标签",
+      "translations": {
+        "zh-Hans": "添加标签",
+        "zh-Hant": "新增標籤",
+        "en": "Add tags",
+        "ja": "タグを追加",
+        "ko": "태그 추가",
+        "es": "Añadir etiquetas",
+        "fr": "Ajouter des étiquettes",
+        "de": "Tags hinzufügen",
+        "ru": "Добавить теги"
+      }
+    },
+    {
+      "source": "打开位置",
+      "translations": {
+        "zh-Hans": "打开位置",
+        "zh-Hant": "開啟位置",
+        "en": "Open location",
+        "ja": "保存場所を開く",
+        "ko": "저장 위치 열기",
+        "es": "Abrir ubicación",
+        "fr": "Ouvrir l’emplacement",
+        "de": "Speicherort öffnen",
+        "ru": "Открыть расположение"
+      }
+    },
+    {
+      "source": "获取模型",
+      "translations": {
+        "zh-Hans": "获取模型",
+        "zh-Hant": "取得模型",
+        "en": "Load models",
+        "ja": "モデルを取得",
+        "ko": "모델 불러오기",
+        "es": "Cargar modelos",
+        "fr": "Charger les modèles",
+        "de": "Modelle laden",
+        "ru": "Загрузить модели"
+      }
+    },
+    {
+      "source": "生成合并方案",
+      "translations": {
+        "zh-Hans": "生成合并方案",
+        "zh-Hant": "產生合併方案",
+        "en": "Generate merge plan",
+        "ja": "統合案を生成",
+        "ko": "병합 제안 생성",
+        "es": "Generar propuesta de fusión",
+        "fr": "Générer une proposition de fusion",
+        "de": "Zusammenführung vorschlagen",
+        "ru": "Предложить объединение"
+      }
+    },
+    {
+      "source": "重新生成方案",
+      "translations": {
+        "zh-Hans": "重新生成方案",
+        "zh-Hant": "重新產生方案",
+        "en": "Regenerate plan",
+        "ja": "統合案を再生成",
+        "ko": "병합 제안 다시 생성",
+        "es": "Regenerar propuesta",
+        "fr": "Régénérer la proposition",
+        "de": "Vorschlag neu erstellen",
+        "ru": "Создать предложение заново"
+      }
+    },
+    {
+      "source": "正在生成合并方案…",
+      "translations": {
+        "zh-Hans": "正在生成合并方案…",
+        "zh-Hant": "正在產生合併方案…",
+        "en": "Generating merge plan…",
+        "ja": "統合案を生成中…",
+        "ko": "병합 제안 생성 중…",
+        "es": "Generando propuesta de fusión…",
+        "fr": "Génération de la proposition…",
+        "de": "Vorschlag wird erstellt…",
+        "ru": "Создание предложения…"
+      }
+    },
+    {
+      "source": "收起理由",
+      "translations": {
+        "zh-Hans": "收起理由",
+        "zh-Hant": "收合理由",
+        "en": "Hide reasons",
+        "ja": "理由を隠す",
+        "ko": "이유 접기",
+        "es": "Ocultar motivos",
+        "fr": "Masquer les raisons",
+        "de": "Begründung ausblenden",
+        "ru": "Скрыть причины"
+      }
+    },
+    {
+      "source": "素材库不存在",
+      "translations": {
+        "zh-Hans": "素材库不存在",
+        "zh-Hant": "素材庫不存在",
+        "en": "Library does not exist",
+        "ja": "ライブラリが存在しません",
+        "ko": "라이브러리가 없습니다",
+        "es": "La biblioteca no existe",
+        "fr": "La bibliothèque n’existe pas",
+        "de": "Die Bibliothek existiert nicht",
+        "ru": "Библиотека не существует"
+      }
+    },
+    {
+      "source": "素材库不存在。",
+      "translations": {
+        "zh-Hans": "素材库不存在。",
+        "zh-Hant": "素材庫不存在。",
+        "en": "Library does not exist.",
+        "ja": "ライブラリが存在しません。",
+        "ko": "라이브러리가 없습니다.",
+        "es": "La biblioteca no existe.",
+        "fr": "La bibliothèque n’existe pas.",
+        "de": "Die Bibliothek existiert nicht.",
+        "ru": "Библиотека не существует."
+      }
+    },
+    {
+      "source": "上一张",
+      "translations": {
+        "zh-Hans": "上一张",
+        "zh-Hant": "上一張",
+        "en": "Previous image",
+        "ja": "前の画像",
+        "ko": "이전 이미지",
+        "es": "Imagen anterior",
+        "fr": "Image précédente",
+        "de": "Vorheriges Bild",
+        "ru": "Предыдущее изображение"
+      }
+    },
+    {
+      "source": "下一张",
+      "translations": {
+        "zh-Hans": "下一张",
+        "zh-Hant": "下一張",
+        "en": "Next image",
+        "ja": "次の画像",
+        "ko": "다음 이미지",
+        "es": "Imagen siguiente",
+        "fr": "Image suivante",
+        "de": "Nächstes Bild",
+        "ru": "Следующее изображение"
+      }
+    },
+    {
+      "source": "AI 生成检测…",
+      "translations": {
+        "zh-Hans": "AI 生成检测…",
+        "zh-Hant": "AI 生成偵測…",
+        "en": "Detect AI images…",
+        "ja": "AI 生成を検出…",
+        "ko": "AI 생성 검사…",
+        "es": "Detectar imágenes de IA…",
+        "fr": "Détecter les images IA…",
+        "de": "KI-Bilder erkennen…",
+        "ru": "Проверить на генерацию ИИ…"
+      }
+    },
+    {
+      "source": "选择素材",
+      "translations": {
+        "zh-Hans": "选择素材",
+        "zh-Hant": "選擇素材",
+        "en": "Select assets",
+        "ja": "素材を選択",
+        "ko": "소재 선택",
+        "es": "Seleccionar recursos",
+        "fr": "Sélectionner des ressources",
+        "de": "Medien auswählen",
+        "ru": "Выбрать материалы"
+      }
+    },
+    {
+      "source": "收藏所选素材",
+      "translations": {
+        "zh-Hans": "收藏所选素材",
+        "zh-Hant": "收藏所選素材",
+        "en": "Favorite selected assets",
+        "ja": "選択した素材をお気に入りに追加",
+        "ko": "선택한 소재 즐겨찾기",
+        "es": "Añadir seleccionados a favoritos",
+        "fr": "Ajouter la sélection aux favoris",
+        "de": "Auswahl zu Favoriten hinzufügen",
+        "ru": "Добавить выбранное в избранное"
+      }
+    },
+    {
+      "source": "服务地址 · Base URL",
+      "translations": {
+        "zh-Hans": "服务地址 · Base URL",
+        "zh-Hant": "服務位址 · Base URL",
+        "en": "Service URL · Base URL",
+        "ja": "サービス URL · Base URL",
+        "ko": "서비스 주소 · Base URL",
+        "es": "URL del servicio · Base URL",
+        "fr": "URL du service · Base URL",
+        "de": "Dienstadresse · Base URL",
+        "ru": "Адрес сервиса · Base URL"
+      }
+    },
+    {
+      "source": "密钥 · API Key",
+      "translations": {
+        "zh-Hans": "密钥 · API Key",
+        "zh-Hant": "金鑰 · API Key",
+        "en": "API Key",
+        "ja": "API キー · API Key",
+        "ko": "API 키 · API Key",
+        "es": "Clave · API Key",
+        "fr": "Clé · API Key",
+        "de": "Schlüssel · API Key",
+        "ru": "Ключ · API Key"
+      }
+    },
+    {
+      "source": "账号编号 · API User",
+      "translations": {
+        "zh-Hans": "账号编号 · API User",
+        "zh-Hant": "帳號編號 · API User",
+        "en": "Account ID · API User",
+        "ja": "アカウント ID · API User",
+        "ko": "계정 ID · API User",
+        "es": "ID de cuenta · API User",
+        "fr": "Identifiant du compte · API User",
+        "de": "Konto-ID · API User",
+        "ru": "ID аккаунта · API User"
+      }
+    },
+    {
+      "source": "密钥 · API Secret",
+      "translations": {
+        "zh-Hans": "密钥 · API Secret",
+        "zh-Hant": "金鑰 · API Secret",
+        "en": "Secret · API Secret",
+        "ja": "シークレット · API Secret",
+        "ko": "비밀 키 · API Secret",
+        "es": "Clave secreta · API Secret",
+        "fr": "Clé secrète · API Secret",
+        "de": "Geheimschlüssel · API Secret",
+        "ru": "Секретный ключ · API Secret"
+      }
+    },
+    {
+      "source": "每张图片的标签数量",
+      "translations": {
+        "zh-Hans": "每张图片的标签数量",
+        "zh-Hant": "每張圖片的標籤數量",
+        "en": "Tags per image",
+        "ja": "画像ごとのタグ数",
+        "ko": "이미지당 태그 수",
+        "es": "Etiquetas por imagen",
+        "fr": "Étiquettes par image",
+        "de": "Tags pro Bild",
+        "ru": "Теги на изображение"
+      }
+    },
+    {
+      "source": "同时处理图片数",
+      "translations": {
+        "zh-Hans": "同时处理图片数",
+        "zh-Hant": "同時處理圖片數",
+        "en": "Images processed at once",
+        "ja": "同時に処理する画像数",
+        "ko": "동시 처리 이미지 수",
+        "es": "Imágenes procesadas a la vez",
+        "fr": "Images traitées simultanément",
+        "de": "Gleichzeitig verarbeitete Bilder",
+        "ru": "Изображений одновременно"
+      }
+    },
+    {
+      "source": "点击设置快捷键",
+      "translations": {
+        "zh-Hans": "点击设置快捷键",
+        "zh-Hant": "點選設定快捷鍵",
+        "en": "Set shortcut",
+        "ja": "ショートカットを設定",
+        "ko": "단축키 설정",
+        "es": "Configurar atajo",
+        "fr": "Définir le raccourci",
+        "de": "Tastenkürzel festlegen",
+        "ru": "Настроить сочетание клавиш"
+      }
+    },
+    {
+      "source": "填写帮助",
+      "translations": {
+        "zh-Hans": "填写帮助",
+        "zh-Hant": "填寫說明",
+        "en": "Setup help",
+        "ja": "設定ガイド",
+        "ko": "설정 도움말",
+        "es": "Ayuda de configuración",
+        "fr": "Aide à la configuration",
+        "de": "Einrichtungshilfe",
+        "ru": "Помощь с настройкой"
+      }
+    },
+    {
+      "source": "文件夹图标",
+      "translations": {
+        "zh-Hans": "文件夹图标",
+        "zh-Hant": "資料夾圖示",
+        "en": "Folder icon",
+        "ja": "フォルダーアイコン",
+        "ko": "폴더 아이콘",
+        "es": "Icono de carpeta",
+        "fr": "Icône du dossier",
+        "de": "Ordnersymbol",
+        "ru": "Значок папки"
+      }
+    },
+    {
+      "source": "恢复默认图标",
+      "translations": {
+        "zh-Hans": "恢复默认图标",
+        "zh-Hant": "還原預設圖示",
+        "en": "Reset icon",
+        "ja": "既定のアイコンに戻す",
+        "ko": "기본 아이콘으로 재설정",
+        "es": "Restablecer icono",
+        "fr": "Rétablir l’icône par défaut",
+        "de": "Standardsymbol wiederherstellen",
+        "ru": "Восстановить значок по умолчанию"
+      }
+    },
+    {
+      "source": "清除配置",
+      "translations": {
+        "zh-Hans": "清除配置",
+        "zh-Hant": "清除設定",
+        "en": "Reset configuration",
+        "ja": "設定をリセット",
+        "ko": "설정 초기화",
+        "es": "Restablecer configuración",
+        "fr": "Réinitialiser la configuration",
+        "de": "Konfiguration zurücksetzen",
+        "ru": "Сбросить настройки"
+      }
+    },
+    {
+      "source": "打开扩展程序管理页面",
+      "translations": {
+        "zh-Hans": "打开扩展程序管理页面",
+        "zh-Hant": "開啟擴充功能管理頁面",
+        "en": "Open the extensions manager",
+        "ja": "拡張機能の管理画面を開く",
+        "ko": "확장 프로그램 관리 열기",
+        "es": "Abrir el administrador de extensiones",
+        "fr": "Ouvrir la gestion des extensions",
+        "de": "Erweiterungsverwaltung öffnen",
+        "ru": "Откройте управление расширениями"
+      }
+    },
+    {
+      "source": "点击“加载未打包的扩展程序”",
+      "translations": {
+        "zh-Hans": "点击“加载未打包的扩展程序”",
+        "zh-Hant": "點擊「載入未封裝項目」",
+        "en": "Click “Load unpacked”",
+        "ja": "「パッケージ化されていない拡張機能を読み込む」をクリック",
+        "ko": "압축해제된 확장 프로그램 로드를 클릭",
+        "es": "Haz clic en «Cargar descomprimida»",
+        "fr": "Cliquez sur « Charger l’extension non empaquetée »",
+        "de": "Auf „Entpackte Erweiterung laden“ klicken",
+        "ru": "Нажмите «Загрузить распакованное расширение»"
+      }
+    },
+    {
+      "source": "打开扩展和主题",
+      "translations": {
+        "zh-Hans": "打开扩展和主题",
+        "zh-Hant": "開啟附加元件與佈景主題",
+        "en": "Open Add-ons and themes",
+        "ja": "アドオンとテーマを開く",
+        "ko": "부가 기능 및 테마 열기",
+        "es": "Abrir Complementos y temas",
+        "fr": "Ouvrir Extensions et thèmes",
+        "de": "Add-ons und Themes öffnen",
+        "ru": "Откройте дополнения и темы"
+      }
+    },
+    {
+      "source": "从文件安装插件",
+      "translations": {
+        "zh-Hans": "从文件安装插件",
+        "zh-Hant": "從檔案安裝附加元件",
+        "en": "Install the add-on from a file",
+        "ja": "ファイルからアドオンをインストール",
+        "ko": "파일에서 부가 기능 설치",
+        "es": "Instalar el complemento desde un archivo",
+        "fr": "Installer le module depuis un fichier",
+        "de": "Add-on aus Datei installieren",
+        "ru": "Установите дополнение из файла"
+      }
+    },
+    {
+      "source": "无法读取此文件夹",
+      "translations": {
+        "zh-Hans": "无法读取此文件夹",
+        "zh-Hant": "無法讀取此資料夾",
+        "en": "Unable to load this folder",
+        "ja": "このフォルダーを読み込めません",
+        "ko": "이 폴더를 불러올 수 없습니다",
+        "es": "No se puede cargar esta carpeta",
+        "fr": "Impossible de charger ce dossier",
+        "de": "Dieser Ordner kann nicht geladen werden",
+        "ru": "Не удалось загрузить эту папку"
+      }
+    },
+    {
+      "source": "读取超时，请重试",
+      "translations": {
+        "zh-Hans": "读取超时，请重试",
+        "zh-Hant": "讀取逾時，請重試",
+        "en": "Loading timed out. Please retry.",
+        "ja": "読み込みがタイムアウトしました。再試行してください。",
+        "ko": "불러오기 시간이 초과되었습니다. 다시 시도해 주세요.",
+        "es": "La carga ha tardado demasiado. Vuelve a intentarlo.",
+        "fr": "Le chargement a expiré. Réessayez.",
+        "de": "Das Laden hat zu lange gedauert. Bitte erneut versuchen.",
+        "ru": "Время загрузки истекло. Повторите попытку."
+      }
+    },
+    {
+      "source": "请选择软件的独立安装文件夹，不要选择磁盘根目录、Windows 目录、用户主目录或包含链接跳转的目录。",
+      "translations": {
+        "zh-Hans": "请选择软件的独立安装文件夹，不要选择磁盘根目录、Windows 目录、用户主目录或包含链接跳转的目录。",
+        "zh-Hant": "請選擇軟體的獨立安裝資料夾，勿選取磁碟根目錄、Windows 目錄、使用者主目錄或含有連結跳轉的目錄。",
+        "en": "Choose a dedicated application folder, not a drive root, Windows directory, user profile root, or a directory containing filesystem links.",
+        "ja": "専用のインストールフォルダーを選択してください。ドライブのルート、Windows フォルダー、ユーザープロファイルのルート、リンクを含むフォルダーは使用できません。",
+        "ko": "앱 전용 폴더를 선택하세요. 드라이브 루트, Windows 폴더, 사용자 프로필 루트 또는 파일 시스템 링크가 포함된 폴더는 사용할 수 없습니다.",
+        "es": "Elige una carpeta exclusiva para la aplicación, no la raíz de una unidad, Windows, la raíz del perfil de usuario ni una carpeta con enlaces del sistema de archivos.",
+        "fr": "Choisissez un dossier dédié à l’application, et non la racine d’un disque, le dossier Windows, la racine du profil utilisateur ou un dossier contenant des liens système.",
+        "de": "Wählen Sie einen eigenen Programmordner, kein Laufwerksstammverzeichnis, Windows-Verzeichnis, Benutzerprofil-Stammverzeichnis oder Verzeichnis mit Dateisystemverknüpfungen.",
+        "ru": "Выберите отдельную папку приложения, а не корень диска, папку Windows, корень профиля пользователя или каталог с файловыми ссылками."
+      }
+    },
+    {
+      "source": "截屏",
+      "translations": {
+        "zh-Hans": "截屏",
+        "zh-Hant": "截圖",
+        "en": "Screenshots",
+        "ja": "スクリーンショット",
+        "ko": "스크린샷",
+        "es": "Capturas de pantalla",
+        "fr": "Captures d’écran",
+        "de": "Screenshots",
+        "ru": "Снимки экрана"
+      }
+    },
+    {
+      "source": "仅支持导入图片文件。",
+      "translations": {
+        "zh-Hans": "仅支持导入图片文件。",
+        "zh-Hant": "僅支援匯入圖片檔案。",
+        "en": "Only image files can be imported.",
+        "ja": "画像ファイルのみインポートできます。",
+        "ko": "이미지 파일만 가져올 수 있습니다.",
+        "es": "Solo se pueden importar archivos de imagen.",
+        "fr": "Seuls les fichiers image peuvent être importés.",
+        "de": "Es können nur Bilddateien importiert werden.",
+        "ru": "Можно импортировать только файлы изображений."
+      }
+    },
+    {
+      "source": "关于 Ripo",
+      "translations": {
+        "zh-Hans": "关于 Ripo",
+        "zh-Hant": "關於 Ripo",
+        "en": "About Ripo",
+        "ja": "Ripo について",
+        "ko": "Ripo 정보",
+        "es": "Acerca de Ripo",
+        "fr": "À propos de Ripo",
+        "de": "Über Ripo",
+        "ru": "О Ripo"
+      }
+    },
+    {
+      "source": "关于",
+      "translations": {
+        "zh-Hans": "关于",
+        "zh-Hant": "關於",
+        "en": "About",
+        "ja": "このアプリについて",
+        "ko": "정보",
+        "es": "Acerca de",
+        "fr": "À propos",
+        "de": "Über",
+        "ru": "О программе"
+      }
+    },
+    {
+      "source": "公告",
+      "translations": {
+        "zh-Hans": "公告",
+        "zh-Hant": "公告",
+        "en": "Announcement",
+        "ja": "お知らせ",
+        "ko": "공지",
+        "es": "Aviso",
+        "fr": "Annonce",
+        "de": "Mitteilung",
+        "ru": "Объявление"
+      }
+    },
+    {
+      "source": "正在检查公告…",
+      "translations": {
+        "zh-Hans": "正在检查公告…",
+        "zh-Hant": "正在檢查公告…",
+        "en": "Checking for announcements…",
+        "ja": "お知らせを確認中…",
+        "ko": "공지를 확인하는 중…",
+        "es": "Buscando avisos…",
+        "fr": "Recherche d’annonces…",
+        "de": "Mitteilungen werden geprüft…",
+        "ru": "Проверка объявлений…"
+      }
+    },
+    {
+      "source": "暂无公告。",
+      "translations": {
+        "zh-Hans": "暂无公告。",
+        "zh-Hant": "暫無公告。",
+        "en": "No announcements.",
+        "ja": "お知らせはありません。",
+        "ko": "공지가 없습니다.",
+        "es": "No hay avisos.",
+        "fr": "Aucune annonce.",
+        "de": "Keine Mitteilungen.",
+        "ru": "Объявлений нет."
+      }
+    },
+    {
+      "source": "暂时无法获取公告，联网后可重试。",
+      "translations": {
+        "zh-Hans": "暂时无法获取公告，联网后可重试。",
+        "zh-Hant": "暫時無法取得公告，連線後可重試。",
+        "en": "Announcements are unavailable. Try again when connected.",
+        "ja": "お知らせを取得できません。接続後に再試行してください。",
+        "ko": "공지를 가져올 수 없습니다. 인터넷 연결 후 다시 시도하세요.",
+        "es": "No se pueden obtener los avisos. Vuelve a intentarlo cuando tengas conexión.",
+        "fr": "Les annonces sont indisponibles. Réessayez une fois la connexion rétablie.",
+        "de": "Mitteilungen sind nicht verfügbar. Versuchen Sie es erneut, sobald eine Verbindung besteht.",
+        "ru": "Не удалось получить объявления. Повторите попытку после подключения к сети."
+      }
+    },
+    {
+      "source": "刷新公告",
+      "translations": {
+        "zh-Hans": "刷新公告",
+        "zh-Hant": "重新整理公告",
+        "en": "Refresh announcements",
+        "ja": "お知らせを更新",
+        "ko": "공지 새로 고침",
+        "es": "Actualizar avisos",
+        "fr": "Actualiser les annonces",
+        "de": "Mitteilungen aktualisieren",
+        "ru": "Обновить объявления"
+      }
+    },
+    {
+      "source": "播放速度",
+      "translations": {
+        "zh-Hans": "播放速度",
+        "zh-Hant": "播放速度",
+        "en": "Playback speed",
+        "ja": "再生速度",
+        "ko": "재생 속도",
+        "es": "Velocidad de reproducción",
+        "fr": "Vitesse de lecture",
+        "de": "Wiedergabegeschwindigkeit",
+        "ru": "Скорость воспроизведения"
+      }
+    },
+    {
+      "source": "字幕",
+      "translations": {
+        "zh-Hans": "字幕",
+        "zh-Hant": "字幕",
+        "en": "Subtitles",
+        "ja": "字幕",
+        "ko": "자막",
+        "es": "Subtítulos",
+        "fr": "Sous-titres",
+        "de": "Untertitel",
+        "ru": "Субтитры"
+      }
+    },
+    {
+      "source": "下载列表",
+      "translations": {
+        "zh-Hans": "下载列表",
+        "zh-Hant": "下載清單",
+        "en": "Downloads",
+        "ja": "ダウンロード一覧",
+        "ko": "다운로드 목록",
+        "es": "Descargas",
+        "fr": "Téléchargements",
+        "de": "Downloads",
+        "ru": "Загрузки"
+      }
+    },
+    {
+      "source": "刷新二维码",
+      "translations": {
+        "zh-Hans": "刷新二维码",
+        "zh-Hant": "重新整理 QR 碼",
+        "en": "Refresh QR code",
+        "ja": "QR コードを更新",
+        "ko": "QR 코드 새로고침",
+        "es": "Actualizar código QR",
+        "fr": "Actualiser le code QR",
+        "de": "QR-Code aktualisieren",
+        "ru": "Обновить QR-код"
+      }
+    },
+    {
+      "source": "音频",
+      "translations": {
+        "zh-Hans": "音频",
+        "zh-Hant": "音訊",
+        "en": "Audio",
+        "ja": "音声",
+        "ko": "오디오",
+        "es": "Audio",
+        "fr": "Audio",
+        "de": "Audio",
+        "ru": "Аудио"
+      }
+    },
+    {
+      "source": "本地音频",
+      "translations": {
+        "zh-Hans": "本地音频",
+        "zh-Hant": "本機音訊",
+        "en": "Local audio",
+        "ja": "ローカル音声",
+        "ko": "로컬 오디오",
+        "es": "Audio local",
+        "fr": "Audio local",
+        "de": "Lokale Audiodatei",
+        "ru": "Локальное аудио"
+      }
+    },
+    {
+      "source": "%1 kbps",
+      "translations": {
+        "zh-Hans": "%1 kbps",
+        "zh-Hant": "%1 kbps",
+        "en": "%1 kbps",
+        "ja": "%1 kbps",
+        "ko": "%1 kbps",
+        "es": "%1 kbps",
+        "fr": "%1 kbps",
+        "de": "%1 kbps",
+        "ru": "%1 кбит/с"
+      }
+    },
+    {
+      "source": "正在读取音频信息…",
+      "translations": {
+        "zh-Hans": "正在读取音频信息…",
+        "zh-Hant": "正在讀取音訊資訊…",
+        "en": "Reading audio information…",
+        "ja": "音声情報を読み込んでいます…",
+        "ko": "오디오 정보를 읽는 중…",
+        "es": "Leyendo la información del audio…",
+        "fr": "Lecture des informations audio…",
+        "de": "Audioinformationen werden gelesen…",
+        "ru": "Чтение информации об аудио…"
+      }
+    },
+    {
+      "source": "暂时无法播放此音频。文件可能已损坏，或其编码不受支持。可以重试，或使用系统播放器打开。",
+      "translations": {
+        "zh-Hans": "暂时无法播放此音频。文件可能已损坏，或其编码不受支持。可以重试，或使用系统播放器打开。",
+        "zh-Hant": "暫時無法播放此音訊。檔案可能已損壞，或其編碼不受支援。可以重試，或使用系統播放器開啟。",
+        "en": "This audio cannot be played. The file may be damaged or use an unsupported codec. Try again or open it in your system player.",
+        "ja": "この音声を再生できません。ファイルが破損しているか、コーデックがサポートされていない可能性があります。再試行するか、システムのプレーヤーで開いてください。",
+        "ko": "이 오디오를 재생할 수 없습니다. 파일이 손상되었거나 지원하지 않는 코덱을 사용했을 수 있습니다. 다시 시도하거나 시스템 플레이어로 열어 주세요.",
+        "es": "No se puede reproducir este audio. El archivo puede estar dañado o usar un códec no compatible. Inténtalo de nuevo o ábrelo con el reproductor del sistema.",
+        "fr": "Impossible de lire cet audio. Le fichier est peut-être endommagé ou utilise un codec non pris en charge. Réessayez ou ouvrez-le avec le lecteur du système.",
+        "de": "Diese Audiodatei kann nicht abgespielt werden. Die Datei ist möglicherweise beschädigt oder verwendet einen nicht unterstützten Codec. Versuchen Sie es erneut oder öffnen Sie sie im Systemplayer.",
+        "ru": "Не удалось воспроизвести аудио. Возможно, файл повреждён или использует неподдерживаемый кодек. Повторите попытку или откройте его в системном проигрывателе."
+      }
+    },
+    {
+      "source": "仅支持导入图片、矢量、设计源文件、视频和音频。",
+      "translations": {
+        "zh-Hans": "仅支持导入图片、矢量、设计源文件、视频和音频。",
+        "zh-Hant": "僅支援匯入圖片、向量、設計原始檔、影片與音訊。",
+        "en": "Only images, vectors, design source files, video and audio can be imported.",
+        "ja": "画像、ベクター、デザインのソースファイル、動画、音声のみ読み込めます。",
+        "ko": "이미지, 벡터, 디자인 원본 파일, 비디오 및 오디오만 가져올 수 있습니다.",
+        "es": "Solo se pueden importar imágenes, vectores, archivos fuente de diseño, vídeo y audio.",
+        "fr": "Seuls les images, les vecteurs, les fichiers source de conception, les vidéos et les fichiers audio peuvent être importés.",
+        "de": "Es können nur Bilder, Vektoren, Design-Quelldateien, Videos und Audiodateien importiert werden.",
+        "ru": "Можно импортировать только изображения, векторные файлы, исходники дизайна, видео и аудио."
+      }
+    },
+    {
+      "source": "不是有效的小红书笔记或媒体地址。",
+      "translations": {
+        "zh-Hans": "不是有效的小红书笔记或媒体地址。",
+        "zh-Hant": "不是有效的小紅書筆記或媒體網址。",
+        "en": "This is not a valid Xiaohongshu note or media URL.",
+        "ja": "有効な小紅書の投稿またはメディアURLではありません。",
+        "ko": "유효한 샤오홍슈 노트 또는 미디어 주소가 아닙니다.",
+        "es": "La URL de la nota o del archivo de Xiaohongshu no es válida.",
+        "fr": "L’URL de la note ou du média Xiaohongshu n’est pas valide.",
+        "de": "Die Xiaohongshu-Notiz- oder Medienadresse ist ungültig.",
+        "ru": "Недопустимый адрес заметки или медиа Xiaohongshu."
+      }
+    },
+    {
+      "source": "无法读取这篇笔记的原图或视频。请在浏览器中打开该笔记，完成网站要求的登录或校验后，再拖拽重试。",
+      "translations": {
+        "zh-Hans": "无法读取这篇笔记的原图或视频。请在浏览器中打开该笔记，完成网站要求的登录或校验后，再拖拽重试。",
+        "zh-Hant": "無法讀取這篇筆記的原圖或影片。請在瀏覽器中開啟該筆記，完成網站要求的登入或驗證後，再拖曳重試。",
+        "en": "The original image or video could not be read. Open the note in your browser, complete any login or verification required by the site, then drag it again.",
+        "ja": "投稿の元画像または動画を読み取れません。ブラウザーで投稿を開き、サイトで必要なログインや認証を済ませてから、もう一度ドラッグしてください。",
+        "ko": "노트의 원본 이미지 또는 동영상을 읽을 수 없습니다. 브라우저에서 노트를 열고 사이트에서 요구하는 로그인이나 인증을 마친 후 다시 드래그해 주세요.",
+        "es": "No se pudo leer la imagen original o el vídeo. Abre la nota en el navegador, completa el inicio de sesión o la verificación que solicite el sitio y vuelve a arrastrarla.",
+        "fr": "Impossible de lire l’image d’origine ou la vidéo. Ouvrez la note dans le navigateur, effectuez la connexion ou la vérification demandée par le site, puis faites-la glisser à nouveau.",
+        "de": "Das Originalbild oder Video konnte nicht gelesen werden. Öffnen Sie die Notiz im Browser, melden Sie sich an oder führen Sie die vom Anbieter verlangte Prüfung durch und ziehen Sie die Notiz erneut.",
+        "ru": "Не удалось прочитать оригинал изображения или видео. Откройте заметку в браузере, выполните требуемый сайтом вход или проверку и перетащите её снова."
+      }
+    },
+    {
+      "source": "笔记媒体文件过大：图片上限 32 MB，视频上限 2 GB。",
+      "translations": {
+        "zh-Hans": "笔记媒体文件过大：图片上限 32 MB，视频上限 2 GB。",
+        "zh-Hant": "筆記媒體檔案過大：圖片上限 32 MB，影片上限 2 GB。",
+        "en": "The note media is too large: images up to 32 MB, videos up to 2 GB.",
+        "ja": "投稿のメディアが大きすぎます。画像は32 MB、動画は2 GBまでです。",
+        "ko": "노트 미디어 파일이 너무 큽니다. 이미지는 최대 32 MB, 동영상은 최대 2 GB입니다.",
+        "es": "El archivo es demasiado grande: imágenes de hasta 32 MB y vídeos de hasta 2 GB.",
+        "fr": "Le média est trop volumineux : images jusqu’à 32 Mo, vidéos jusqu’à 2 Go.",
+        "de": "Die Mediendatei ist zu groß: Bilder bis 32 MB, Videos bis 2 GB.",
+        "ru": "Медиафайл слишком большой: изображения — до 32 МБ, видео — до 2 ГБ."
+      }
+    },
+    {
+      "source": "小红书媒体下载失败（HTTP %1）。请重新打开笔记后重试。",
+      "translations": {
+        "zh-Hans": "小红书媒体下载失败（HTTP %1）。请重新打开笔记后重试。",
+        "zh-Hant": "小紅書媒體下載失敗（HTTP %1）。請重新開啟筆記後重試。",
+        "en": "Xiaohongshu media download failed (HTTP %1). Reopen the note and try again.",
+        "ja": "小紅書のメディアのダウンロードに失敗しました（HTTP %1）。投稿を開き直して再試行してください。",
+        "ko": "샤오홍슈 미디어 다운로드에 실패했습니다(HTTP %1). 노트를 다시 열고 재시도해 주세요.",
+        "es": "Error al descargar el archivo de Xiaohongshu (HTTP %1). Vuelve a abrir la nota e inténtalo de nuevo.",
+        "fr": "Échec du téléchargement du média Xiaohongshu (HTTP %1). Rouvrez la note et réessayez.",
+        "de": "Xiaohongshu-Medien konnten nicht heruntergeladen werden (HTTP %1). Öffnen Sie die Notiz erneut und versuchen Sie es noch einmal.",
+        "ru": "Не удалось скачать медиа Xiaohongshu (HTTP %1). Откройте заметку заново и повторите попытку."
+      }
+    },
+    {
+      "source": "正在下载笔记视频",
+      "translations": {
+        "zh-Hans": "正在下载笔记视频",
+        "zh-Hant": "正在下載筆記影片",
+        "en": "Downloading note video",
+        "ja": "投稿の動画をダウンロード中",
+        "ko": "노트 동영상 다운로드 중",
+        "es": "Descargando el vídeo de la nota",
+        "fr": "Téléchargement de la vidéo de la note",
+        "de": "Video der Notiz wird heruntergeladen",
+        "ru": "Скачивание видео заметки"
+      }
+    },
+    {
+      "source": "正在下载笔记的第一张图片",
+      "translations": {
+        "zh-Hans": "正在下载笔记的第一张图片",
+        "zh-Hant": "正在下載筆記的第一張圖片",
+        "en": "Downloading the first image of the note",
+        "ja": "投稿の最初の画像をダウンロード中",
+        "ko": "노트의 첫 번째 이미지 다운로드 중",
+        "es": "Descargando la primera imagen de la nota",
+        "fr": "Téléchargement de la première image de la note",
+        "de": "Erstes Bild der Notiz wird heruntergeladen",
+        "ru": "Скачивание первого изображения заметки"
+      }
+    },
+    {
+      "source": "正在将笔记媒体加入素材库",
+      "translations": {
+        "zh-Hans": "正在将笔记媒体加入素材库",
+        "zh-Hant": "正在將筆記媒體加入素材庫",
+        "en": "Adding note media to the library",
+        "ja": "投稿のメディアをライブラリに追加中",
+        "ko": "노트 미디어를 라이브러리에 추가 중",
+        "es": "Añadiendo el archivo de la nota a la biblioteca",
+        "fr": "Ajout du média de la note à la bibliothèque",
+        "de": "Medien der Notiz werden zur Bibliothek hinzugefügt",
+        "ru": "Добавление медиа заметки в библиотеку"
+      }
+    },
+    {
+      "source": "小红书笔记下载",
+      "translations": {
+        "zh-Hans": "小红书笔记下载",
+        "zh-Hant": "小紅書筆記下載",
+        "en": "Xiaohongshu note download",
+        "ja": "小紅書の投稿をダウンロード",
+        "ko": "샤오홍슈 노트 다운로드",
+        "es": "Descarga de nota de Xiaohongshu",
+        "fr": "Téléchargement de note Xiaohongshu",
+        "de": "Xiaohongshu-Notiz herunterladen",
+        "ru": "Скачивание заметки Xiaohongshu"
+      }
+    },
+    {
+      "source": "已加入下载队列，进度可在 Ripo 底部查看。图组仅保存第一张，视频笔记保存视频。",
+      "translations": {
+        "zh-Hans": "已加入下载队列，进度可在 Ripo 底部查看。图组仅保存第一张，视频笔记保存视频。",
+        "zh-Hant": "已加入下載佇列，進度可在 Ripo 底部查看。圖組僅儲存第一張，影片筆記儲存影片。",
+        "en": "Added to the download queue. View progress at the bottom of Ripo. Image notes save only the first image; video notes save the video.",
+        "ja": "ダウンロード待ちに追加しました。進捗はRipoの下部で確認できます。画像投稿は最初の1枚のみ、動画投稿は動画を保存します。",
+        "ko": "다운로드 대기열에 추가했습니다. Ripo 하단에서 진행 상황을 확인할 수 있습니다. 이미지 노트는 첫 번째 이미지만, 동영상 노트는 동영상을 저장합니다.",
+        "es": "Añadido a la cola. Consulta el progreso en la parte inferior de Ripo. Las notas de imágenes guardan solo la primera; las notas de vídeo guardan el vídeo.",
+        "fr": "Ajouté à la file de téléchargement. Suivez la progression en bas de Ripo. Seule la première image des notes d’images est enregistrée ; les notes vidéo enregistrent la vidéo.",
+        "de": "Zur Download-Warteschlange hinzugefügt. Den Fortschritt sehen Sie unten in Ripo. Bei Bildnotizen wird nur das erste Bild gespeichert, bei Videonotizen das Video.",
+        "ru": "Добавлено в очередь загрузки. Ход загрузки виден внизу Ripo. Для заметок с изображениями сохраняется только первое изображение, для видеозаметок — видео."
+      }
+    },
+    {
+      "source": "询问删除原件",
+      "translations": {
+        "zh-Hans": "询问删除原件",
+        "zh-Hant": "詢問刪除原件",
+        "en": "Ask about deleting originals",
+        "ja": "元ファイルの削除を確認",
+        "ko": "원본 삭제 여부 묻기",
+        "es": "Preguntar si se eliminan los originales",
+        "fr": "Demander si les originaux doivent être supprimés",
+        "de": "Löschen der Originale abfragen",
+        "ru": "Спрашивать об удалении оригиналов"
+      }
+    },
+    {
+      "source": "仅从电脑拖入文件时询问。可保留原件并导入，或确认移动原件；关闭此选项时始终复制并保留原件。",
+      "translations": {
+        "zh-Hans": "仅从电脑拖入文件时询问。可保留原件并导入，或确认移动原件；关闭此选项时始终复制并保留原件。",
+        "zh-Hant": "僅從電腦拖入檔案時詢問。可保留原件並匯入，或確認移動原件；關閉此選項時一律複製並保留原件。",
+        "en": "Ask only when dragging files from your computer. Keep originals and import copies, or confirm moving the originals. When off, originals are always kept.",
+        "ja": "パソコンからファイルをドラッグしたときだけ確認します。元ファイルを残してコピーを読み込むか、元ファイルを移動できます。オフの場合は常に元ファイルを残します。",
+        "ko": "컴퓨터에서 파일을 드래그할 때만 묻습니다. 원본을 유지하고 복사본을 가져오거나 원본 이동을 확인할 수 있습니다. 끄면 원본을 항상 유지합니다.",
+        "es": "Preguntar solo al arrastrar archivos desde el ordenador. Puedes conservar los originales e importar copias o confirmar su traslado. Si se desactiva, siempre se conservan los originales.",
+        "fr": "Demander uniquement pour les fichiers glissés depuis l’ordinateur. Vous pouvez conserver les originaux et importer des copies, ou confirmer leur déplacement. Si l’option est désactivée, les originaux sont toujours conservés.",
+        "de": "Nur beim Ziehen von Dateien vom Computer nachfragen. Originale behalten und Kopien importieren oder das Verschieben bestätigen. Bei deaktivierter Option bleiben Originale immer erhalten.",
+        "ru": "Спрашивать только при перетаскивании файлов с компьютера. Можно сохранить оригиналы и импортировать копии либо подтвердить перемещение. При отключённой опции оригиналы всегда сохраняются."
+      }
+    },
+    {
+      "source": "是否移动本次拖入的原件？\n同磁盘直接移动；不同磁盘先复制并校验，成功后删除原件。仅处理支持导入的文件。\n也可以保留原件并导入。取消或关闭不会导入。",
+      "translations": {
+        "zh-Hans": "是否移动本次拖入的原件？\n同磁盘直接移动；不同磁盘先复制并校验，成功后删除原件。仅处理支持导入的文件。\n也可以保留原件并导入。取消或关闭不会导入。",
+        "zh-Hant": "是否移動這次拖入的原件？\n同磁碟直接移動；不同磁碟先複製並驗證，成功後刪除原件。僅處理支援匯入的檔案。\n也可以保留原件並匯入。取消或關閉不會匯入。",
+        "en": "Move the originals you dragged in?\nOn the same volume, files move directly. Across volumes, files are copied and verified before originals are deleted. Only supported files are processed.\nYou can also keep originals and import copies. Cancel or close to import nothing.",
+        "ja": "ドラッグした元ファイルを移動しますか？\n同じボリュームでは直接移動します。別のボリュームではコピーを検証してから元ファイルを削除します。対応ファイルのみ処理します。\n元ファイルを残して読み込むこともできます。キャンセルまたは閉じると読み込みません。",
+        "ko": "드래그한 원본을 이동할까요?\n같은 볼륨에서는 바로 이동합니다. 다른 볼륨에서는 복사본을 검증한 뒤 원본을 삭제합니다. 지원되는 파일만 처리합니다.\n원본을 유지하고 복사본을 가져올 수도 있습니다. 취소하거나 닫으면 가져오지 않습니다.",
+        "es": "¿Mover los originales arrastrados?\nEn el mismo volumen se mueven directamente. Entre volúmenes se copian y verifican antes de eliminar los originales. Solo se procesan archivos compatibles.\nTambién puedes conservarlos e importar copias. Cancelar o cerrar no importa nada.",
+        "fr": "Déplacer les originaux glissés ?\nSur le même volume, ils sont déplacés directement. Entre volumes, les copies sont vérifiées avant la suppression des originaux. Seuls les fichiers pris en charge sont traités.\nVous pouvez aussi conserver les originaux et importer des copies. Annuler ou fermer n’importe rien.",
+        "de": "Die gezogenen Originale verschieben?\nAuf demselben Volume werden sie direkt verschoben. Zwischen Volumes werden Kopien geprüft, bevor Originale gelöscht werden. Nur unterstützte Dateien werden verarbeitet.\nSie können Originale auch behalten und Kopien importieren. Abbrechen oder Schließen importiert nichts.",
+        "ru": "Переместить перетащенные оригиналы?\nНа одном томе файлы перемещаются напрямую. Между томами копии проверяются перед удалением оригиналов. Обрабатываются только поддерживаемые файлы.\nМожно также сохранить оригиналы и импортировать копии. При отмене или закрытии импорт не выполняется."
+      }
+    },
+    {
+      "source": "移动原件",
+      "translations": {
+        "zh-Hans": "移动原件",
+        "zh-Hant": "移動原件",
+        "en": "Move originals",
+        "ja": "元ファイルを移動",
+        "ko": "원본 이동",
+        "es": "Mover originales",
+        "fr": "Déplacer les originaux",
+        "de": "Originale verschieben",
+        "ru": "Переместить оригиналы"
+      }
+    },
+    {
+      "source": "保留原件并导入",
+      "translations": {
+        "zh-Hans": "保留原件并导入",
+        "zh-Hant": "保留原件並匯入",
+        "en": "Keep originals and import",
+        "ja": "元ファイルを残して読み込む",
+        "ko": "원본 유지 및 가져오기",
+        "es": "Conservar originales e importar",
+        "fr": "Conserver les originaux et importer",
+        "de": "Originale behalten und importieren",
+        "ru": "Сохранить оригиналы и импортировать"
+      }
+    },
+    {
+      "source": "无法转移文件：%1",
+      "translations": {
+        "zh-Hans": "无法转移文件：%1",
+        "zh-Hant": "無法轉移檔案：%1",
+        "en": "Cannot transfer file: %1",
+        "ja": "ファイルを転送できません：%1",
+        "ko": "파일을 전송할 수 없습니다: %1",
+        "es": "No se puede transferir el archivo: %1",
+        "fr": "Impossible de transférer le fichier : %1",
+        "de": "Datei kann nicht übertragen werden: %1",
+        "ru": "Не удалось перенести файл: %1"
+      }
+    },
+    {
+      "source": "原件在复制过程中发生变化，已保留原件并停止该文件导入：%1",
+      "translations": {
+        "zh-Hans": "原件在复制过程中发生变化，已保留原件并停止该文件导入：%1",
+        "zh-Hant": "原件在複製過程中發生變化，已保留原件並停止該檔案匯入：%1",
+        "en": "The original changed during copying. It was kept and this file was not imported: %1",
+        "ja": "コピー中に元ファイルが変更されました。元ファイルを残し、このファイルの読み込みを中止しました：%1",
+        "ko": "복사 중 원본이 변경되었습니다. 원본을 유지하고 이 파일의 가져오기를 중단했습니다: %1",
+        "es": "El original cambió durante la copia. Se conservó y este archivo no se importó: %1",
+        "fr": "L’original a changé pendant la copie. Il a été conservé et ce fichier n’a pas été importé : %1",
+        "de": "Das Original wurde beim Kopieren geändert. Es wurde behalten und diese Datei wurde nicht importiert: %1",
+        "ru": "Оригинал изменился при копировании. Он сохранён, импорт этого файла отменён: %1"
+      }
+    },
+    {
+      "source": "文件已导入，但原件未能安全删除，已保留：%1",
+      "translations": {
+        "zh-Hans": "文件已导入，但原件未能安全删除，已保留：%1",
+        "zh-Hant": "檔案已匯入，但原件未能安全刪除，已保留：%1",
+        "en": "The file was imported, but the original could not be safely deleted and was kept: %1",
+        "ja": "読み込みは完了しましたが、元ファイルを安全に削除できなかったため残しました：%1",
+        "ko": "파일을 가져왔지만 원본을 안전하게 삭제할 수 없어 유지했습니다: %1",
+        "es": "El archivo se importó, pero el original no se pudo eliminar de forma segura y se conservó: %1",
+        "fr": "Le fichier a été importé, mais l’original n’a pas pu être supprimé sans risque et a été conservé : %1",
+        "de": "Die Datei wurde importiert. Das Original konnte nicht sicher gelöscht werden und wurde behalten: %1",
+        "ru": "Файл импортирован, но оригинал не удалось безопасно удалить. Он сохранён: %1"
+      }
+    },
+    {
+      "source": "恢复原件失败，文件已保留在：%1",
+      "translations": {
+        "zh-Hans": "恢复原件失败，文件已保留在：%1",
+        "zh-Hant": "還原原件失敗，檔案已保留在：%1",
+        "en": "The original could not be restored. The file is preserved at: %1",
+        "ja": "元ファイルを復元できませんでした。ファイルの保存先：%1",
+        "ko": "원본을 복원하지 못했습니다. 파일 보관 위치: %1",
+        "es": "No se pudo restaurar el original. El archivo se conserva en: %1",
+        "fr": "Impossible de restaurer l’original. Le fichier est conservé à cet emplacement : %1",
+        "de": "Das Original konnte nicht wiederhergestellt werden. Die Datei bleibt hier erhalten: %1",
+        "ru": "Не удалось восстановить оригинал. Файл сохранён здесь: %1"
+      }
+    },
+    {
+      "source": "不能移动已经位于素材库中的原件。请从软件内部移动素材，或选择保留原件并导入。",
+      "translations": {
+        "zh-Hans": "不能移动已经位于素材库中的原件。请从软件内部移动素材，或选择保留原件并导入。",
+        "zh-Hant": "不能移動已經位於素材庫中的原件。請從軟體內部移動素材，或選擇保留原件並匯入。",
+        "en": "Originals already inside a library cannot be moved this way. Move assets inside the app, or keep originals and import copies.",
+        "ja": "ライブラリ内の元ファイルはこの方法では移動できません。アプリ内で素材を移動するか、元ファイルを残して読み込んでください。",
+        "ko": "이미 라이브러리에 있는 원본은 이 방법으로 이동할 수 없습니다. 앱에서 자료를 이동하거나 원본을 유지하고 복사본을 가져오세요.",
+        "es": "Los originales que ya están en una biblioteca no se pueden mover así. Mueve los recursos desde la aplicación o conserva los originales e importa copias.",
+        "fr": "Les originaux déjà dans une bibliothèque ne peuvent pas être déplacés ainsi. Déplacez les ressources dans l’application ou conservez les originaux et importez des copies.",
+        "de": "Originale in einer Bibliothek können so nicht verschoben werden. Verschieben Sie Medien innerhalb der App oder behalten Sie Originale und importieren Sie Kopien.",
+        "ru": "Оригиналы внутри библиотеки нельзя перемещать таким способом. Переместите материалы в приложении либо сохраните оригиналы и импортируйте копии."
+      }
+    },
+    {
+      "source": "正在移动并导入：%1",
+      "translations": {
+        "zh-Hans": "正在移动并导入：%1",
+        "zh-Hant": "正在移動並匯入：%1",
+        "en": "Moving and importing: %1",
+        "ja": "移動して読み込み中：%1",
+        "ko": "이동 및 가져오는 중: %1",
+        "es": "Moviendo e importando: %1",
+        "fr": "Déplacement et importation : %1",
+        "de": "Verschieben und Importieren: %1",
+        "ru": "Перемещение и импорт: %1"
+      }
+    },
+    {
+      "source": "正在合并笔记视频和声音…",
+      "translations": {
+        "zh-Hans": "正在合并笔记视频和声音…",
+        "zh-Hant": "正在合併筆記影片和聲音…",
+        "en": "Merging note video and audio…",
+        "ja": "ノートの動画と音声を結合しています…",
+        "ko": "노트의 동영상과 오디오를 합치는 중…",
+        "es": "Combinando el vídeo y el audio de la nota…",
+        "fr": "Fusion de la vidéo et de l’audio de la note…",
+        "de": "Video und Audio des Beitrags werden zusammengeführt…",
+        "ru": "Объединение видео и звука публикации…"
+      }
+    },
+    {
+      "source": "强制关闭",
+      "translations": {
+        "zh-Hans": "强制关闭",
+        "zh-Hant": "強制關閉",
+        "en": "Force close",
+        "ja": "強制終了",
+        "ko": "강제 종료",
+        "es": "Forzar cierre",
+        "fr": "Forcer la fermeture",
+        "de": "zwangsweise beenden",
+        "ru": "Принудительно закрыть"
+      }
+    },
+    {
+      "source": "快速笔记本",
+      "translations": {
+        "zh-Hans": "快速笔记本",
+        "zh-Hant": "快速筆記本",
+        "en": "Quick notebook",
+        "ja": "クイックノート",
+        "ko": "빠른 노트",
+        "es": "Bloc de notas rápido",
+        "fr": "Bloc-notes rapide",
+        "de": "Schnellnotizen",
+        "ru": "Быстрые заметки"
+      }
+    },
+    {
+      "source": "此目录仍有正在运行的进程或文件占用。请关闭相关程序后重试卸载。",
+      "translations": {
+        "zh-Hans": "此目录仍有正在运行的进程或文件占用。请关闭相关程序后重试卸载。",
+        "zh-Hant": "此目錄仍有執行中的處理程序或檔案占用。請關閉相關程式後重試解除安裝。",
+        "en": "Processes or file locks remain in this directory. Close the related programs and retry uninstalling.",
+        "ja": "このフォルダーのプロセスまたはファイルが使用中です。関連するプログラムを終了してからアンインストールを再試行してください。",
+        "ko": "이 폴더에 실행 중인 프로세스 또는 사용 중인 파일이 있습니다. 관련 프로그램을 종료한 후 제거를 다시 시도하세요.",
+        "es": "Todavía hay procesos o archivos en uso en esta carpeta. Cierra los programas relacionados y vuelve a intentar la desinstalación.",
+        "fr": "Des processus ou des fichiers sont encore utilisés dans ce dossier. Fermez les programmes concernés, puis relancez la désinstallation.",
+        "de": "In diesem Ordner werden noch Prozesse ausgeführt oder Dateien verwendet. Schließen Sie die betreffenden Programme und versuchen Sie die Deinstallation erneut.",
+        "ru": "В этой папке ещё работают процессы или используются файлы. Закройте соответствующие программы и повторите удаление."
+      }
+    },
+    {
+      "source": "重新检测并关闭占用进程",
+      "translations": {
+        "zh-Hans": "重新检测并关闭占用进程",
+        "zh-Hant": "重新偵測並關閉占用處理程序",
+        "en": "Retry closing file users",
+        "ja": "使用中のプロセスの終了を再試行",
+        "ko": "사용 중인 프로세스 종료 재시도",
+        "es": "Reintentar cerrar procesos",
+        "fr": "Réessayer de fermer les processus",
+        "de": "Prozesse erneut schließen",
+        "ru": "Повторить закрытие процессов"
+      }
+    }
+  ]
+}

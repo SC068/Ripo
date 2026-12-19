@@ -1,0 +1,2 @@
+# Keep the verified native revision and the signed extension byte for byte on Windows.
+* -text

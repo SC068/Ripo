@@ -1,0 +1,208 @@
+/* Ripo shared UI. Business code selects roles; it never supplies CSS. */
+QWidget { color:@text@;background:@bg@;font-size:@font_14@px; }
+QMainWindow,QDialog { background:@bg@; }
+QLabel { background:transparent; }
+QLabel#muted { color:@muted@; }
+QLabel#title { font-size:@font_24@px;font-weight:600; }
+QLabel#section { font-size:@font_12@px;color:@muted@;font-weight:600; }
+QLabel[uiRole="windowTitle"] { font-size:@font_20@px;font-weight:600; }
+QLabel[uiRole="pageTitle"] { font-size:@font_24@px;font-weight:600; }
+QLabel[uiRole="sectionTitle"] { font-size:@font_16@px;font-weight:600; }
+QLabel[uiRole="strong"] { font-size:@font_14@px;font-weight:600; }
+QLabel[uiRole="body"] { font-size:@font_14@px; }
+QLabel[uiRole="bodyMuted"] { font-size:@font_13@px;color:@muted@; }
+QLabel[uiRole="caption"] { font-size:@font_12@px; }
+QLabel[uiRole="captionMuted"] { font-size:@font_12@px;color:@muted@; }
+QLabel[uiRole="error"] { font-size:@font_12@px;color:@danger@; }
+QLabel[uiRole="warning"] { font-size:@font_12@px;color:@warning@; }
+QLabel[uiRole="stepBadge"] { font-size:@font_12@px;font-weight:600;color:@accent@;background:@card@;border-radius:@radius@px; }
+
+/* Surfaces and reusable window chrome. Transparent applies to the widget only. */
+QWidget[uiRole="transparent"],QFrame#windowOutline,QFrame#resizeEdge { background:transparent;border:0; }
+QDialog[uiRole="popup"] { background:transparent; }
+QFrame[uiRole="panel"] { background:@panel@;border:1px solid @line@;border-radius:@panel_radius@px; }
+QFrame[uiRole="card"] { background:@card@;border:1px solid @line@;border-radius:8px; }
+QFrame[uiRole="softCard"] { background:@card@;border:0;border-radius:8px; }
+QFrame[uiRole="divider"] { border:0;background:@line@; }
+QFrame#sidebar,QFrame#inspector { background:@panel@; }
+QFrame#sidebar { border-right:1px solid @line@; }
+QFrame#inspector { border-left:1px solid @line@; }
+QFrame#toolbar { border-bottom:1px solid @line@; }
+QFrame#bottom { border-top:1px solid @line@; }
+QFrame#titleToolbar { background:@bg@; }
+QFrame#windowControls { background:transparent; }
+QFrame#notice { background:@panel@;border:1px solid @line@;border-radius:8px; }
+QDialogButtonBox { background:transparent; }
+
+/* Secondary is the default text action, including buttons made by Qt. */
+QPushButton { background:@button@;border:1px solid @button_line@;border-radius:@radius@px;padding:7px 14px;min-height:20px; }
+QPushButton[uiRole="compactSecondary"] { padding:2px 10px;min-height:20px; }
+QPushButton:hover { background:@hover@;border-color:@muted@; }
+QPushButton[uiRole="secondary"]:checked { background:@selected@;border-color:@accent@;color:@selection_text@; }
+QPushButton[uiRole="secondary"]:checked:hover { background:@hover@;border-color:@accent@;color:@text@; }
+QPushButton:pressed { background:@button_pressed@;border-color:@focus@;color:@text@; }
+QPushButton:disabled { background:@card@;border-color:@line@;color:@muted@; }
+QPushButton[uiRole="primary"],QPushButton#primary { background:@accent@;border-color:@accent@;color:@on_accent@;font-weight:600; }
+QPushButton[uiRole="primary"]:hover,QPushButton#primary:hover { background:@accent_hover@;border-color:@accent_hover@; }
+QPushButton[uiRole="primary"]:pressed,QPushButton#primary:pressed { background:@accent_pressed@;border-color:@accent_pressed@; }
+QPushButton[uiRole="primary"]:disabled,QPushButton#primary:disabled { background:@card@;border-color:@line@;color:@muted@; }
+QPushButton[uiRole="quiet"],QPushButton[uiRole="brand"] { background:transparent;border-color:transparent; }
+QPushButton[uiRole="quiet"]:hover,QPushButton[uiRole="brand"]:hover { background:@hover@; }
+QPushButton[uiRole="quiet"]:pressed,QPushButton[uiRole="brand"]:pressed { background:@button_pressed@; }
+QPushButton[uiRole="brand"] { font-size:@font_20@px;font-weight:600;padding:4px 0;text-align:left; }
+QPushButton[uiRole="breadcrumb"] { border:0;border-radius:@radius@px;background:transparent;padding:4px 9px;min-height:0;color:@muted@; }
+QPushButton[uiRole="breadcrumb"]:hover,QPushButton[uiRole="breadcrumb"][current="true"] { background:@hover@;color:@text@; }
+QPushButton[uiRole="breadcrumb"]:pressed { background:@button_pressed@; }
+QPushButton#filterChip { min-height:0;padding:5px 10px; }
+QPushButton[uiSwatch="true"] { background:transparent;padding:0;min-height:0;border:1px solid @line@;border-radius:11px; }
+QPushButton[uiSwatch="true"]:hover { border-color:@focus@;background:@hover@; }
+
+QToolButton { background:transparent;border:1px solid transparent;border-radius:@radius@px;padding:0; }
+QToolButton:hover { background:@hover@; }
+QToolButton:pressed { background:@button_pressed@;border-color:@focus@; }
+QToolButton:checked { background:@hover@;color:@selection_text@; }
+QToolButton:disabled { color:@muted@; }
+QToolButton[uiRole="compactIcon"],QToolButton[uiRole="tagRemove"] { border:0;padding:0;border-radius:4px; }
+QToolButton[uiRole="tagRemove"]:hover { background:@danger_surface@;border:1px solid @danger@; }
+QToolButton[uiRole="tagRemove"]:pressed { background:@danger_surface@;border:2px solid @danger@; }
+QToolButton[uiRole="tagRemove"][keyboardFocus="true"]:focus { border:1px solid @focus@; }
+QToolButton[uiRole="tagRemove"]:disabled { background:transparent;border:0; }
+QToolButton[uiRole="addTag"] { background:@hover@;border:0;padding:0; }
+QToolButton[uiRole="addTag"]:hover { background:@line@; }
+QToolButton#window_close:hover { background:@close_hover@; }
+QToolButton#window_close:pressed { background:@close_pressed@;border-color:transparent; }
+QToolButton[uiRole="previewArrow"] { background:@overlay@;border:1px solid @overlay_line@;border-radius:12px;padding:0; }
+QToolButton[uiRole="previewArrow"]:hover { background:@overlay_hover@; }
+QToolButton[uiRole="previewArrow"]:pressed { background:@overlay@;border-color:@focus@; }
+QPushButton[keyboardFocus="true"]:focus,QToolButton[keyboardFocus="true"]:focus { border:1px solid @focus@; }
+
+/* Inputs retain the same border, focus and disabled vocabulary. */
+QLineEdit,QPlainTextEdit,QTextEdit,QSpinBox,QComboBox { background:@panel@;border:1px solid @line@;border-radius:@radius@px;padding:7px 9px;selection-background-color:@selected@;selection-color:@selection_text@; }
+QLineEdit:hover:!focus,QPlainTextEdit:hover:!focus,QTextEdit:hover:!focus,QComboBox:hover:!focus,QSpinBox:hover:!focus { border-color:@muted@; }
+QLineEdit:focus,QPlainTextEdit:focus,QTextEdit:focus,QComboBox:focus,QSpinBox:focus { border-color:@accent@; }
+QLineEdit:disabled,QComboBox:disabled,QSpinBox:disabled { background:@card@;color:@muted@;border-color:@line@; }
+QLineEdit#search { background:@card@;padding:5px 8px; }
+QLineEdit#assetName { background:transparent;border:0;padding:2px 0;font-size:@font_15@px;font-weight:600; }
+QLineEdit[uiRole="inlineEditor"] { padding:1px 3px;border:1px solid @accent@;border-radius:3px; }
+QLineEdit[uiRole="inlineEditor"][uiInvalid="true"] { border-color:@warning@; }
+QPlainTextEdit[uiRole="code"] { font-family:'Consolas';font-size:@font_14@px; }
+QComboBox { min-height:18px;padding-right:22px; }
+QComboBox[uiCompact="true"] { padding:4px 22px 4px 10px; }
+QComboBox::drop-down { border:0;width:20px; }
+QComboBox::down-arrow { image:url(":/foldera/down.svg");width:12px;height:12px; }
+QComboBox QAbstractItemView { border:1px solid @line@;selection-background-color:@selected@;selection-color:@selection_text@;padding:5px; }
+QComboBox[activeFilter="true"],QPushButton#filterChip[activeFilter="true"] { border:1px solid @focus@;background:@filter_bg@;color:@filter_text@; }
+QCheckBox { spacing:8px;padding:4px 0; }
+QCheckBox::indicator:hover { border:1px solid @accent@;border-radius:3px; }
+
+/* Shared menus, tabs, scrolling and data views. */
+QMenu { background:@menu@;border:1px solid @line@;border-radius:@panel_radius@px;padding:6px; }
+QMenu::item { padding:8px @menu_item_right_padding@px 8px @menu_item_left_padding@px;border-radius:@radius@px; }
+QMenu::item:selected { background:@selected@;color:@selection_text@; }
+QMenu::separator { height:1px;background:@line@;margin:5px; }
+QMenuBar { background:@panel@; }
+QMenuBar::item:selected { background:@selected@;color:@selection_text@; }
+QTabWidget::pane { border:0;background:transparent; }
+QTabBar::tab { background:transparent;color:@muted@;padding:10px 13px;border:0;border-bottom:2px solid transparent; }
+QTabBar::tab:selected { color:@text@;border-bottom-color:@accent@; }
+QTabBar::tab:hover { color:@text@;background:@hover@; }
+QTabBar::tab:disabled { color:@muted@; }
+QTreeWidget { border:0;background:transparent;outline:none; }
+QTreeWidget::item { height:35px;border-radius:@radius@px;padding-left:3px; }
+QTreeWidget::item:hover { background:@hover@; }
+QTreeWidget::item:selected { background:@selected@;color:@selection_text@; }
+QTreeWidget::branch { background:transparent; }
+QTreeWidget::branch:has-children:closed { image:url(":/foldera/branch_closed.svg"); }
+QTreeWidget::branch:has-children:open { image:url(":/foldera/down.svg"); }
+QTreeWidget[folderTree="true"]::item { border-radius:0; }
+QTreeWidget[folderTree="true"]::item:hover,QTreeWidget[folderTree="true"]::item:selected { background:transparent; }
+QListView { background:transparent;border:0;outline:none; }
+QListWidget#settingsCategories { background:@panel@;padding:8px; }
+QListWidget#settingsCategories::item { min-height:38px;padding:4px 10px;border-radius:@radius@px; }
+QListWidget#settingsCategories::item:hover { background:@hover@; }
+QListWidget#settingsCategories::item:selected { background:@selected@;color:@selection_text@; }
+QListView[uiRole="gallery"] { padding:10px; }
+QScrollArea { background:transparent;border:0; }
+QScrollArea>QWidget>QWidget { background:transparent; }
+QSplitter::handle { background:@line@;width:1px; }
+QSplitter::handle:hover { background:@accent@; }
+QScrollBar:vertical { background:transparent;width:8px;margin:2px; }
+QScrollBar::handle:vertical { background:@line@;border-radius:3px;min-height:35px; }
+QScrollBar::handle:vertical:hover,QScrollBar::handle:horizontal:hover { background:@muted@; }
+QScrollBar:horizontal { background:transparent;height:8px; }
+QScrollBar::handle:horizontal { background:@line@;border-radius:3px;min-width:35px; }
+QScrollBar::add-line,QScrollBar::sub-line { height:0;width:0; }
+QScrollBar::add-page,QScrollBar::sub-page { background:transparent; }
+QSlider { background:transparent;border:0; }
+QSlider::groove:horizontal { height:3px;background:@line@;border:0;border-radius:1px; }
+QSlider::add-page:horizontal { background:@line@;border-radius:1px; }
+QSlider::sub-page:horizontal { background:@accent@;border-radius:1px; }
+QSlider::handle:horizontal { background:@muted@;border:0;width:11px;margin:-4px 0;border-radius:5px; }
+QSlider::handle:horizontal:hover { background:@accent@; }
+QSlider::handle:horizontal:pressed { background:@accent_pressed@; }
+QProgressBar { background:@card@;border:0;border-radius:2px;height:3px; }
+QProgressBar::chunk { background:@accent@;border-radius:2px; }
+QTableWidget { background:@panel@;gridline-color:@line@;border:1px solid @line@;selection-background-color:@selected@;selection-color:@selection_text@; }
+QHeaderView::section { background:@card@;border:0;border-bottom:1px solid @line@;padding:8px;color:@muted@; }
+QHeaderView::section:hover,QTableWidget::item:hover,QListView::item:hover { background:@hover@; }
+QListView[uiRole="panel"]::item { padding:6px 10px;border-radius:@radius@px; }
+QListView[uiRole="panel"]::item:selected { background:@selected@;color:@selection_text@; }
+
+/* Composite widgets consume the same primitives. */
+QWidget#previewPane { background:@canvas@; }
+QFrame#previewToolbar,QFrame#previewFooter { background:@bg@;border:1px solid @line@;border-radius:@radius@px; }
+QFrame#previewFooter QToolButton,QFrame#previewFooter QPushButton { padding:0 6px;min-height:0; }
+QToolButton[uiRole="previewArrow"] { padding:0; }
+
+/* Video controls stay outside the picture, sharing the app's theme and states. */
+QFrame[uiRole="mediaControls"] { background:@panel@;border:1px solid @line@;border-radius:@video_radius@px; }
+QLabel[uiRole="mediaStatus"] { color:@muted@;background:@card@;border:1px solid @line@;border-radius:@radius@px;padding:4px 9px;font-size:@font_12@px; }
+QLabel[uiRole="mediaStatus"][playing="true"] { color:@accent@;background:@filter_bg@; }
+QLabel[uiRole="mediaStatus"][failed="true"] { color:@danger@; }
+QLabel[uiRole="mediaMessage"] { color:@overlay_text@;background:transparent;font-size:@font_14@px; }
+QToolButton[uiRole="mediaPlay"] { background:@accent@;border:1px solid @accent@;border-radius:20px;padding:0; }
+QToolButton[uiRole="mediaPlay"]:hover { background:@accent_hover@;border-color:@accent_hover@; }
+QToolButton[uiRole="mediaPlay"]:pressed { background:@accent_pressed@;border-color:@focus@; }
+QToolButton[uiRole="mediaPlay"]:disabled { background:@card@;border-color:@line@; }
+QToolButton[uiRole="mediaOverlay"] { background:@overlay@;border:1px solid @overlay_line@;border-radius:36px;padding:0; }
+QToolButton[uiRole="mediaOverlay"]:hover { background:@overlay_hover@;border-color:@overlay_muted@; }
+QToolButton[uiRole="mediaOverlay"]:pressed { background:@overlay_pressed@;border-color:@focus@; }
+QToolButton[uiRole="mediaPlay"][keyboardFocus="true"],QToolButton[uiRole="mediaOverlay"][keyboardFocus="true"] { border:2px solid @focus@; }
+QSlider::sub-page:horizontal:disabled,QSlider::handle:horizontal:disabled { background:@muted@; }
+QSlider::handle:horizontal:focus { border:1px solid @focus@; }
+QSlider#videoVolume { background:transparent;border:0; }
+QSlider#videoVolume::groove:horizontal { background:@line@;height:4px;border:0;border-radius:2px; }
+QSlider#videoVolume::add-page:horizontal { background:@line@;border-radius:2px; }
+QSlider#videoVolume::sub-page:horizontal { background:@accent@;border-radius:2px; }
+QSlider#videoVolume::handle:horizontal { background:@text@;border:0;width:10px;margin:-3px 0;border-radius:5px; }
+QSlider#videoVolume::handle:horizontal:hover { background:@accent@; }
+QSlider#videoVolume::handle:horizontal:pressed { background:@accent_pressed@; }
+QSlider#videoVolume::handle:horizontal:focus { border:1px solid @focus@; }
+QSlider#videoVolume::handle:horizontal:disabled,QSlider#videoVolume::sub-page:horizontal:disabled { background:@muted@; }
+QLabel#inspectorPreview { background:@card@;border-radius:8px; }
+QFrame#inspectorFooter { border-top:1px solid @line@; }
+QWidget#inspectorContent,QWidget#inspectorTags,QWidget#inspectorRating,QWidget#inspectorPalette { background:transparent; }
+QLabel#inspectorName { font-size:@font_15@px;font-weight:600; }
+QFrame[uiRole="tagChip"] { background:@hover@;border-radius:@radius@px; }
+QFrame#quickImagePreview { background:@canvas@;border:1px solid @preview_line@;border-radius:8px; }
+
+/* Reusable pictogram picker: stable glyph color, clear hover and selection. */
+QListView[uiRole="iconGrid"] { background:transparent;border:0;padding:4px; }
+QListView[uiRole="iconGrid"]::item { padding:0;border:1px solid transparent;border-radius:@radius@px; }
+QListView[uiRole="iconGrid"]::item:hover { background:@hover@;border-color:@line@; }
+QListView[uiRole="iconGrid"]::item:selected { background:@hover@;border-color:@accent@; }
+QListView[uiRole="iconGrid"]::item:focus { border-color:@focus@; }
+QListView[uiRole="iconGrid"]:disabled { color:@muted@; }
+
+/* Download progress and deliberate multi-part selection reuse the same theme states. */
+QProgressBar[uiRole="downloadProgress"] { background:@line@;border:0;border-radius:3px;min-height:@download_progress_height@px; }
+QProgressBar[uiRole="downloadProgress"]::chunk { background:@accent@;border-radius:3px; }
+QListWidget[uiRole="selectionList"] { background:@panel@;border:1px solid @line@;border-radius:@radius@px;padding:6px;outline:0; }
+QListWidget[uiRole="selectionList"]::item { min-height:@download_choice_height@px;padding:6px 10px;border-bottom:1px solid @line@; }
+QListWidget[uiRole="selectionList"]::item:hover { background:@hover@; }
+QListWidget[uiRole="selectionList"]::item:focus { background:@hover@;border:1px solid @focus@; }
+QListWidget[uiRole="selectionList"]::indicator,QCheckBox[uiRole="selectionList"]::indicator { width:18px;height:18px;border:1px solid @button_line@;border-radius:4px;background:@panel@; }
+QListWidget[uiRole="selectionList"]::indicator:hover,QCheckBox[uiRole="selectionList"]::indicator:hover { border-color:@focus@; }
+QListWidget[uiRole="selectionList"]::indicator:checked,QCheckBox[uiRole="selectionList"]::indicator:checked { background:@accent@;border-color:@accent@;image:url(":/foldera/selection-check.svg"); }
+QCheckBox[uiRole="selectionList"]::indicator:indeterminate { background:@accent@;border-color:@accent@;image:url(":/foldera/selection-partial.svg"); }
+QCheckBox[uiRole="selectionList"]:focus { color:@accent@; }

@@ -1,0 +1,11 @@
+{
+  "extension_name": {
+    "message": "Ripo-Fotosammlung"
+  },
+  "extension_description": {
+    "message": "Ziehen Sie das Seitenbild in das Zustellungsfenster, speichern Sie es in der aktuellen Ripo-Bibliothek und behalten Sie die Quellseite bei."
+  },
+  "extension_action_title": {
+    "message": "Ripo Bilder Sammlung"
+  }
+}

@@ -1,0 +1,4948 @@
+{
+  "version": 1,
+  "default_locale": "zh-Hans",
+  "locales": [
+    "zh-Hans",
+    "zh-Hant",
+    "en",
+    "ja",
+    "ko",
+    "es",
+    "fr",
+    "de",
+    "ru"
+  ],
+  "messages": {
+    "ui.5cbf0decf8ad": {
+      "source": "无法加密保存 API Secret。",
+      "context": "ai_detection"
+    },
+    "ui.56e3bbed6b5a": {
+      "source": "当前系统不支持凭据加密保存。",
+      "context": "ai_detection"
+    },
+    "ui.a3f910422fb3": {
+      "source": "Sightengine 返回了无效的响应。",
+      "context": "ai_detection"
+    },
+    "ui.1c44608fcb61": {
+      "source": "Sightengine 拒绝检测，请检查凭据、额度及图片格式。",
+      "context": "ai_detection"
+    },
+    "ui.65eab7fc9515": {
+      "source": "Sightengine 未返回有效的 AI 概率。",
+      "context": "ai_detection"
+    },
+    "ui.83df337f1a8e": {
+      "source": "请把每个账号的编号和密钥都填好。",
+      "context": "ai_detection"
+    },
+    "ui.b707f3653910": {
+      "source": "配置未能写入，请检查本机文件权限。",
+      "context": "ai_detection"
+    },
+    "ui.bb13e3fb022c": {
+      "source": "不是可检测图片",
+      "context": "ai_detection"
+    },
+    "ui.03854dd7415a": {
+      "source": "文件无法读取",
+      "context": "ai_detection"
+    },
+    "ui.2ff2e4042274": {
+      "source": "图片超过 12 MB 或为空",
+      "context": "ai_detection"
+    },
+    "ui.202dbb78dadf": {
+      "source": "不支持动画",
+      "context": "ai_detection"
+    },
+    "ui.b21d7b2bc7af": {
+      "source": "不支持此图片格式",
+      "context": "ai_detection"
+    },
+    "ui.47d7c1fceb8f": {
+      "source": "请在设置的“AI 生成检测”中填写并保存 Sightengine 账号。",
+      "context": "ai_detection"
+    },
+    "ui.d60476b005bf": {
+      "source": "跳过不支持的图片（静态 JPEG / PNG / WebP / BMP，最大 12 MB）",
+      "context": "ai_detection"
+    },
+    "ui.83f4727f2b46": {
+      "source": "操作已取消。",
+      "context": "ai_detection"
+    },
+    "ui.729fa88e1e86": {
+      "source": "Sightengine 请求超时，已停止；已完成结果已保留。",
+      "context": "ai_detection"
+    },
+    "ui.b9639d55009d": {
+      "source": "Sightengine 响应超出限制，已停止。",
+      "context": "ai_detection"
+    },
+    "ui.283a646aa308": {
+      "source": "Sightengine 身份验证失败，请检查 API User / Secret 及账户权限。",
+      "context": "ai_detection"
+    },
+    "ui.03022bcd5300": {
+      "source": "Sightengine 额度不足或请求受限，已停止；已完成结果已保留。",
+      "context": "ai_detection"
+    },
+    "ui.13a5e8dd873f": {
+      "source": "Sightengine 请求失败（HTTP %1），已停止；请检查网络、额度及图片格式。",
+      "context": "ai_detection"
+    },
+    "ui.510b9102d15f": {
+      "source": "AI 生成检测 %1 / %2",
+      "context": "ai_detection"
+    },
+    "ui.562647c86caf": {
+      "source": "无法重新读取图片。",
+      "context": "ai_detection"
+    },
+    "ui.e12598e3425c": {
+      "source": "无效的检测概率。",
+      "context": "ai_detection"
+    },
+    "ui.60f1b8f3c78a": {
+      "source": "检测请求失败，正在重试…",
+      "context": "ai_detection"
+    },
+    "ui.6e2f04e7f22b": {
+      "source": "全部 %1 组凭据均请求失败，已停止；已完成结果已保留。请检查额度、凭据及网络。",
+      "context": "ai_detection"
+    },
+    "ui.5f0c994f1c49": {
+      "source": "AI 生成检测 %1 / %2 · AI 生成概率 %3%",
+      "context": "ai_detection"
+    },
+    "ui.ab794628b30a": {
+      "source": "Sightengine 服务配置",
+      "context": "ai_settings"
+    },
+    "ui.1bd91a7d0c53": {
+      "source": "已保存",
+      "context": "ai_settings"
+    },
+    "ui.ac114132f1d5": {
+      "source": "账号 %1",
+      "context": "ai_settings"
+    },
+    "ui.f83faae70280": {
+      "source": "移除账号",
+      "context": "ai_settings"
+    },
+    "ui.6a1be012c99c": {
+      "source": "未保存",
+      "context": "ai_settings"
+    },
+    "ui.9849f8536d1f": {
+      "source": "账号编号 · API User",
+      "context": "ai_settings"
+    },
+    "ui.cc577169bb42": {
+      "source": "粘贴账号编号",
+      "context": "ai_settings"
+    },
+    "ui.ce36249088a0": {
+      "source": "密钥 · API Secret",
+      "context": "ai_settings"
+    },
+    "ui.4e1449e7d5e5": {
+      "source": "显示",
+      "context": "ai_settings"
+    },
+    "ui.b52a4868c0f3": {
+      "source": "粘贴完整密钥",
+      "context": "ai_settings"
+    },
+    "ui.09956d09be5d": {
+      "source": "＋ 添加另一个账号",
+      "context": "ai_settings"
+    },
+    "ui.cb2ffe589fe4": {
+      "source": "密钥会加密保存在这台电脑上。检测时，所选图片会发送给 Sightengine。",
+      "context": "ai_settings"
+    },
+    "ui.600c351f9387": {
+      "source": "找到账号信息",
+      "context": "ai_settings"
+    },
+    "ui.c203a8f65af7": {
+      "source": "登录官网，在左边菜单中找到 API keys。",
+      "context": "ai_settings"
+    },
+    "ui.693b8a664ada": {
+      "source": "打开官网 ↗",
+      "context": "ai_settings"
+    },
+    "ui.97d15b3586d9": {
+      "source": "官网菜单中的 API keys 已框出",
+      "context": "ai_settings"
+    },
+    "ui.a2a9ce9f8681": {
+      "source": "复制到左边",
+      "context": "ai_settings"
+    },
+    "ui.0ac4dcc56780": {
+      "source": "账号编号和密钥的复制位置",
+      "context": "ai_settings"
+    },
+    "ui.8f518d378b0c": {
+      "source": "没有密钥？点 New secret 新建一个。记得复制完整内容，不要只复制末尾的几个字。",
+      "context": "ai_settings"
+    },
+    "ui.e51817b9faa9": {
+      "source": "保存，开始筛选",
+      "context": "ai_settings"
+    },
+    "ui.f8e740350303": {
+      "source": "选好图片，在右键菜单中点“AI 生成检测”。超过 60% 的图片会被红色选中；不需要的图片可按 Del 放进回收站。",
+      "context": "ai_settings"
+    },
+    "ui.0fd5f77113b4": {
+      "source": "怎么填写",
+      "context": "ai_settings"
+    },
+    "ui.f5855ca9faca": {
+      "source": "免费次数",
+      "context": "ai_settings"
+    },
+    "ui.1077e7eb35f1": {
+      "source": "账号和密钥",
+      "context": "ai_settings"
+    },
+    "ui.6aa3e009cb17": {
+      "source": "多个账号怎么用",
+      "context": "ai_settings"
+    },
+    "ui.6f3ebd2d3e87": {
+      "source": "补充说明",
+      "context": "ai_settings"
+    },
+    "ui.90967c9fe01b": {
+      "source": "次数与说明",
+      "context": "ai_settings"
+    },
+    "ui.22439a54f4ca": {
+      "source": "AI 生成检测 · 填写帮助",
+      "context": "ai_settings"
+    },
+    "ui.1267a702befb": {
+      "source": "仅发送符合检测条件的图片；费用与额度以服务商为准。",
+      "context": "ai_settings"
+    },
+    "ui.0b79b76c14fd": {
+      "source": "填写帮助",
+      "context": "ai_settings"
+    },
+    "ui.a3030bf8f16d": {
+      "source": "保存",
+      "context": "ai_settings"
+    },
+    "ui.465369d85544": {
+      "source": "先在“AI 打标签”中填写服务地址、密钥和模型并保存。",
+      "context": "ai_tag_merge"
+    },
+    "ui.8bf3dce263db": {
+      "source": "所选标签已变化，请重新选择。",
+      "context": "ai_tag_merge"
+    },
+    "ui.8d157e00ebe9": {
+      "source": "AI 合并标签",
+      "context": "ai_tag_merge"
+    },
+    "ui.30b9f404065d": {
+      "source": "已选中 %1 个标签",
+      "context": "ai_tag_merge"
+    },
+    "ui.c2700285730b": {
+      "source": "选中的标签",
+      "context": "ai_tag_merge"
+    },
+    "ui.419c855c9eeb": {
+      "source": "期望合并后剩余",
+      "context": "ai_tag_merge"
+    },
+    "ui.a3a12345f83a": {
+      "source": "个标签",
+      "context": "ai_tag_merge"
+    },
+    "ui.99e86829bbb2": {
+      "source": "仅合并含义相近的标签",
+      "context": "ai_tag_merge"
+    },
+    "ui.1f9769a5e567": {
+      "source": "使用“AI 打标签”中保存的服务；本次只发送所选标签名称。",
+      "context": "ai_tag_merge"
+    },
+    "ui.a748cc074f78": {
+      "source": "查看详情",
+      "context": "ai_tag_merge"
+    },
+    "ui.cc118b996f6c": {
+      "source": "标签合并详情",
+      "context": "ai_tag_merge"
+    },
+    "ui.2cd0f3be8738": {
+      "source": "取消",
+      "context": "ai_tag_merge"
+    },
+    "ui.fa3b4e00c258": {
+      "source": "生成合并方案",
+      "context": "ai_tag_merge"
+    },
+    "ui.f4c0ddcefc78": {
+      "source": "正在停止，标签尚未修改…",
+      "context": "ai_tag_merge"
+    },
+    "ui.9ad0aac32ea3": {
+      "source": "停止生成",
+      "context": "ai_tag_merge"
+    },
+    "ui.bad31bd710e0": {
+      "source": "正在生成合并方案…",
+      "context": "ai_tag_merge"
+    },
+    "ui.6641047eb381": {
+      "source": "重新生成方案",
+      "context": "ai_tag_merge"
+    },
+    "ui.8b7ad1e2968a": {
+      "source": "已停止，标签未修改。",
+      "context": "ai_tag_merge"
+    },
+    "ui.4d191d08f963": {
+      "source": "方案生成失败，请检查服务配置后重新生成。",
+      "context": "ai_tag_merge"
+    },
+    "ui.81e863932d59": {
+      "source": "没有找到适合合并的标签",
+      "context": "ai_tag_merge"
+    },
+    "ui.c0b3fbff51cc": {
+      "source": "完成",
+      "context": "ai_tag_merge"
+    },
+    "ui.bd6b72de0855": {
+      "source": "确认标签合并方案",
+      "context": "ai_tag_merge"
+    },
+    "ui.cb63a146e56d": {
+      "source": "选中 %1 个 → 合并后 %2 个标签\n%3 组进行合并，%4 个原样保留。",
+      "context": "ai_tag_merge"
+    },
+    "ui.058135707c89": {
+      "source": "确定合并",
+      "context": "ai_tag_merge"
+    },
+    "ui.d484e3b3acd9": {
+      "source": "合并此组",
+      "context": "ai_tag_merge"
+    },
+    "ui.1bcb886711f1": {
+      "source": "合并这些标签",
+      "context": "ai_tag_merge"
+    },
+    "ui.844fdf103310": {
+      "source": "合并后的标签 · 可修改",
+      "context": "ai_tag_merge"
+    },
+    "ui.c9b761c546f7": {
+      "source": "合并后的标签名称",
+      "context": "ai_tag_merge"
+    },
+    "ui.d9e462a6ae68": {
+      "source": "查看理由",
+      "context": "ai_tag_merge"
+    },
+    "ui.090a85f64a8f": {
+      "source": "收起理由",
+      "context": "ai_tag_merge"
+    },
+    "ui.2ed36e539edd": {
+      "source": "将合并到库内已有标签：",
+      "context": "ai_tag_merge"
+    },
+    "ui.4874b55acdb5": {
+      "source": "原样保留 · %1 个",
+      "context": "ai_tag_merge"
+    },
+    "ui.fe52669dcf95": {
+      "source": "所选标签涉及 %1 个素材，其中 %2 个在回收站。仅应用勾选的合并组，可按 Ctrl+Z 撤销。",
+      "context": "ai_tag_merge"
+    },
+    "ui.806d8e7ec6b7": {
+      "source": "选中 %1 个 → 合并后 %2 个标签\n应用 %3 组合并；未勾选的标签原样保留。",
+      "context": "ai_tag_merge"
+    },
+    "ui.4b610d5ee3b8": {
+      "source": "正在应用合并方案…",
+      "context": "ai_tag_merge"
+    },
+    "ui.3f5f3819acea": {
+      "source": "这些标签或引用的素材已有变化。为避免误改，请重新生成并确认方案。",
+      "context": "ai_tag_merge"
+    },
+    "ui.6f65d14fd7dd": {
+      "source": "标签合并未完成，请查看详情后重试。",
+      "context": "ai_tag_merge"
+    },
+    "ui.d8aea282892e": {
+      "source": "标签已合并 · Ctrl+Z 可撤销",
+      "context": "ai_tag_merge"
+    },
+    "ui.611154c2e224": {
+      "source": "方案已生成，尚未应用",
+      "context": "ai_tag_merge"
+    },
+    "ui.d5e7efeb76ab": {
+      "source": "有 %1 张 AI 结果尚未应用",
+      "context": "ai_tag_settings"
+    },
+    "ui.b8784c8dd563": {
+      "source": "重试",
+      "context": "ai_tag_settings"
+    },
+    "ui.33cd4dcb82d1": {
+      "source": "已应用 %1 张结果，跳过 %2 项",
+      "context": "ai_tag_settings"
+    },
+    "ui.fc831d4d6905": {
+      "source": "结果尚未应用，请检查库位置和写入权限",
+      "context": "ai_tag_settings"
+    },
+    "ui.aa6d2493789c": {
+      "source": "AI 结果尚未应用",
+      "context": "ai_tag_settings"
+    },
+    "ui.33039905f83a": {
+      "source": "请等待当前任务完成。",
+      "context": "ai_tag_settings"
+    },
+    "ui.6a92985b6d11": {
+      "source": "请先选择需要打标签的图片。",
+      "context": "ai_tag_settings"
+    },
+    "ui.9834d1be4ea4": {
+      "source": "素材已变化，请重新选择打标签对象",
+      "context": "ai_tag_settings"
+    },
+    "ui.4e699f2565d6": {
+      "source": "AI 结果已保存在：",
+      "context": "ai_tag_settings"
+    },
+    "ui.6908a7950148": {
+      "source": "AI 结果保留在当前窗口，请重试",
+      "context": "ai_tag_settings"
+    },
+    "ui.a3012731b35b": {
+      "source": "AI 打标签已取消，保留 %1 张结果",
+      "context": "ai_tag_settings"
+    },
+    "ui.6e1519c69afd": {
+      "source": "已为 %1 张图片添加标签",
+      "context": "ai_tag_settings"
+    },
+    "ui.07371544285f": {
+      "source": "未完成打标签，完成 %1 张",
+      "context": "ai_tag_settings"
+    },
+    "ui.1221af8bb324": {
+      "source": "，失败 %1 张，跳过 %2 项，未处理 %3 张",
+      "context": "ai_tag_settings"
+    },
+    "ui.bc14c6777f7a": {
+      "source": "。请检查服务配置后重试。",
+      "context": "ai_tag_settings"
+    },
+    "ui.dd657e9eb3cc": {
+      "source": "AI 打标签",
+      "context": "ai_tag_settings"
+    },
+    "ui.257b16f90ecf": {
+      "source": "优先使用当前库已有标签，保留图片原有标签。",
+      "context": "ai_tag_settings"
+    },
+    "ui.cc1781cdb69b": {
+      "source": "服务地址 · Base URL",
+      "context": "ai_tag_settings"
+    },
+    "ui.80165b8d3994": {
+      "source": "密钥 · API Key",
+      "context": "ai_tag_settings"
+    },
+    "ui.ac33827a85ef": {
+      "source": "粘贴 API Key",
+      "context": "ai_tag_settings"
+    },
+    "ui.c98e118e0a43": {
+      "source": "模型",
+      "context": "ai_tag_settings"
+    },
+    "ui.16ac34e06dec": {
+      "source": "选择或输入支持看图的模型名称",
+      "context": "ai_tag_settings"
+    },
+    "ui.83fcfb4c1f2c": {
+      "source": "获取模型",
+      "context": "ai_tag_settings"
+    },
+    "ui.a199e486c27b": {
+      "source": "请选择支持图片识别的模型。",
+      "context": "ai_tag_settings"
+    },
+    "ui.64c6e672a966": {
+      "source": "每张图片的标签数量",
+      "context": "ai_tag_settings"
+    },
+    "ui.477e3eac4043": {
+      "source": "最少",
+      "context": "ai_tag_settings"
+    },
+    "ui.eea3b2d2f03b": {
+      "source": "最多",
+      "context": "ai_tag_settings"
+    },
+    "ui.1df6171636bd": {
+      "source": "同时处理图片数",
+      "context": "ai_tag_settings"
+    },
+    "ui.97390316e0b1": {
+      "source": "同时处理",
+      "context": "ai_tag_settings"
+    },
+    "ui.4f6f26f2dd88": {
+      "source": "张图片",
+      "context": "ai_tag_settings"
+    },
+    "ui.14cd976dee2d": {
+      "source": "密钥加密保存在这台电脑上。使用 AI 打标签 时，所选图片和当前库已有的标签名称会发送到你填写的服务；可在底部停止任务，已完成的标签会保留。",
+      "context": "ai_tag_settings"
+    },
+    "ui.2af105ea28ba": {
+      "source": "先填写服务地址和 API Key，也可以直接输入模型名称。",
+      "context": "ai_tag_settings"
+    },
+    "ui.992b4416c9d2": {
+      "source": "正在读取模型…",
+      "context": "ai_tag_settings"
+    },
+    "ui.8a3f34ba6d81": {
+      "source": "地址或密钥已更改，请重新获取模型。",
+      "context": "ai_tag_settings"
+    },
+    "ui.1d7bff1869e5": {
+      "source": "模型列表读取失败，可重试或直接输入模型名称。",
+      "context": "ai_tag_settings"
+    },
+    "ui.9845993ca4b4": {
+      "source": "模型列表读取失败，请检查服务地址、密钥和网络。",
+      "context": "ai_tag_settings"
+    },
+    "ui.a55d228a9ba2": {
+      "source": "服务没有提供模型列表，请直接输入名称。",
+      "context": "ai_tag_settings"
+    },
+    "ui.9a9cb1cdce4c": {
+      "source": "已读取 %1 个模型。请选择支持图片识别的模型，也可以直接输入名称。",
+      "context": "ai_tag_settings"
+    },
+    "ui.5bbe15ef7821": {
+      "source": "请填写有效的 API Key。",
+      "context": "ai_tags"
+    },
+    "ui.a5ea9f0fc5e0": {
+      "source": "请选择或输入模型名称。",
+      "context": "ai_tags"
+    },
+    "ui.23e346dc2e6d": {
+      "source": "标签数量须为 1–100，最少数量不能大于最多数量。",
+      "context": "ai_tags"
+    },
+    "ui.52fe09d1441b": {
+      "source": "同时处理的图片数量须为 1–100。",
+      "context": "ai_tags"
+    },
+    "ui.97290b5a969d": {
+      "source": "AI 服务响应超时，请稍后重试。",
+      "context": "ai_tags"
+    },
+    "ui.bfbaa02b7679": {
+      "source": "AI 服务返回的内容过大，未采用结果。",
+      "context": "ai_tags"
+    },
+    "ui.1418e9b7b151": {
+      "source": "验证失败，请检查 API Key 和账号权限。",
+      "context": "ai_tags"
+    },
+    "ui.cb6a53e2a250": {
+      "source": "请求受限或额度不足，请稍后重试或检查账户余额。",
+      "context": "ai_tags"
+    },
+    "ui.0d3047558905": {
+      "source": "找不到接口或模型，请检查服务地址和模型名称。",
+      "context": "ai_tags"
+    },
+    "ui.82403ea037c4": {
+      "source": "服务未接受请求，请检查模型是否支持本次任务，以及 OpenAI 兼容接口配置。",
+      "context": "ai_tags"
+    },
+    "ui.cc3a9179fe55": {
+      "source": "AI 服务请求失败（HTTP %1），请检查地址和网络。",
+      "context": "ai_tags"
+    },
+    "ui.a13d529023c7": {
+      "source": "无法连接 AI 服务，请检查地址、网络和证书。",
+      "context": "ai_tags"
+    },
+    "ui.2a5db25fb305": {
+      "source": "图片尺寸过大，请使用较小的图片。",
+      "context": "ai_tags"
+    },
+    "ui.354ff84387d8": {
+      "source": "图片无法读取，请检查格式和文件是否完整。",
+      "context": "ai_tags"
+    },
+    "ui.3d9b6cb7394d": {
+      "source": "图片转换失败或转换后过大。",
+      "context": "ai_tags"
+    },
+    "ui.a2d93c26024a": {
+      "source": "请填写完整的服务地址，例如 https://api.openai.com/v1。",
+      "context": "ai_tags"
+    },
+    "ui.46a383eba1a8": {
+      "source": "配置未能保存，请检查本机文件权限。",
+      "context": "ai_tags"
+    },
+    "ui.297c7eed73b6": {
+      "source": "没有读到模型列表，仍可手动输入模型名称。",
+      "context": "ai_tags"
+    },
+    "ui.2250c0e9f2f3": {
+      "source": "标签数量范围无效。",
+      "context": "ai_tags"
+    },
+    "ui.50234c8610d2": {
+      "source": "AI 服务返回的内容不是有效的识别结果。",
+      "context": "ai_tags"
+    },
+    "ui.8650f63d4f65": {
+      "source": "模型没有返回识别结果。",
+      "context": "ai_tags"
+    },
+    "ui.69592b123bfe": {
+      "source": "模型没有完成标签识别，未采用结果。",
+      "context": "ai_tags"
+    },
+    "ui.ce1dece0fcab": {
+      "source": "模型没有返回标签列表，请换用支持图片识别的模型重试。",
+      "context": "ai_tags"
+    },
+    "ui.2a794b60b022": {
+      "source": "模型只返回了 %1 个有效标签，少于设置的 %2 个，未采用结果。",
+      "context": "ai_tags"
+    },
+    "ui.44bb71426bfb": {
+      "source": "AI 没有返回完整的合并方案，未修改标签。请重新生成。",
+      "context": "ai_tags"
+    },
+    "ui.bfe31ae700e9": {
+      "source": "请选择至少两个标签，期望数量须在 1 与选中数量之间。",
+      "context": "ai_tags"
+    },
+    "ui.f1ddadf19003": {
+      "source": "AI 打标签已处理 %1 / %2 · 正在处理 %3 张",
+      "context": "ai_tags"
+    },
+    "ui.530c85582cb9": {
+      "source": "图片文件不存在或无法读取。",
+      "context": "ai_tags"
+    },
+    "ui.0c43fed40ebe": {
+      "source": "请求格式无效",
+      "context": "application"
+    },
+    "ui.c05578b7846f": {
+      "source": "接收任务已结束或软件已重启，请重试",
+      "context": "application"
+    },
+    "ui.c53042da1749": {
+      "source": "不支持的请求",
+      "context": "application"
+    },
+    "ui.751c16a43a3d": {
+      "source": "文件列表无效",
+      "context": "application"
+    },
+    "ui.2ce5d063bdf2": {
+      "source": "接收任务过多，请稍后重试",
+      "context": "application"
+    },
+    "ui.7a9a6f7017bb": {
+      "source": "目标文件夹已移动，请重试",
+      "context": "application"
+    },
+    "ui.4727079d380d": {
+      "source": "接收文件位置无效",
+      "context": "application"
+    },
+    "ui.d24a487b4542": {
+      "source": "接收浏览器图片",
+      "context": "application"
+    },
+    "ui.bbb717596edb": {
+      "source": "Ripo 窗口唤醒通道启动失败",
+      "context": "application"
+    },
+    "ui.f8e65aeda862": {
+      "source": "只能在完整的文件夹内调整图片位置，请先进入文件夹。",
+      "context": "asset_order"
+    },
+    "ui.443f956af119": {
+      "source": "搜索或筛选结果不能调整图片位置，请清除条件后再拖动。",
+      "context": "asset_order"
+    },
+    "ui.857e2077090c": {
+      "source": "随机显示时不能调整图片位置，请先回到完整的文件夹。",
+      "context": "asset_order"
+    },
+    "ui.93926c36be02": {
+      "source": "按时间排序不能拖动",
+      "context": "asset_order"
+    },
+    "ui.a88bcc0f8aec": {
+      "source": "当前排序方式不能调整图片位置，请先回到文件夹的手动排序。",
+      "context": "asset_order"
+    },
+    "ui.f376adfcf620": {
+      "source": "当前页面不能调整顺序。",
+      "context": "asset_order"
+    },
+    "ui.8a6232c9ae8c": {
+      "source": "素材已发生变化，请重新拖动。",
+      "context": "asset_order"
+    },
+    "ui.dca60869e7d2": {
+      "source": "取消收藏",
+      "context": "asset_view"
+    },
+    "ui.60a53514eb92": {
+      "source": "收藏",
+      "context": "asset_view"
+    },
+    "ui.3ca0b9bc1a73": {
+      "source": "拖动图片到目标文件夹，或右键图片保存到 Ripo。",
+      "context": "browser_support"
+    },
+    "ui.ecce9a7b02db": {
+      "source": " · 网页图片采集",
+      "context": "browser_support"
+    },
+    "ui.215785e84781": {
+      "source": "还没找到 %1，请点“选择浏览器位置”",
+      "context": "browser_support"
+    },
+    "ui.c856cb0b9ed6": {
+      "source": "选择浏览器位置",
+      "context": "browser_support"
+    },
+    "ui.edc3f02843ff": {
+      "source": "安装插件",
+      "context": "browser_support"
+    },
+    "ui.9fada042cf88": {
+      "source": "检查连接",
+      "context": "browser_support"
+    },
+    "ui.73d2c24e5484": {
+      "source": "找不到浏览器位置？右键桌面上的浏览器图标 → 打开文件所在的位置，再选择那个文件夹。便携版可直接选它的文件夹。",
+      "context": "browser_support"
+    },
+    "ui.57cc15c3c8be": {
+      "source": "收起安装步骤",
+      "context": "browser_support"
+    },
+    "ui.bef61679d4fa": {
+      "source": "查看安装步骤",
+      "context": "browser_support"
+    },
+    "ui.74501e7a256f": {
+      "source": "打开扩展和主题",
+      "context": "browser_support"
+    },
+    "ui.bd69696a91e2": {
+      "source": "点击 Firefox 右上角的三条横线 → 扩展和主题。",
+      "context": "browser_support"
+    },
+    "ui.13c5044eba33": {
+      "source": "从文件安装插件",
+      "context": "browser_support"
+    },
+    "ui.0748b4d3540e": {
+      "source": "点击齿轮 → 从文件安装附加组件。点击下方“复制安装位置”，将路径粘贴到文件选择窗口的“文件名”栏，按回车并确认添加。安装后重启 Firefox 仍会保留。",
+      "context": "browser_support"
+    },
+    "ui.7569e2218a6d": {
+      "source": "打开扩展程序管理页面",
+      "context": "browser_support"
+    },
+    "ui.d11cfe9ca331": {
+      "source": "点击 Edge 右上角的三个点 → 扩展 → 管理扩展，然后打开左侧的“开发人员模式”。",
+      "context": "browser_support"
+    },
+    "ui.b9668a6cb59c": {
+      "source": "点击 Chrome 右上角的三个点 → 扩展程序 → 管理扩展程序，然后打开右上角的“开发者模式”。",
+      "context": "browser_support"
+    },
+    "ui.dedaf744353e": {
+      "source": "点击“加载未打包的扩展程序”",
+      "context": "browser_support"
+    },
+    "ui.e1a413039420": {
+      "source": "点击“加载未打包的扩展程序”（部分版本叫“加载已解压的扩展”）。点击下方“复制安装位置”，将路径粘贴到弹出的文件夹选择窗口地址栏，按回车，再点“选择文件夹”。",
+      "context": "browser_support"
+    },
+    "ui.eee729e7384d": {
+      "source": "复制安装位置",
+      "context": "browser_support"
+    },
+    "ui.20705e374990": {
+      "source": "打开插件文件夹",
+      "context": "browser_support"
+    },
+    "ui.b5292c50c146": {
+      "source": "已复制，去浏览器粘贴",
+      "context": "browser_support"
+    },
+    "ui.ae0133abb43e": {
+      "source": "看到“已连接”，就可以用了",
+      "context": "browser_support"
+    },
+    "ui.167eeaa5799b": {
+      "source": "首次安装或更新后，刷新已有网页。新打开网页直接生效。",
+      "context": "browser_support"
+    },
+    "ui.24e46936bae9": {
+      "source": "连接状态待检查",
+      "context": "browser_support"
+    },
+    "ui.79f0e0a34404": {
+      "source": "正在检查连接…",
+      "context": "browser_support"
+    },
+    "ui.a18898508c7b": {
+      "source": "正在准备插件…",
+      "context": "browser_support"
+    },
+    "ui.dbc7b9bdaf26": {
+      "source": "插件准备失败，请重新打开 Ripo 后再试。",
+      "context": "browser_support"
+    },
+    "ui.8838d183f7e9": {
+      "source": "插件准备失败，请重试。",
+      "context": "browser_support"
+    },
+    "ui.c1b029deabb0": {
+      "source": "选择 %1 所在文件夹",
+      "context": "browser_support"
+    },
+    "ui.cc9bb908f001": {
+      "source": "无法读取文件：",
+      "context": "catalog"
+    },
+    "ui.f2aec2cd6eed": {
+      "source": "无法读取文件信息：",
+      "context": "catalog"
+    },
+    "ui.a68e5efc1fee": {
+      "source": "映射离线：",
+      "context": "catalog"
+    },
+    "ui.c88585ed26cc": {
+      "source": "目录无法读取：",
+      "context": "catalog"
+    },
+    "ui.76c3274817e8": {
+      "source": "索引 · ",
+      "context": "catalog"
+    },
+    "ui.906c19547550": {
+      "source": "查找重复 · ",
+      "context": "catalog"
+    },
+    "ui.95ca6f3753b9": {
+      "source": "不支持的图片链接",
+      "context": "clipboard_images"
+    },
+    "ui.d278f3d759b2": {
+      "source": "图片超过 32 MB",
+      "context": "clipboard_images"
+    },
+    "ui.6ba52f928a4a": {
+      "source": "图片下载失败（HTTP %1）",
+      "context": "clipboard_images"
+    },
+    "ui.c5d5f6e24a9a": {
+      "source": "无法连接图片地址：",
+      "context": "clipboard_images"
+    },
+    "ui.23ba2e35420a": {
+      "source": "图片内容为空",
+      "context": "clipboard_images"
+    },
+    "ui.213cc572faa8": {
+      "source": "链接返回的不是有效图片，可能需要登录或禁止下载",
+      "context": "clipboard_images"
+    },
+    "ui.d1e1f85b8511": {
+      "source": "网页图片",
+      "context": "clipboard_images"
+    },
+    "ui.771d51be3589": {
+      "source": "图片_",
+      "context": "clipboard_images"
+    },
+    "ui.2f1a851fcbf4": {
+      "source": "文件不属于目标素材库",
+      "context": "clipboard_images"
+    },
+    "ui.e571968d4d9c": {
+      "source": "目标素材库已移除",
+      "context": "clipboard_images"
+    },
+    "ui.58806ebe0251": {
+      "source": "目标文件夹不存在",
+      "context": "clipboard_images"
+    },
+    "ui.292a9be1f397": {
+      "source": "当前文件夹暂时无法写入，请检查素材库位置。",
+      "context": "clipboard_images"
+    },
+    "ui.2e1a468dc513": {
+      "source": "正在粘贴图片 %1 / %2",
+      "context": "clipboard_images"
+    },
+    "ui.7d436df3c942": {
+      "source": "剪贴板图片无法保存",
+      "context": "clipboard_images"
+    },
+    "ui.c5e3e06c7d2d": {
+      "source": "图片无法保存：",
+      "context": "clipboard_images"
+    },
+    "ui.7474b7364e5a": {
+      "source": "同名图片过多，请更换文件夹",
+      "context": "clipboard_images"
+    },
+    "ui.7bd50d3e29b3": {
+      "source": "无法读取 Eagle 标注：",
+      "context": "eagle_import"
+    },
+    "ui.688433ce2534": {
+      "source": "Eagle 标注有损坏：",
+      "context": "eagle_import"
+    },
+    "ui.0f5637409bd6": {
+      "source": "无法写入新库，请检查空间和文件夹权限。",
+      "context": "eagle_import"
+    },
+    "ui.67bee6acfc3c": {
+      "source": "未命名",
+      "context": "eagle_import"
+    },
+    "ui.3396caa5c45c": {
+      "source": "无法复制 Eagle 原件：",
+      "context": "eagle_import"
+    },
+    "ui.efd7d97feb8b": {
+      "source": "读取原件失败：",
+      "context": "eagle_import"
+    },
+    "ui.318578b04e87": {
+      "source": "写入新库失败，请检查剩余空间。",
+      "context": "eagle_import"
+    },
+    "ui.7f238bfd1d0e": {
+      "source": "无法保存原件副本。",
+      "context": "eagle_import"
+    },
+    "ui.cb3d1a2e95b4": {
+      "source": "Eagle 库文件夹不存在。",
+      "context": "eagle_import"
+    },
+    "ui.5792c18ab5ab": {
+      "source": "请选择 Eagle 库以外的空文件夹。",
+      "context": "eagle_import"
+    },
+    "ui.6ca3b561f5d5": {
+      "source": "这不是 Eagle 库，请选择 .library 文件夹。",
+      "context": "eagle_import"
+    },
+    "ui.9499d613876d": {
+      "source": "目标文件夹已有内容，请选择一个空文件夹。",
+      "context": "eagle_import"
+    },
+    "ui.cd29a657467a": {
+      "source": "无法创建新库。",
+      "context": "eagle_import"
+    },
+    "ui.193baeef2bef": {
+      "source": "Eagle 文件夹标注有重复或缺失的编号。",
+      "context": "eagle_import"
+    },
+    "ui.abeb128b9dd1": {
+      "source": "Eagle 库包含链接文件夹，无法安全转换。",
+      "context": "eagle_import"
+    },
+    "ui.ed6babf1f6db": {
+      "source": "Eagle 素材名称无效：",
+      "context": "eagle_import"
+    },
+    "ui.757295af82da": {
+      "source": "找不到 Eagle 原件：",
+      "context": "eagle_import"
+    },
+    "ui.fbf651be9098": {
+      "source": "Eagle 原件路径无效：",
+      "context": "eagle_import"
+    },
+    "ui.102ccdfa9247": {
+      "source": "素材引用了不存在的 Eagle 文件夹：",
+      "context": "eagle_import"
+    },
+    "ui.0a4bd372a5f9": {
+      "source": "转换 Eagle 库 · %1 项 · %2",
+      "context": "eagle_import"
+    },
+    "ui.50d1f668716f": {
+      "source": "目标文件夹内容已变化，请重新选择空文件夹。",
+      "context": "eagle_import"
+    },
+    "ui.84616fc2dd70": {
+      "source": "目标文件夹无法写入。",
+      "context": "eagle_import"
+    },
+    "ui.25374630c1b3": {
+      "source": "无法完成新库，请检查文件夹权限。",
+      "context": "eagle_import"
+    },
+    "ui.f10ba0152ee0": {
+      "source": "无法移动文件，目标可能重名或正在使用：",
+      "context": "file_operations"
+    },
+    "ui.db8ef544aaeb": {
+      "source": "此位置位于其他磁盘，请使用导出副本。",
+      "context": "file_operations"
+    },
+    "ui.c3f5875ec063": {
+      "source": "素材库不存在。",
+      "context": "file_operations"
+    },
+    "ui.11fc2df19fcd": {
+      "source": "导出路径超出目标文件夹",
+      "context": "file_operations"
+    },
+    "ui.082d2c59dd0c": {
+      "source": "导出副本 · ",
+      "context": "file_operations"
+    },
+    "ui.e4eb83d322bc": {
+      "source": "导出位置已改变",
+      "context": "file_operations"
+    },
+    "ui.46dd0b22a695": {
+      "source": "无法创建导出目录。",
+      "context": "file_operations"
+    },
+    "ui.a392dc4d2d23": {
+      "source": "原文件不存在：",
+      "context": "file_operations"
+    },
+    "ui.cf789ed04abe": {
+      "source": "生成了重复名称：",
+      "context": "file_operations"
+    },
+    "ui.a83af7c20904": {
+      "source": "目标文件已存在：",
+      "context": "file_operations"
+    },
+    "ui.301a44871653": {
+      "source": "重命名失败，部分文件需要恢复：\n",
+      "context": "file_operations"
+    },
+    "ui.fc5fee638483": {
+      "source": "原文件暂时无法访问：",
+      "context": "file_operations"
+    },
+    "ui.95c8eccbec70": {
+      "source": "请选择当前素材库内的文件夹。",
+      "context": "file_operations"
+    },
+    "ui.876d99a02959": {
+      "source": "这个位置已有同名素材，未覆盖：",
+      "context": "file_operations"
+    },
+    "ui.9ac921ecde26": {
+      "source": "移动失败，部分文件需要恢复：\n",
+      "context": "file_operations"
+    },
+    "ui.953b664e5003": {
+      "source": "这个文件夹包含当前素材库，不能再拖入库中。可以拖入其中的具体素材。",
+      "context": "file_operations"
+    },
+    "ui.8a9e045898e6": {
+      "source": "目标位置已改变，已停止添加。",
+      "context": "file_operations"
+    },
+    "ui.780b9d2f0512": {
+      "source": "无法创建文件夹：",
+      "context": "file_operations"
+    },
+    "ui.490e29cd9f1c": {
+      "source": "正在添加 %1 / %2 · %3",
+      "context": "file_operations"
+    },
+    "ui.ec5da30dcee3": {
+      "source": "原图备份路径异常",
+      "context": "file_operations"
+    },
+    "ui.6c93820aa661": {
+      "source": "图片正在编辑，暂时无法删除原图备份",
+      "context": "file_operations"
+    },
+    "ui.b00464cdfd66": {
+      "source": "原图备份路径异常，未删除",
+      "context": "file_operations"
+    },
+    "ui.244d8651d5b7": {
+      "source": "原图备份包含外部链接，未删除",
+      "context": "file_operations"
+    },
+    "ui.2c19ba25bed3": {
+      "source": "原图备份暂时无法删除",
+      "context": "file_operations"
+    },
+    "ui.031ccbb5dc0e": {
+      "source": "原图备份目录暂时无法删除",
+      "context": "file_operations"
+    },
+    "ui.e94c0a4ab119": {
+      "source": "所选素材已发生变化，请重新选择回收站里的素材。",
+      "context": "file_operations"
+    },
+    "ui.df984fa3149a": {
+      "source": "素材文件位置异常，已停止删除。",
+      "context": "file_operations"
+    },
+    "ui.b435a40afb4e": {
+      "source": "素材已发生变化",
+      "context": "file_operations"
+    },
+    "ui.36b9e3503e45": {
+      "source": "素材文件暂时无法删除",
+      "context": "file_operations"
+    },
+    "ui.f2139e1c2ade": {
+      "source": "无法移除导入副本：",
+      "context": "file_operations"
+    },
+    "ui.2e8d5bf6dc51": {
+      "source": "文件夹暂时无法访问。",
+      "context": "file_operations"
+    },
+    "ui.c516677b560d": {
+      "source": "已有同名文件夹，请换一个名称。",
+      "context": "file_operations"
+    },
+    "ui.3bbaa1118587": {
+      "source": "文件夹路径无效。",
+      "context": "file_operations"
+    },
+    "ui.987ef2a063de": {
+      "source": "请选择当前素材库内的目标文件夹。",
+      "context": "file_operations"
+    },
+    "ui.91400344b8b0": {
+      "source": "不能移动素材库根目录。",
+      "context": "file_operations"
+    },
+    "ui.38dea1871f74": {
+      "source": "原文件夹无法访问。",
+      "context": "file_operations"
+    },
+    "ui.0c97f363f2ea": {
+      "source": "不能把文件夹移入自身或其子文件夹。",
+      "context": "file_operations"
+    },
+    "ui.1ec9fae41508": {
+      "source": "目标位置已有同名文件夹：",
+      "context": "file_operations"
+    },
+    "ui.7cd75ae2b8f0": {
+      "source": "目标文件夹无法访问。",
+      "context": "file_operations"
+    },
+    "ui.ae485e43acec": {
+      "source": "不能删除库根目录、链接或无法访问的文件夹。",
+      "context": "file_operations"
+    },
+    "ui.3e2681a3047f": {
+      "source": "文件名,路径,类型,大小,宽,高,标签,评分,收藏,备注,来源\r\n",
+      "context": "file_operations",
+      "structure": "csv_header"
+    },
+    "ui.90cf93eb4b89": {
+      "source": "不是受支持的 整理信息文件。",
+      "context": "file_operations"
+    },
+    "ui.ec8da5d974a7": {
+      "source": "整理信息条目无效。",
+      "context": "file_operations"
+    },
+    "ui.0bbaff8a586d": {
+      "source": "标签格式无效。",
+      "context": "file_operations"
+    },
+    "ui.84619c3c0612": {
+      "source": "评分必须是 0–5。",
+      "context": "file_operations"
+    },
+    "ui.7c7802d8adae": {
+      "source": "文件夹",
+      "context": "gallery"
+    },
+    "ui.3cf0c8219f6a": {
+      "source": "AI 生成概率 ",
+      "context": "gallery"
+    },
+    "ui.8fb4f480bc9d": {
+      "source": "请搭配 Ctrl、Alt 或 Win 使用，也可以单独使用 F1–F24。",
+      "context": "global_shortcut"
+    },
+    "ui.21dec690e91d": {
+      "source": "这个快捷键暂时无法使用，可能已被占用，请换一组。",
+      "context": "global_shortcut"
+    },
+    "ui.af659fa9288c": {
+      "source": "当前系统暂不支持全局快捷键。",
+      "context": "global_shortcut"
+    },
+    "ui.b0cdfab516dd": {
+      "source": "请输入快捷键",
+      "context": "global_shortcut"
+    },
+    "ui.782982a9fdb2": {
+      "source": "点击设置快捷键",
+      "context": "global_shortcut"
+    },
+    "ui.878f9af54ea7": {
+      "source": "无法校验图片：",
+      "context": "image_edit"
+    },
+    "ui.b82a2ce5d9b1": {
+      "source": "无法完整写入图片文件。",
+      "context": "image_edit"
+    },
+    "ui.b0b604757b8c": {
+      "source": "无法保存图片编辑记录：",
+      "context": "image_edit"
+    },
+    "ui.7285eed84eb4": {
+      "source": "图片编辑记录损坏，原图备份保持不变。",
+      "context": "image_edit"
+    },
+    "ui.27f2554fd7ec": {
+      "source": "此格式无法安全写回旋转或翻转结果。",
+      "context": "image_edit"
+    },
+    "ui.2715f10a7e98": {
+      "source": "无法创建原图备份目录。",
+      "context": "image_edit"
+    },
+    "ui.864ad79297f9": {
+      "source": "图片正在由另一项操作保存。",
+      "context": "image_edit"
+    },
+    "ui.93e5cdf88e6c": {
+      "source": "暂不改写动画或多页图片，以免丢失内容。",
+      "context": "image_edit"
+    },
+    "ui.bb77263ec2ac": {
+      "source": "原图备份失败，未修改图片。",
+      "context": "image_edit"
+    },
+    "ui.38bde5702a74": {
+      "source": "无法保存原图备份，未修改图片。",
+      "context": "image_edit"
+    },
+    "ui.1efe4cc3d828": {
+      "source": "无法读取图片编辑记录。",
+      "context": "image_edit"
+    },
+    "ui.b9013d611c33": {
+      "source": "原图备份或编辑记录已改变，未覆盖当前图片。",
+      "context": "image_edit"
+    },
+    "ui.0f753d7ff2ca": {
+      "source": "当前图片与原图备份不一致，未覆盖文件。",
+      "context": "image_edit"
+    },
+    "ui.703fb1655314": {
+      "source": "图片在外部被修改，未覆盖文件。",
+      "context": "image_edit"
+    },
+    "ui.ec510af61885": {
+      "source": "图片在外部被修改，未覆盖文件；原图备份已保留。",
+      "context": "image_edit"
+    },
+    "ui.a68064b114a6": {
+      "source": "无法读取原图备份：",
+      "context": "image_edit"
+    },
+    "ui.b566efc2c587": {
+      "source": "无法创建图片保存临时文件：",
+      "context": "image_edit"
+    },
+    "ui.8e836a23628b": {
+      "source": "图片编码失败，原文件未改变：",
+      "context": "image_edit"
+    },
+    "ui.3799c5a44066": {
+      "source": "无法保存更新后的缩略图，原文件未改变。",
+      "context": "image_edit"
+    },
+    "ui.b24352248e24": {
+      "source": "保存期间图片被外部修改，未覆盖文件。",
+      "context": "image_edit"
+    },
+    "ui.6ea4c14713b6": {
+      "source": "无法保存编辑前的文件，未修改图片",
+      "context": "image_edit"
+    },
+    "ui.a562b52e11cc": {
+      "source": "无法保存图片，原文件未改变：",
+      "context": "image_edit"
+    },
+    "ui.404470fe045a": {
+      "source": "图片写回失败，原文件未改变：",
+      "context": "image_edit"
+    },
+    "ui.06d6a249730e": {
+      "source": "图片保存失败，编辑前副本保存在：",
+      "context": "image_edit"
+    },
+    "ui.606f14a63a56": {
+      "source": "无法恢复图片，编辑前副本保存在：",
+      "context": "image_edit"
+    },
+    "ui.85d9e7809e0c": {
+      "source": "图片已保存，编辑记录将在下次编辑时恢复。\n",
+      "context": "image_edit"
+    },
+    "ui.1ec8b306f4c8": {
+      "source": "选择素材",
+      "context": "inspector"
+    },
+    "ui.fb80cf85fac7": {
+      "source": "添加描述…",
+      "context": "inspector"
+    },
+    "ui.795cbff909c4": {
+      "source": "添加标签",
+      "context": "inspector"
+    },
+    "ui.102d372dabc4": {
+      "source": "添加标签，多个标签用逗号分开",
+      "context": "inspector"
+    },
+    "ui.0c05f998955f": {
+      "source": "标签，逗号分隔 · 回车保存",
+      "context": "inspector"
+    },
+    "ui.96fff2e26c8d": {
+      "source": "评分",
+      "context": "inspector"
+    },
+    "ui.b9bf6916437a": {
+      "source": "文件大小",
+      "context": "inspector"
+    },
+    "ui.246df7d8db84": {
+      "source": "尺寸",
+      "context": "inspector"
+    },
+    "ui.ba40014ff496": {
+      "source": "类型",
+      "context": "inspector"
+    },
+    "ui.f9294e9ea241": {
+      "source": "加入时间",
+      "context": "inspector"
+    },
+    "ui.257bbcc44c83": {
+      "source": "修改时间",
+      "context": "inspector"
+    },
+    "ui.4b04b892476e": {
+      "source": "主色调",
+      "context": "inspector"
+    },
+    "ui.4d1b7b08c878": {
+      "source": "来源链接",
+      "context": "inspector"
+    },
+    "ui.c771248e511f": {
+      "source": "打开",
+      "context": "inspector"
+    },
+    "ui.9d878eb34f37": {
+      "source": "从所选素材移除标签：",
+      "context": "inspector"
+    },
+    "ui.57d855f5b5dc": {
+      "source": "共有标签",
+      "context": "inspector"
+    },
+    "ui.1d0fd5f9336d": {
+      "source": "标签",
+      "context": "inspector"
+    },
+    "ui.781b5f450300": {
+      "source": "编辑将应用到所选 %1 项",
+      "context": "inspector"
+    },
+    "ui.39740fdcbf44": {
+      "source": "添加备注…",
+      "context": "inspector"
+    },
+    "ui.d013d4380d9a": {
+      "source": "备注不同 · 编辑以统一所选素材备注",
+      "context": "inspector"
+    },
+    "ui.bedc164063a3": {
+      "source": "来源不同",
+      "context": "inspector"
+    },
+    "ui.f2632a784b0d": {
+      "source": "不同",
+      "context": "inspector"
+    },
+    "ui.7a41fe9b4345": {
+      "source": " · 点击复制",
+      "context": "inspector"
+    },
+    "ui.b4fd6c828494": {
+      "source": "已复制 ",
+      "context": "inspector"
+    },
+    "ui.febb5c993fdc": {
+      "source": "这个文件夹暂时无法访问。",
+      "context": "library"
+    },
+    "ui.4e2d14e4a792": {
+      "source": "文件名为空、过长或含有非法字符：",
+      "context": "library"
+    },
+    "ui.f8f4b5aa1dcd": {
+      "source": "Windows 保留名称：",
+      "context": "library"
+    },
+    "ui.974ef9ef65f8": {
+      "source": "操作已保存，整理信息尚未完整保存；恢复库位置或写入权限后会重试。\n",
+      "context": "library"
+    },
+    "ui.b2f2ba65b2c1": {
+      "source": "这个素材库已经登记。移动后的素材库请通过“重新定位”选择新位置；原位置仍可用时请直接打开已登记的库。",
+      "context": "library"
+    },
+    "ui.8a26ab9b2ed6": {
+      "source": "无法创建素材库",
+      "context": "library"
+    },
+    "ui.9784bbad34b6": {
+      "source": "此目录已被映射，或与已有映射重叠：\n",
+      "context": "library"
+    },
+    "ui.6d9449d9e9a1": {
+      "source": "新位置与已有映射重叠。",
+      "context": "library"
+    },
+    "ui.242013c8b559": {
+      "source": "已取消扫描",
+      "context": "library_session"
+    },
+    "ui.abb5c6044e01": {
+      "source": "扫描已完成",
+      "context": "library_session"
+    },
+    "ui.ebcd3c3be67f": {
+      "source": "保存整理信息",
+      "context": "library_session"
+    },
+    "ui.e8e08b0f61dd": {
+      "source": "正在取消…",
+      "context": "library_session"
+    },
+    "ui.d81a7dd6cbd5": {
+      "source": "软件正在退出",
+      "context": "library_session"
+    },
+    "ui.0b70325b9c8a": {
+      "source": "索引内存不足",
+      "context": "library_session"
+    },
+    "ui.705591ce0327": {
+      "source": "素材已变化，无法恢复旧顺序",
+      "context": "library_session"
+    },
+    "ui.1f16a84aa449": {
+      "source": "恢复图片顺序",
+      "context": "library_session"
+    },
+    "ui.2e766d41cd93": {
+      "source": "移动图片位置",
+      "context": "library_session"
+    },
+    "ui.e3c14566f210": {
+      "source": "素材已变化，无法应用图片编辑",
+      "context": "library_session"
+    },
+    "ui.cf69dad0ad8b": {
+      "source": "素材已变化，无法撤销或重做图片编辑",
+      "context": "library_session"
+    },
+    "ui.9393fa8872d2": {
+      "source": "编辑图片",
+      "context": "library_session"
+    },
+    "ui.4a49d8befe54": {
+      "source": "恢复素材属性",
+      "context": "library_session"
+    },
+    "ui.889d0763372f": {
+      "source": "编辑素材属性",
+      "context": "library_session"
+    },
+    "ui.2d22af42a79f": {
+      "source": "编辑备注",
+      "context": "library_session"
+    },
+    "ui.938db224979d": {
+      "source": "编辑来源",
+      "context": "library_session"
+    },
+    "ui.71586fef8e9c": {
+      "source": "移入回收站 / 恢复",
+      "context": "library_session"
+    },
+    "ui.6fe8fc1819da": {
+      "source": "移除标签",
+      "context": "library_session"
+    },
+    "ui.af477ff66ee6": {
+      "source": "替换标签",
+      "context": "library_session"
+    },
+    "ui.b01a30e4b06f": {
+      "source": "编辑素材",
+      "context": "library_session"
+    },
+    "ui.764a40f40309": {
+      "source": "保存收藏",
+      "context": "library_session"
+    },
+    "ui.cdcd9666ff73": {
+      "source": "编辑标签",
+      "context": "library_session"
+    },
+    "ui.aac91f154824": {
+      "source": "素材库已关闭。",
+      "context": "library_session"
+    },
+    "ui.f221fa2e5a2c": {
+      "source": "撤销标签操作",
+      "context": "library_session"
+    },
+    "ui.62c99ff83a23": {
+      "source": "重做标签操作",
+      "context": "library_session"
+    },
+    "ui.361bdf3f36e3": {
+      "source": "移入回收站",
+      "context": "library_session"
+    },
+    "ui.dad6f901ce5e": {
+      "source": "素材已变化，未重命名",
+      "context": "library_session"
+    },
+    "ui.0d0cbac2eee5": {
+      "source": "重命名",
+      "context": "library_session"
+    },
+    "ui.abed6e95945f": {
+      "source": "素材已变化，未移动",
+      "context": "library_session"
+    },
+    "ui.7a9f04f0b2df": {
+      "source": "移动素材",
+      "context": "library_session"
+    },
+    "ui.c0fb30a4372f": {
+      "source": "添加素材",
+      "context": "library_session"
+    },
+    "ui.03fdd245b1a2": {
+      "source": "撤销添加",
+      "context": "library_session"
+    },
+    "ui.4a966add2c0b": {
+      "source": "重新添加",
+      "context": "library_session"
+    },
+    "ui.da2f8f756e74": {
+      "source": "重命名文件夹",
+      "context": "library_session"
+    },
+    "ui.ca4d973c0b00": {
+      "source": "停止",
+      "context": "main_window"
+    },
+    "ui.0e17a03e2816": {
+      "source": "扫描已取消",
+      "context": "main_window"
+    },
+    "ui.ca743e8ced8b": {
+      "source": "扫描结束",
+      "context": "main_window"
+    },
+    "ui.320d29eca144": {
+      "source": "：检查 %1 项，更新 %2 项，发现 %3 个问题",
+      "context": "main_window"
+    },
+    "ui.926a50b98ece": {
+      "source": "撤销",
+      "context": "main_window"
+    },
+    "ui.1c0b096ce783": {
+      "source": "已取消，保留 %1 项已完成结果",
+      "context": "main_window"
+    },
+    "ui.30449b04e7cf": {
+      "source": "操作未完成，请查看详情并重试。",
+      "context": "main_window"
+    },
+    "ui.8b8bcb0829a1": {
+      "source": "操作详情",
+      "context": "main_window"
+    },
+    "ui.0e66ab1331a9": {
+      "source": "后退 · Alt+←",
+      "context": "main_window"
+    },
+    "ui.949e1acb627a": {
+      "source": "前进 · Alt+→",
+      "context": "main_window"
+    },
+    "ui.51173c93c6e7": {
+      "source": "临时按加入时间排序",
+      "context": "main_window"
+    },
+    "ui.107affd86c18": {
+      "source": "显示 / 隐藏筛选栏",
+      "context": "main_window"
+    },
+    "ui.e9ca5394b5e5": {
+      "source": "显示 / 隐藏详情面板 · Tab",
+      "context": "main_window"
+    },
+    "ui.3380f0685510": {
+      "source": "搜索素材…",
+      "context": "main_window"
+    },
+    "ui.fa13d4efaf42": {
+      "source": "搜索当前素材库",
+      "context": "main_window"
+    },
+    "ui.440511c32e9c": {
+      "source": "搜索名称、标签、备注与来源 · Ctrl+F",
+      "context": "main_window"
+    },
+    "ui.b5f15473fdc0": {
+      "source": "筛选",
+      "context": "main_window"
+    },
+    "ui.bce2377283c2": {
+      "source": "清除",
+      "context": "main_window"
+    },
+    "ui.267c4a7a86dd": {
+      "source": "全部类型",
+      "context": "main_window"
+    },
+    "ui.070a8016fcc3": {
+      "source": "颜色",
+      "context": "main_window"
+    },
+    "ui.3b730da0ad1a": {
+      "source": "宽度",
+      "context": "main_window"
+    },
+    "ui.f203d577d142": {
+      "source": "不限",
+      "context": "main_window"
+    },
+    "ui.9bc2df46fc49": {
+      "source": "宽度 ≥ 1000 px",
+      "context": "main_window"
+    },
+    "ui.85421723bd99": {
+      "source": "宽度 ≥ 2000 px",
+      "context": "main_window"
+    },
+    "ui.798eb8d829f1": {
+      "source": "宽度 ≥ 4000 px",
+      "context": "main_window"
+    },
+    "ui.7435c96c289f": {
+      "source": "不限评分",
+      "context": "main_window"
+    },
+    "ui.eb3dd74fe389": {
+      "source": "%1 星及以上",
+      "context": "main_window"
+    },
+    "ui.fb431287fce5": {
+      "source": "加入日期",
+      "context": "main_window"
+    },
+    "ui.2b39b90c0558": {
+      "source": "最近 7 天",
+      "context": "main_window"
+    },
+    "ui.c5f1c28c0d5f": {
+      "source": "最近 30 天",
+      "context": "main_window"
+    },
+    "ui.80c3d880f104": {
+      "source": "最近一年",
+      "context": "main_window"
+    },
+    "ui.2b0b0e0779c4": {
+      "source": "按目录层级显示",
+      "context": "main_window"
+    },
+    "ui.394302f6304b": {
+      "source": "只显示当前层的文件和直接子文件夹；取消后汇总后代素材。",
+      "context": "main_window"
+    },
+    "ui.71f72f5b2cf4": {
+      "source": "纯净模式",
+      "context": "main_window"
+    },
+    "ui.9f7f8d01b11a": {
+      "source": "不显示子文件夹",
+      "context": "main_window"
+    },
+    "ui.4ef86fabfb03": {
+      "source": "显示选项",
+      "context": "main_window"
+    },
+    "ui.cb5d682bac3d": {
+      "source": "重置",
+      "context": "main_window"
+    },
+    "ui.57cfd888c172": {
+      "source": "排序与更多操作",
+      "context": "main_window"
+    },
+    "ui.32933d881ee6": {
+      "source": "名称 / 尺寸与大小",
+      "context": "main_window"
+    },
+    "ui.7c8a29747ac3": {
+      "source": "打开素材库",
+      "context": "main_window"
+    },
+    "ui.2c3eaadbf5d4": {
+      "source": "清除筛选条件",
+      "context": "main_window"
+    },
+    "ui.4c228e1f33bc": {
+      "source": "体验示例素材库  →",
+      "context": "main_window"
+    },
+    "ui.2389441cab14": {
+      "source": "标签整理     /     空格预览     /     快速检索",
+      "context": "main_window"
+    },
+    "ui.ef790499363d": {
+      "source": "预览所选素材 · Space",
+      "context": "main_window"
+    },
+    "ui.9949b1fb5f67": {
+      "source": "最大化 / 还原",
+      "context": "main_window"
+    },
+    "ui.cf74210bf641": {
+      "source": "新建库",
+      "context": "main_window"
+    },
+    "ui.bf311829258b": {
+      "source": "打开库",
+      "context": "main_window"
+    },
+    "ui.4cb6d1fe84d7": {
+      "source": "素材顺序未能保存，已恢复原顺序，请重试。",
+      "context": "main_window"
+    },
+    "ui.261eb8e2f1a7": {
+      "source": "素材列表暂时未能加载，请重新打开当前文件夹。",
+      "context": "main_window"
+    },
+    "ui.5edd2a3d3122": {
+      "source": "重新定位素材库",
+      "context": "main_window"
+    },
+    "ui.7c6024e432c5": {
+      "source": "自 %1 起",
+      "context": "Filter condition: all additions since the given date"
+    },
+    "ui.92ba986d3125": {
+      "source": "重新定位素材库…",
+      "context": "main_window"
+    },
+    "ui.5906572bf0ab": {
+      "source": "查找重复素材",
+      "context": "main_window"
+    },
+    "ui.a2d26192ea27": {
+      "source": "打开文件夹，进入素材库",
+      "context": "main_window"
+    },
+    "ui.db33548d08c7": {
+      "source": "素材原件统一保存在库内，分类与标注随库携带。",
+      "context": "main_window"
+    },
+    "ui.e3bad95bcb6f": {
+      "source": "这个素材库暂时离线",
+      "context": "main_window"
+    },
+    "ui.4766a0c6b120": {
+      "source": "连接原磁盘，或选择素材库的新位置。",
+      "context": "main_window"
+    },
+    "ui.351cbe0862c6": {
+      "source": "回收站为空",
+      "context": "main_window"
+    },
+    "ui.820575c764ed": {
+      "source": "移入回收站的素材可在这里恢复。",
+      "context": "main_window"
+    },
+    "ui.12bd8b3b5bd5": {
+      "source": "还没有收藏素材",
+      "context": "main_window"
+    },
+    "ui.30c415d194d7": {
+      "source": "还没有浏览记录",
+      "context": "main_window"
+    },
+    "ui.b181c5ff0575": {
+      "source": "所有素材都已打标签",
+      "context": "main_window"
+    },
+    "ui.6b35d23c2ea3": {
+      "source": "没有找到重复素材",
+      "context": "main_window"
+    },
+    "ui.3a6c54891dd8": {
+      "source": "还没有高评分素材",
+      "context": "main_window"
+    },
+    "ui.019b854d6f88": {
+      "source": "选中素材后按 F 收藏。",
+      "context": "main_window"
+    },
+    "ui.e1a7cad02f4a": {
+      "source": "预览过的素材会按最近使用顺序出现在这里。",
+      "context": "main_window"
+    },
+    "ui.06783cb84721": {
+      "source": "新导入且未打标签的素材会出现在这里。",
+      "context": "main_window"
+    },
+    "ui.9cfc99a2266a": {
+      "source": "运行查找，检查当前库中的重复素材。",
+      "context": "main_window"
+    },
+    "ui.ad6f6f93ff38": {
+      "source": "评分为 4 星及以上的素材会出现在这里。",
+      "context": "main_window"
+    },
+    "ui.ba411edf421c": {
+      "source": "没有符合筛选条件的素材",
+      "context": "main_window"
+    },
+    "ui.a507f05f81bf": {
+      "source": "试试其他关键词，或清除筛选条件查看当前目录。",
+      "context": "main_window"
+    },
+    "ui.74a70b72a1d4": {
+      "source": "正在整理素材…",
+      "context": "main_window"
+    },
+    "ui.9af0a02a24ef": {
+      "source": "这里暂时没有素材",
+      "context": "main_window"
+    },
+    "ui.c16eab36464c": {
+      "source": "将图片或文件拖入这里，添加到当前目录。",
+      "context": "main_window"
+    },
+    "ui.3881e7cd3aa4": {
+      "source": "已选择 %1 个文件夹",
+      "context": "main_window"
+    },
+    "ui.5c677880b89e": {
+      "source": "、%1 个文件",
+      "context": "main_window"
+    },
+    "ui.212e0553fb76": {
+      "source": "已选择 %1 个文件（%2）",
+      "context": "main_window"
+    },
+    "ui.8d97e526441a": {
+      "source": "%1 个文件 · %2 个文件夹",
+      "context": "main_window"
+    },
+    "ui.e3de1b49b619": {
+      "source": "%1 个素材",
+      "context": "main_window"
+    },
+    "ui.7970c42596b5": {
+      "source": "全部素材",
+      "context": "main_window"
+    },
+    "ui.d88f0aeb56de": {
+      "source": "未打标签",
+      "context": "main_window"
+    },
+    "ui.ba35dc23b245": {
+      "source": "回收站",
+      "context": "main_window"
+    },
+    "ui.66b31d98fdd4": {
+      "source": "智能文件夹",
+      "context": "main_window"
+    },
+    "ui.520f886ac6a2": {
+      "source": "最近添加",
+      "context": "main_window"
+    },
+    "ui.39a9046f9c8c": {
+      "source": "最近使用",
+      "context": "main_window"
+    },
+    "ui.07e19dc4ecc2": {
+      "source": "高评分",
+      "context": "main_window"
+    },
+    "ui.9385bfefca58": {
+      "source": "我的收藏",
+      "context": "main_window"
+    },
+    "ui.3b0db02d8063": {
+      "source": "重复文件",
+      "context": "main_window"
+    },
+    "ui.ecf558b91861": {
+      "source": "先打开一个素材库，再把素材拖入这里",
+      "context": "main_window"
+    },
+    "ui.365a6f05c738": {
+      "source": "请选择一个文件夹或只选择素材进行预览",
+      "context": "main_window"
+    },
+    "ui.91a1d31663b9": {
+      "source": "显示主窗口",
+      "context": "main_window"
+    },
+    "ui.498e1d59b4d7": {
+      "source": "退出",
+      "context": "main_window"
+    },
+    "ui.241e2b37366c": {
+      "source": "生成了重复名称",
+      "context": "owned_files"
+    },
+    "ui.8c8d4c5f2ac4": {
+      "source": "请先恢复素材所在的文件夹",
+      "context": "owned_files"
+    },
+    "ui.d1c20534e069": {
+      "source": "已有同名素材",
+      "context": "owned_files"
+    },
+    "ui.d5b677a63b16": {
+      "source": "不能把素材库自身加入库中",
+      "context": "owned_files"
+    },
+    "ui.50ccd27ab140": {
+      "source": "添加素材 · ",
+      "context": "owned_files"
+    },
+    "ui.21abd02e7d17": {
+      "source": "无法移除导入副本",
+      "context": "owned_files"
+    },
+    "ui.d81a0bc3d2b2": {
+      "source": "文件夹不存在",
+      "context": "owned_files"
+    },
+    "ui.375dfb88abf6": {
+      "source": "已有同名文件夹",
+      "context": "owned_files"
+    },
+    "ui.9064c6f3fb28": {
+      "source": "不能移入自身或覆盖同名文件夹",
+      "context": "owned_files"
+    },
+    "ui.2e100f67ae54": {
+      "source": "文件夹已变化，请重新选择",
+      "context": "owned_files"
+    },
+    "ui.e58d62c02b0e": {
+      "source": "请选择回收站里的文件夹",
+      "context": "owned_files"
+    },
+    "ui.367f27ea1e3f": {
+      "source": "无法读取素材库信息",
+      "context": "owned_library"
+    },
+    "ui.7fee0703e1c1": {
+      "source": "无法保存素材库标注：",
+      "context": "owned_library"
+    },
+    "ui.23d099c5f983": {
+      "source": "素材库不存在",
+      "context": "owned_library"
+    },
+    "ui.bb0926f988cc": {
+      "source": "素材库离线，请重新定位素材库",
+      "context": "owned_library"
+    },
+    "ui.7cdf93e655ea": {
+      "source": "所选文件夹不是原来的素材库，未写入任何内容",
+      "context": "owned_library"
+    },
+    "ui.0cca7dcaa56e": {
+      "source": "无法创建文件夹",
+      "context": "owned_library"
+    },
+    "ui.149b689dd63d": {
+      "source": "无法保存素材原件：",
+      "context": "owned_library"
+    },
+    "ui.d04fcbda737f": {
+      "source": "加载中",
+      "context": "preview"
+    },
+    "ui.7729964d786e": {
+      "source": "这个格式暂时无法预览",
+      "context": "preview"
+    },
+    "ui.bcf200709dbc": {
+      "source": "上一张",
+      "context": "preview_pane"
+    },
+    "ui.dcd4eb027369": {
+      "source": "下一张",
+      "context": "preview_pane"
+    },
+    "ui.36e17103daad": {
+      "source": "无法播放此文件，请尝试用默认应用打开。",
+      "context": "preview_pane"
+    },
+    "ui.e8a6c6f7dcb3": {
+      "source": "用默认应用打开",
+      "context": "preview_pane"
+    },
+    "ui.f03e2b5312a8": {
+      "source": "播放 / 暂停",
+      "context": "preview_pane"
+    },
+    "ui.8bf8b9780d34": {
+      "source": "音量",
+      "context": "preview_pane"
+    },
+    "ui.529e9501f8b5": {
+      "source": "字体试排 · 可编辑示例文字",
+      "context": "preview_pane"
+    },
+    "ui.de30a41e94ab": {
+      "source": "Design is how it works.\n\nRipo · 让灵感井然有序\n\nABCDEFGHIJKLMNOPQRSTUVWXYZ\nabcdefghijklmnopqrstuvwxyz\n0123456789  !@#$%&*",
+      "context": "preview_pane"
+    },
+    "ui.1298d5ced763": {
+      "source": "使用默认应用打开",
+      "context": "preview_pane"
+    },
+    "ui.b88f02974ea0": {
+      "source": "上一项",
+      "context": "preview_pane"
+    },
+    "ui.f8baad25a051": {
+      "source": "下一项",
+      "context": "preview_pane"
+    },
+    "ui.53c9aca4b68c": {
+      "source": "适应",
+      "context": "preview_pane"
+    },
+    "ui.051836569928": {
+      "source": "编辑",
+      "context": "preview_pane"
+    },
+    "ui.e5106262bb85": {
+      "source": "顺时针旋转",
+      "context": "preview_pane"
+    },
+    "ui.4248b894b2b3": {
+      "source": "上下翻转",
+      "context": "preview_pane"
+    },
+    "ui.0e02a4846155": {
+      "source": "左右翻转",
+      "context": "preview_pane"
+    },
+    "ui.57e43dca0ebb": {
+      "source": "打开素材库文件夹",
+      "context": "preview_pane"
+    },
+    "ui.a11b0dd25539": {
+      "source": "暂不支持预览此格式",
+      "context": "preview_pane"
+    },
+    "ui.1fd384f747e2": {
+      "source": "文件无法读取，请检查文件是否被移动或删除。",
+      "context": "preview_pane"
+    },
+    "ui.f62c89041d1e": {
+      "source": "素材库离线，请连接磁盘或重新定位素材库。",
+      "context": "preview_pane"
+    },
+    "ui.d2861c933892": {
+      "source": "文件无法读取，可尝试用默认应用打开。",
+      "context": "preview_pane"
+    },
+    "ui.3b362dda5484": {
+      "source": "   ·   %1 页",
+      "context": "preview_pane"
+    },
+    "ui.b9234fde1f66": {
+      "source": "\n\n[仅预览前 512 KB]",
+      "context": "preview_pane"
+    },
+    "ui.bab66c6a94e2": {
+      "source": "设置 · Ripo",
+      "context": "settings_panel"
+    },
+    "ui.dfb699c54378": {
+      "source": "设置分类",
+      "context": "settings_panel"
+    },
+    "ui.40fae00b7c6d": {
+      "source": "常规",
+      "context": "settings_panel"
+    },
+    "ui.e831b64fabc4": {
+      "source": "浏览器插件",
+      "context": "settings_panel"
+    },
+    "ui.fe19ae54d626": {
+      "source": "AI 生成检测",
+      "context": "settings_panel"
+    },
+    "ui.a57cfcb8428d": {
+      "source": "帮助",
+      "context": "settings_panel"
+    },
+    "ui.df3d58c7d84b": {
+      "source": "设置",
+      "context": "settings_panel"
+    },
+    "ui.77b17fc4a52a": {
+      "source": "关闭设置",
+      "context": "settings_panel"
+    },
+    "ui.d4d8007b9c47": {
+      "source": "呼出Ripo",
+      "context": "settings_panel"
+    },
+    "ui.a6b75d068032": {
+      "source": "深色",
+      "context": "settings_panel"
+    },
+    "ui.aa0819dfc4d8": {
+      "source": "浅色",
+      "context": "settings_panel"
+    },
+    "ui.86a63f23a076": {
+      "source": "外观",
+      "context": "settings_panel"
+    },
+    "ui.d59e4fab6914": {
+      "source": "请先打开素材库。",
+      "context": "tag_operations"
+    },
+    "ui.3611cf3325be": {
+      "source": "合并方案不完整或有冲突，未修改标签。请重新生成，或检查是否有重名、空白的合并名称。",
+      "context": "tag_operations"
+    },
+    "ui.174b694ad420": {
+      "source": "整理信息尚未完整保存，将自动重试。详细原因：",
+      "context": "tag_operations"
+    },
+    "ui.b5ec54fcd414": {
+      "source": "标签名称请输入 1～80 个字。",
+      "context": "tag_operations"
+    },
+    "ui.2dd59be271e4": {
+      "source": "这个标签已被移除，请重新选择。",
+      "context": "tag_operations"
+    },
+    "ui.d4d88c40127f": {
+      "source": "已有同名标签，请换一个名称。",
+      "context": "tag_operations"
+    },
+    "ui.39932f24fe11": {
+      "source": "文件",
+      "context": "window_commands"
+    },
+    "ui.8477b6950442": {
+      "source": "打开素材库…",
+      "context": "window_commands"
+    },
+    "ui.5fdfb364722b": {
+      "source": "切换素材库",
+      "context": "window_commands"
+    },
+    "ui.90126dd6508f": {
+      "source": "在资源管理器打开当前库",
+      "context": "window_commands"
+    },
+    "ui.d2e1178f7a3d": {
+      "source": "关闭当前素材库",
+      "context": "window_commands"
+    },
+    "ui.a16e62700f89": {
+      "source": "导出所选素材副本…",
+      "context": "window_commands"
+    },
+    "ui.24f7eaa4cd84": {
+      "source": "导出当前库整理信息…",
+      "context": "window_commands"
+    },
+    "ui.1b87e341c6a8": {
+      "source": "导出当前视图整理信息…",
+      "context": "window_commands"
+    },
+    "ui.add0b764d629": {
+      "source": "导入整理信息…",
+      "context": "window_commands"
+    },
+    "ui.dbfd0764e83a": {
+      "source": "关闭窗口（隐藏到托盘）",
+      "context": "window_commands"
+    },
+    "ui.03717b6f1070": {
+      "source": "重做",
+      "context": "window_commands"
+    },
+    "ui.3a5040b68abf": {
+      "source": "全选",
+      "context": "window_commands"
+    },
+    "ui.0b28fc7ccbd4": {
+      "source": "复制文件",
+      "context": "window_commands"
+    },
+    "ui.335179267471": {
+      "source": "粘贴",
+      "context": "window_commands"
+    },
+    "ui.3e11925eb6cf": {
+      "source": "复制文件路径",
+      "context": "window_commands"
+    },
+    "ui.bfd3f6070f7d": {
+      "source": "移动到文件夹…",
+      "context": "window_commands"
+    },
+    "ui.76f9f0c02532": {
+      "source": "删除所选项",
+      "context": "window_commands"
+    },
+    "ui.1c5c06713870": {
+      "source": "视图",
+      "context": "window_commands"
+    },
+    "ui.a0a3a81af84c": {
+      "source": "搜索当前库",
+      "context": "window_commands"
+    },
+    "ui.de9fdddf948d": {
+      "source": "详情面板",
+      "context": "window_commands"
+    },
+    "ui.657d9cbf45ec": {
+      "source": "清除筛选",
+      "context": "window_commands"
+    },
+    "ui.89e906481e9f": {
+      "source": "素材库",
+      "context": "window_commands"
+    },
+    "ui.daf5103f90cc": {
+      "source": "重新扫描",
+      "context": "window_commands"
+    },
+    "ui.13654f529463": {
+      "source": "查找当前库的重复素材",
+      "context": "window_commands"
+    },
+    "ui.c7e58f26af6c": {
+      "source": "保存为智能集合",
+      "context": "window_commands"
+    },
+    "ui.a369949c8b98": {
+      "source": "重命名当前库",
+      "context": "window_commands"
+    },
+    "ui.46f955f299a8": {
+      "source": "素材库名称不能为空。",
+      "context": "window_commands"
+    },
+    "ui.f7d5d6b1de53": {
+      "source": "重新定位库文件夹…",
+      "context": "window_commands"
+    },
+    "ui.6edc209ab261": {
+      "source": "选择素材库的新位置",
+      "context": "window_commands"
+    },
+    "ui.02426406663b": {
+      "source": "连接素材库",
+      "context": "window_commands"
+    },
+    "ui.d08c60827947": {
+      "source": "从最近记录移除当前库",
+      "context": "window_commands"
+    },
+    "ui.fa78dada04bf": {
+      "source": "已从最近记录移除，文件和整理信息都保留",
+      "context": "window_commands"
+    },
+    "ui.ae54444218f2": {
+      "source": "查看扫描详情",
+      "context": "window_commands"
+    },
+    "ui.783a9e3ae470": {
+      "source": "扫描详情",
+      "context": "window_commands"
+    },
+    "ui.0af79a9f926a": {
+      "source": "最近一次扫描没有需要处理的问题。",
+      "context": "window_commands"
+    },
+    "ui.6da0c434e651": {
+      "source": "操作与快捷键",
+      "context": "window_commands"
+    },
+    "ui.f68dc06905f0": {
+      "source": "体验示例库",
+      "context": "window_commands"
+    },
+    "ui.a2a6b3f0ef9d": {
+      "source": "关于 Ripo",
+      "context": "window_commands"
+    },
+    "ui.00d212294cf8": {
+      "source": "Ripo 1.1\n\n让灵感井然有序。\n整理、收藏与发现你的素材。",
+      "context": "window_commands"
+    },
+    "ui.322c03d00541": {
+      "source": "移动所选 %1 项",
+      "context": "window_commands"
+    },
+    "ui.42ee2863b6d7": {
+      "source": "根目录",
+      "context": "window_commands"
+    },
+    "ui.4af28f729d6b": {
+      "source": "当前位置：",
+      "context": "window_commands"
+    },
+    "ui.fd1fdf8448cd": {
+      "source": "不能移动到自身或子文件夹",
+      "context": "window_commands"
+    },
+    "ui.cfed907ec0a9": {
+      "source": "已在此文件夹",
+      "context": "window_commands"
+    },
+    "ui.49050e3651ef": {
+      "source": "目标已有同名文件夹",
+      "context": "window_commands"
+    },
+    "ui.5273573f76b1": {
+      "source": "所选素材已在此文件夹",
+      "context": "window_commands"
+    },
+    "ui.c7db4b0e1703": {
+      "source": "同名素材将自动重命名，不覆盖已有素材",
+      "context": "window_commands"
+    },
+    "ui.2ddcb0158c8a": {
+      "source": "移动到此处",
+      "context": "window_commands"
+    },
+    "ui.7383d2b307f9": {
+      "source": "请选择目标文件夹",
+      "context": "window_commands"
+    },
+    "ui.3fd47edce45b": {
+      "source": "关闭",
+      "context": "window_commands"
+    },
+    "ui.19b92340f2c0": {
+      "source": "库名称",
+      "context": "window_commands"
+    },
+    "ui.50ef2f4cf6a4": {
+      "source": "新建",
+      "context": "window_commands"
+    },
+    "ui.645c2f969779": {
+      "source": "新素材库",
+      "context": "window_commands"
+    },
+    "ui.660c0cfdcd69": {
+      "source": "这里已经有文件了，请换一个库名称，或用「选择库」打开。",
+      "context": "window_commands"
+    },
+    "ui.98e60c1a52b5": {
+      "source": "无法创建素材库，请换一个存放位置。",
+      "context": "window_commands"
+    },
+    "ui.74ba312c5701": {
+      "source": "选择 Eagle 库（.library 文件夹）",
+      "context": "window_commands"
+    },
+    "ui.7e006e073db4": {
+      "source": "请选择 Eagle 的 .library 文件夹。",
+      "context": "window_commands"
+    },
+    "ui.6131e63ae808": {
+      "source": "选择新库的空文件夹",
+      "context": "window_commands"
+    },
+    "ui.ab3a9ed960a2": {
+      "source": "请选择已有素材库以外的空文件夹。",
+      "context": "window_commands"
+    },
+    "ui.7fef6d72420a": {
+      "source": "导入 Eagle 库",
+      "context": "window_commands"
+    },
+    "ui.37aa814842aa": {
+      "source": "选择库",
+      "context": "window_commands"
+    },
+    "ui.b6d7cbc94dba": {
+      "source": "最近打开",
+      "context": "window_commands"
+    },
+    "ui.721c8f791e1c": {
+      "source": "当前库操作",
+      "context": "window_commands"
+    },
+    "ui.0d9504be7567": {
+      "source": "选择标签",
+      "context": "window_commands"
+    },
+    "ui.4ce456272d25": {
+      "source": "搜索标签…",
+      "context": "window_commands"
+    },
+    "ui.b709cb12f0ab": {
+      "source": "全部标签",
+      "context": "window_commands"
+    },
+    "ui.85111a4afcaa": {
+      "source": "全部颜色",
+      "context": "window_commands"
+    },
+    "ui.791cd21aacaa": {
+      "source": "临时排序：最新加入在前",
+      "context": "window_commands"
+    },
+    "ui.b44ae4f7caad": {
+      "source": "最近使用在前",
+      "context": "window_commands"
+    },
+    "ui.a96c9a854190": {
+      "source": "排序",
+      "context": "window_commands"
+    },
+    "ui.0f59d3742e06": {
+      "source": "自定义顺序",
+      "context": "window_commands"
+    },
+    "ui.273c65ddc3f1": {
+      "source": "文件名称",
+      "context": "window_commands"
+    },
+    "ui.9a8457b3dc84": {
+      "source": "文件类型",
+      "context": "window_commands"
+    },
+    "ui.604821e717f4": {
+      "source": "像素尺寸",
+      "context": "window_commands"
+    },
+    "ui.1c75508642bc": {
+      "source": "随机顺序",
+      "context": "window_commands"
+    },
+    "ui.8c7b417de5c5": {
+      "source": "加入时间 · 最早在前",
+      "context": "window_commands"
+    },
+    "ui.84c6414fa6ba": {
+      "source": "加入时间 · 最新在前",
+      "context": "window_commands"
+    },
+    "ui.f963a1a9ce46": {
+      "source": "修改时间 · 最早在前",
+      "context": "window_commands"
+    },
+    "ui.70b568393ae5": {
+      "source": "修改时间 · 最新在前",
+      "context": "window_commands"
+    },
+    "ui.4860c5c16154": {
+      "source": "名称 A→Z",
+      "context": "window_commands"
+    },
+    "ui.280c1518844b": {
+      "source": "名称 Z→A",
+      "context": "window_commands"
+    },
+    "ui.c5255e18cd95": {
+      "source": "小文件在前",
+      "context": "window_commands"
+    },
+    "ui.1d4e0bcfcec4": {
+      "source": "大文件在前",
+      "context": "window_commands"
+    },
+    "ui.11dc50218bfa": {
+      "source": "低评分在前",
+      "context": "window_commands"
+    },
+    "ui.3a14813af506": {
+      "source": "高评分在前",
+      "context": "window_commands"
+    },
+    "ui.b57f1866fe78": {
+      "source": "格式 A→Z",
+      "context": "window_commands"
+    },
+    "ui.a29ad9117a50": {
+      "source": "格式 Z→A",
+      "context": "window_commands"
+    },
+    "ui.314fc08127cd": {
+      "source": "小尺寸在前",
+      "context": "window_commands"
+    },
+    "ui.86a8df37be9f": {
+      "source": "大尺寸在前",
+      "context": "window_commands"
+    },
+    "ui.c2fb4c34d471": {
+      "source": "最新在前",
+      "context": "window_commands"
+    },
+    "ui.c7a4163933cf": {
+      "source": "最早在前",
+      "context": "window_commands"
+    },
+    "ui.1dcd0ac9c1ff": {
+      "source": "更多筛选条件",
+      "context": "window_commands"
+    },
+    "ui.534f96dc4b7f": {
+      "source": "保存为智能文件夹",
+      "context": "window_commands"
+    },
+    "ui.dbdccc3594d6": {
+      "source": "更多筛选",
+      "context": "window_commands"
+    },
+    "ui.1d88411790a4": {
+      "source": "例如 png",
+      "context": "window_commands"
+    },
+    "ui.8068350f3f79": {
+      "source": "文件格式",
+      "context": "window_commands"
+    },
+    "ui.e57c5798603a": {
+      "source": "最小宽度",
+      "context": "window_commands"
+    },
+    "ui.5d1c3d1e2443": {
+      "source": "保存智能集合",
+      "context": "window_commands"
+    },
+    "ui.3c4b8df0f7a4": {
+      "source": "保存当前筛选条件，素材会自动归集。",
+      "context": "window_commands"
+    },
+    "ui.ccdcd6b3f900": {
+      "source": "名称不能为空。",
+      "context": "window_commands"
+    },
+    "ui.c85a99fa4564": {
+      "source": "文件夹名称无效。",
+      "context": "window_commands"
+    },
+    "ui.df21e999333d": {
+      "source": "请选择一个项目进行重命名",
+      "context": "window_commands"
+    },
+    "ui.c5f2173c2e0e": {
+      "source": "已有同名素材，请换一个名称。",
+      "context": "window_commands"
+    },
+    "ui.b61c24a51f54": {
+      "source": "已有同名文件，请换一个名称。",
+      "context": "window_commands"
+    },
+    "ui.84244abc71de": {
+      "source": "新建文件夹",
+      "context": "window_commands"
+    },
+    "ui.56a31ee586a1": {
+      "source": "无法创建文件夹。",
+      "context": "window_commands"
+    },
+    "ui.869e87667b92": {
+      "source": "请只选择文件夹进行移动",
+      "context": "window_commands"
+    },
+    "ui.8b4df5bc0dac": {
+      "source": "请分别选择素材或文件夹进行移动",
+      "context": "window_commands"
+    },
+    "ui.0d6a847af868": {
+      "source": "移动到当前素材库内的文件夹",
+      "context": "window_commands"
+    },
+    "ui.60187b35040b": {
+      "source": "移动文件夹",
+      "context": "window_commands"
+    },
+    "ui.42f902d1c064": {
+      "source": "调整文件夹顺序",
+      "context": "window_commands"
+    },
+    "ui.f6c9f58eabc7": {
+      "source": "已移入回收站",
+      "context": "window_commands"
+    },
+    "ui.8dd606e3950a": {
+      "source": "将 %1 个文件夹及其中的 %2 个素材和其他文件移入 Windows 回收站。\n\n可从 Windows 回收站恢复。",
+      "context": "window_commands"
+    },
+    "ui.780dfc4c1142": {
+      "source": "删除文件夹",
+      "context": "window_commands"
+    },
+    "ui.8cc65b9b8ad0": {
+      "source": "删除并移入 Windows 回收站",
+      "context": "window_commands"
+    },
+    "ui.15e4d722896a": {
+      "source": "已删除 %1 个所选文件夹",
+      "context": "window_commands"
+    },
+    "ui.490c499c19af": {
+      "source": "，已回收 %1 个素材文件",
+      "context": "window_commands"
+    },
+    "ui.e1b3d3024f0f": {
+      "source": "；%1 项未能删除，已保留分类。请关闭占用文件的程序后重试：",
+      "context": "window_commands"
+    },
+    "ui.59695e9d62f3": {
+      "source": "请等待当前后台任务完成。",
+      "context": "window_commands"
+    },
+    "ui.59fa62005698": {
+      "source": "请只选择素材进行 AI 生成检测",
+      "context": "window_commands"
+    },
+    "ui.63142194466b": {
+      "source": "请先选中需要检测的图片。",
+      "context": "window_commands"
+    },
+    "ui.b1a4d6c48dae": {
+      "source": " %1 项",
+      "context": "window_commands"
+    },
+    "ui.a32188a50e3c": {
+      "source": "没有可检测的图片：",
+      "context": "window_commands"
+    },
+    "ui.e6ce8190405a": {
+      "source": "可检测 %1 张，跳过 %2 项。%3\n\n图片将发送给 Sightengine。费用与额度按服务商实际计费；失败或重试也可能产生费用。",
+      "context": "window_commands"
+    },
+    "ui.aab6c5f64108": {
+      "source": "开始检测",
+      "context": "window_commands"
+    },
+    "ui.165fbf83c47a": {
+      "source": "素材已变化，请重新选择检测对象",
+      "context": "window_commands"
+    },
+    "ui.cada50959f54": {
+      "source": "检测已取消",
+      "context": "window_commands"
+    },
+    "ui.e74c2cf614f7": {
+      "source": "检测结束",
+      "context": "window_commands"
+    },
+    "ui.da7920e6855a": {
+      "source": "未完成检测",
+      "context": "window_commands"
+    },
+    "ui.3d18d166ccf5": {
+      "source": "：完成 %1 张，跳过 %2 项，未处理 %3 张",
+      "context": "window_commands"
+    },
+    "ui.722140d8a0f4": {
+      "source": "。请检查账号、额度或网络后重试。",
+      "context": "window_commands"
+    },
+    "ui.2c670537a632": {
+      "source": "请只选择标签进行删除",
+      "context": "window_commands"
+    },
+    "ui.e434b8ca7867": {
+      "source": "请分别选择文件或文件夹进行删除",
+      "context": "window_commands"
+    },
+    "ui.30f442a75361": {
+      "source": "彻底删除？",
+      "context": "window_commands"
+    },
+    "ui.ebb4f99e7357": {
+      "source": "将永久删除 %1 个文件夹和 %2 个素材。\n\n不会移入 Windows 回收站，无法恢复或撤销。",
+      "context": "window_commands"
+    },
+    "ui.7aa6d0ef5feb": {
+      "source": "彻底删除",
+      "context": "window_commands"
+    },
+    "ui.046335d5457a": {
+      "source": "文件夹已变化，请重新确认",
+      "context": "window_commands"
+    },
+    "ui.d0e8fb7595f9": {
+      "source": "所选项目已变化，请重新确认",
+      "context": "window_commands"
+    },
+    "ui.a777be3c246c": {
+      "source": "已彻底删除 %1 个文件夹、%2 个素材",
+      "context": "window_commands"
+    },
+    "ui.5cf2ae36b6ae": {
+      "source": "，%1 项失败，已保留在回收站",
+      "context": "window_commands"
+    },
+    "ui.d8699e47ba0b": {
+      "source": "批量编辑标签",
+      "context": "window_commands"
+    },
+    "ui.7ec945aac426": {
+      "source": "为 %1 个素材编辑标签",
+      "context": "window_commands"
+    },
+    "ui.c06e1f391a98": {
+      "source": "添加到现有标签",
+      "context": "window_commands"
+    },
+    "ui.6a343060c4b8": {
+      "source": "移除指定标签",
+      "context": "window_commands"
+    },
+    "ui.f5395abe93f6": {
+      "source": "替换所有标签",
+      "context": "window_commands"
+    },
+    "ui.c68c53bde9b0": {
+      "source": "输入标签，以逗号或中文逗号分隔",
+      "context": "window_commands"
+    },
+    "ui.766aa1849601": {
+      "source": "只修改所选素材的标签，不改动图片。可按 Ctrl+Z 撤销。",
+      "context": "window_commands"
+    },
+    "ui.63c73c4730f4": {
+      "source": "应用",
+      "context": "window_commands"
+    },
+    "ui.63a8472bf485": {
+      "source": "替换会移除原有标签；留空会清空所选素材的标签。可按 Ctrl+Z 撤销。",
+      "context": "window_commands"
+    },
+    "ui.72c56dad23f5": {
+      "source": "请分别选择素材或文件夹进行复制",
+      "context": "window_commands"
+    },
+    "ui.b303896ed4ee": {
+      "source": "剪贴板_",
+      "context": "window_commands"
+    },
+    "ui.8f7681048732": {
+      "source": "粘贴图片",
+      "context": "window_commands"
+    },
+    "ui.cf1e5e9462cd": {
+      "source": "粘贴结果：添加 %1 项，失败 %2 项",
+      "context": "window_commands"
+    },
+    "ui.80b55d623065": {
+      "source": "。请检查图片链接或网络后重试。",
+      "context": "window_commands"
+    },
+    "ui.a46f1f742a01": {
+      "source": "请分别选择素材或文件夹打开",
+      "context": "window_commands"
+    },
+    "ui.6ea8a6770966": {
+      "source": "请选择素材导出整理信息",
+      "context": "window_commands"
+    },
+    "ui.6e6050f098f3": {
+      "source": "备份当前库 %1 项整理信息",
+      "context": "window_commands"
+    },
+    "ui.6edbb1e35bcd": {
+      "source": "导出所选 %1 项整理信息",
+      "context": "window_commands"
+    },
+    "ui.912b2f216ec1": {
+      "source": "导出当前视图 %1 项整理信息",
+      "context": "window_commands"
+    },
+    "ui.38f767098913": {
+      "source": "已导出 %1 项整理信息",
+      "context": "window_commands"
+    },
+    "ui.d8df668097e9": {
+      "source": "打开位置",
+      "context": "window_commands"
+    },
+    "ui.78eb57fbcd6c": {
+      "source": "导出整理信息",
+      "context": "window_commands"
+    },
+    "ui.0d7e69d48157": {
+      "source": "_整理信息.json",
+      "context": "window_commands"
+    },
+    "ui.37380cad9051": {
+      "source": "素材整理.json",
+      "context": "window_commands"
+    },
+    "ui.fb36f6a8600c": {
+      "source": "JSON 整理信息 (*.json);;CSV 表格 (*.csv)",
+      "context": "window_commands",
+      "structure": "file_filter"
+    },
+    "ui.475d8eef9eec": {
+      "source": "导入整理信息",
+      "context": "window_commands"
+    },
+    "ui.468a4df23843": {
+      "source": "已更新 %1 项整理信息，未匹配 %2 项",
+      "context": "window_commands"
+    },
+    "ui.fb71e069517e": {
+      "source": "后续已有其他操作，请用 Ctrl+Z 按顺序撤销。",
+      "context": "window_commands"
+    },
+    "ui.5c991a2e95d2": {
+      "source": "JSON 整理信息 (*.json)",
+      "context": "window_commands",
+      "structure": "file_filter"
+    },
+    "ui.5e83540cf729": {
+      "source": "请选择素材导出副本",
+      "context": "window_commands"
+    },
+    "ui.d88632e6a753": {
+      "source": "导出所选 %1 项副本（保留目录层级）",
+      "context": "window_commands"
+    },
+    "ui.13d55db05908": {
+      "source": "导出已取消，保留 %1 个副本",
+      "context": "window_commands"
+    },
+    "ui.cd8da5aa3891": {
+      "source": "已导出 %1 个副本",
+      "context": "window_commands"
+    },
+    "ui.8ed5042bd941": {
+      "source": "未能导出副本，完成 %1 项",
+      "context": "window_commands"
+    },
+    "ui.f85ff6a48fa8": {
+      "source": "，失败 %1 项，跳过 %2 项，未处理 %3 项",
+      "context": "window_commands"
+    },
+    "ui.5a295f8780e6": {
+      "source": "导出素材副本",
+      "context": "window_commands"
+    },
+    "ui.31e6150da2b3": {
+      "source": "导入素材",
+      "context": "window_commands"
+    },
+    "ui.2ba00523c712": {
+      "source": "已选择素材和文件夹，请分别操作",
+      "context": "window_commands"
+    },
+    "ui.5288519d856d": {
+      "source": "清除选择",
+      "context": "window_commands"
+    },
+    "ui.13d61fea9f17": {
+      "source": "预览",
+      "context": "window_commands"
+    },
+    "ui.037c31ec9ecf": {
+      "source": "在文件夹中显示",
+      "context": "window_commands"
+    },
+    "ui.b36c92af6f54": {
+      "source": "收藏所选素材",
+      "context": "window_commands"
+    },
+    "ui.a349b2ae883a": {
+      "source": "编辑标签…",
+      "context": "window_commands"
+    },
+    "ui.33d0c997d4da": {
+      "source": "AI 生成检测…",
+      "context": "window_commands"
+    },
+    "ui.b97c49acb930": {
+      "source": "复制路径",
+      "context": "window_commands"
+    },
+    "ui.643e7408e6a7": {
+      "source": "导出…",
+      "context": "window_commands"
+    },
+    "ui.e0534b8a4e46": {
+      "source": "恢复",
+      "context": "window_commands"
+    },
+    "ui.cde81be48e9a": {
+      "source": "导入素材…",
+      "context": "window_commands"
+    },
+    "ui.16956c48e825": {
+      "source": "恢复文件夹",
+      "context": "window_commands"
+    },
+    "ui.fcf8b4bff0df": {
+      "source": "打开文件夹",
+      "context": "window_commands"
+    },
+    "ui.3e612179b140": {
+      "source": "在资源管理器打开",
+      "context": "window_commands"
+    },
+    "ui.b719a1912da4": {
+      "source": "新建子文件夹",
+      "context": "window_commands"
+    },
+    "ui.2a819dba6113": {
+      "source": "重命名 · F2",
+      "context": "window_commands"
+    },
+    "ui.fc6bb436b8ca": {
+      "source": "移动",
+      "context": "window_commands"
+    },
+    "ui.f853a70b1204": {
+      "source": "上移",
+      "context": "window_commands"
+    },
+    "ui.e75e8b4e5c97": {
+      "source": "下移",
+      "context": "window_commands"
+    },
+    "ui.970bced3c542": {
+      "source": "文件夹颜色",
+      "context": "window_commands"
+    },
+    "ui.3b6008a0b767": {
+      "source": "自定义颜色…",
+      "context": "window_commands"
+    },
+    "ui.2f9daa828907": {
+      "source": "删除",
+      "context": "window_commands"
+    },
+    "ui.4e6c9f2205f1": {
+      "source": "已选择不同类型的项目，请分别操作",
+      "context": "window_commands"
+    },
+    "ui.b9372eebc734": {
+      "source": "重命名标签 · F2",
+      "context": "window_commands"
+    },
+    "ui.1eef3179208f": {
+      "source": "AI 合并所选标签…",
+      "context": "window_commands"
+    },
+    "ui.ded8af647154": {
+      "source": "删除所选 %1 个标签 · Del",
+      "context": "window_commands"
+    },
+    "ui.7cc6f12ca30c": {
+      "source": "删除标签 · Del",
+      "context": "window_commands"
+    },
+    "ui.beb17ebe4770": {
+      "source": "删除智能集合",
+      "context": "window_commands"
+    },
+    "ui.0d54184beef2": {
+      "source": "打开当前库文件夹",
+      "context": "window_commands"
+    },
+    "ui.add6917c1111": {
+      "source": "/示例素材",
+      "context": "window_commands"
+    },
+    "ui.9201c9b77c84": {
+      "source": "无法创建示例素材目录。",
+      "context": "window_commands"
+    },
+    "ui.f620edad33aa": {
+      "source": "无法创建示例素材：",
+      "context": "window_commands"
+    },
+    "ui.7af2ef3c7991": {
+      "source": "已有同名标签。",
+      "context": "window_commands"
+    },
+    "ui.89f853cdb528": {
+      "source": "重命名标签",
+      "context": "window_commands"
+    },
+    "ui.d180b16fff63": {
+      "source": "删除所选标签？",
+      "context": "window_commands"
+    },
+    "ui.ba0dca21619b": {
+      "source": "正在统计这些标签引用的素材…",
+      "context": "window_commands"
+    },
+    "ui.2be218c1ebac": {
+      "source": "删除标签",
+      "context": "window_commands"
+    },
+    "ui.f930dad50b45": {
+      "source": "无法读取标签使用情况，请取消后重试。",
+      "context": "window_commands"
+    },
+    "ui.b4ad31dc2484": {
+      "source": "标签使用情况读取失败，尚未删除标签，请重试。",
+      "context": "window_commands"
+    },
+    "ui.13e1d0e8a580": {
+      "source": "引用情况有变化，请核对后重新确认。\n\n",
+      "context": "window_commands"
+    },
+    "ui.a93d1e9d5863": {
+      "source": "删除 %1 个标签：%2\n\n共有 %3 张图片",
+      "context": "window_commands"
+    },
+    "ui.8ab274ae26fa": {
+      "source": " 等",
+      "context": "window_commands"
+    },
+    "ui.94c1d2c0a7a6": {
+      "source": "、%1 个其他素材",
+      "context": "window_commands"
+    },
+    "ui.535f97029e86": {
+      "source": "正在使用这些标签（同一素材只计一次），其中 %1 个在回收站。\n\n只移除当前库中的标签，不删除图片或其他文件，也不影响别的素材库。删除后可按 Ctrl+Z 撤销。",
+      "context": "window_commands"
+    },
+    "ui.e6909055065d": {
+      "source": "这些标签已经没有素材引用，无需删除。",
+      "context": "window_commands"
+    },
+    "ui.d7c203fd70da": {
+      "source": "已删除 %1 个标签，图片仍然保留 · Ctrl+Z 可撤销",
+      "context": "window_commands"
+    },
+    "ui.a34cdcc552cc": {
+      "source": "已删除智能集合",
+      "context": "window_commands"
+    },
+    "ui.25178bd047d5": {
+      "source": "海报设计",
+      "context": "window_commands"
+    },
+    "ui.079219e3a567": {
+      "source": "品牌视觉",
+      "context": "window_commands"
+    },
+    "ui.104abbb9bbf5": {
+      "source": "材质探索",
+      "context": "window_commands"
+    },
+    "ui.2d1cf741da0b": {
+      "source": "视觉实验",
+      "context": "window_commands"
+    },
+    "ui.736c9e1ad5fc": {
+      "source": "示例素材",
+      "context": "window_commands"
+    },
+    "ui.3fae659511f5": {
+      "source": "灵感收集",
+      "context": "window_commands"
+    },
+    "ui.3662a2857ad2": {
+      "source": "高评分灵感",
+      "context": "window_commands"
+    },
+    "ui.0d13da54182c": {
+      "source": "海报灵感",
+      "context": "window_commands"
+    },
+    "ui.ac29e57a46f4": {
+      "source": "最小化",
+      "context": "workspace_widgets"
+    },
+    "ui.4ddb1a2e0183": {
+      "source": "隐藏到托盘",
+      "context": "workspace_widgets"
+    },
+    "ui.7c9691192f1b": {
+      "source": "继续",
+      "context": "workspace_widgets"
+    },
+    "ui.596e7634fb4f": {
+      "source": "素材库菜单",
+      "context": "workspace_widgets"
+    },
+    "ui.d67c6dda0295": {
+      "source": "当前素材库：",
+      "context": "workspace_widgets"
+    },
+    "ui.92992cd4353c": {
+      "source": "\n点击切换素材库",
+      "context": "workspace_widgets"
+    },
+    "ui.03885c3a02cd": {
+      "source": "主文件夹",
+      "context": "workspace_widgets"
+    },
+    "ui.c11330b85234": {
+      "source": "选择",
+      "context": "workspace_widgets"
+    },
+    "ui.f48d334495f6": {
+      "source": "桌面",
+      "context": "workspace_widgets"
+    },
+    "ui.4673a2306165": {
+      "source": "下载",
+      "context": "workspace_widgets"
+    },
+    "ui.2687ccdbb1d2": {
+      "source": "文档",
+      "context": "workspace_widgets"
+    },
+    "ui.d24c10d37db0": {
+      "source": "图片",
+      "context": "workspace_widgets"
+    },
+    "ui.db9514212493": {
+      "source": "音乐",
+      "context": "workspace_widgets"
+    },
+    "ui.c20f7618d330": {
+      "source": "视频",
+      "context": "workspace_widgets"
+    },
+    "ui.7580b1501edb": {
+      "source": "此电脑",
+      "context": "workspace_widgets"
+    },
+    "ui.bda6b0e7a95f": {
+      "source": "%1 星",
+      "context": "workspace_widgets"
+    },
+    "ui.382cb5df5b92": {
+      "source": "清除评分",
+      "context": "workspace_widgets"
+    },
+    "ui.9ccb58c2462b": {
+      "source": "评分不同",
+      "context": "workspace_widgets"
+    },
+    "ui.5edd18451e37": {
+      "source": "一个文件夹就是一个素材库。左上角打开或切换库，左侧只整理当前库。\n\n点击选择；Ctrl 多选；Shift 连选；在空白处拖动框选。\nSpace 预览；预览中左右键切换，滚轮缩放，拖动平移，双击切换适应 / 100%。\nF 收藏；0–5 评分；Ctrl+T 编辑标签；F2 原位重命名。\nDelete 移入回收站；回收站内 Delete 彻底删除；Ctrl+Z / Ctrl+Y 撤销 / 重做。\nCtrl+F 搜索当前库；Ctrl+L 清除筛选。\nCtrl+C 复制原文件；Ctrl+Shift+C 复制路径；Ctrl+V 粘贴。\nCtrl+O 打开素材库；F5 重新扫描；Tab 切换详情面板。\n\n把素材拖到标签即可批量标记；拖到当前库的文件夹即可移动，完成后可以撤销。导入会复制素材到库内，保留外部原件。回收站内可恢复素材；彻底删除无法撤销。",
+      "context": "window_commands"
+    },
+    "settings.language": {
+      "source": "语言",
+      "context": "settings"
+    },
+    "settings.restart_now": {
+      "source": "重新启动以应用",
+      "context": "settings"
+    },
+    "settings.restart_failed": {
+      "source": "无法重新启动，请退出 Ripo 后重新打开。",
+      "context": "settings"
+    },
+    "settings.language_saved": {
+      "source": "语言已保存，重新启动后生效。",
+      "context": "settings"
+    },
+    "task.running": {
+      "source": "正在%1…",
+      "context": "tasks"
+    },
+    "task.completed": {
+      "source": "%1已完成",
+      "context": "tasks"
+    },
+    "task.zero_result": {
+      "source": "%1：没有处理任何项目",
+      "context": "tasks"
+    },
+    "task.result": {
+      "source": "%1：完成 %2 项，失败 %3 项，跳过 %4 项",
+      "context": "tasks"
+    },
+    "ai.usage.quota": {
+      "source": "剩余额度、免费额度和费用以 Sightengine 官网显示为准。可在官网查看用量或调整订阅。",
+      "context": "ai"
+    },
+    "ai.usage.credentials": {
+      "source": "填写账号编号（API User）和密钥（API Secret）。同一账号下增加密钥不会增加额度。",
+      "context": "ai"
+    },
+    "ai.usage.accounts": {
+      "source": "可添加多个账号。全部账号均无法完成检测时，任务会停止并保留已完成结果；检查账号、额度和网络后可重试。",
+      "context": "ai"
+    },
+    "browser.19dbcf201742": {
+      "source": "网页采集脚本已失效，请刷新此网页后重试",
+      "context": "browser"
+    },
+    "browser.d52410972dba": {
+      "source": "采集连接中断，请在插件弹窗中检查连接后重试",
+      "context": "browser"
+    },
+    "browser.3fd47edce45b": {
+      "source": "关闭",
+      "context": "browser"
+    },
+    "browser.d301bc125833": {
+      "source": "关闭提示",
+      "context": "browser"
+    },
+    "browser.b8784c8dd563": {
+      "source": "重试",
+      "context": "browser"
+    },
+    "browser.37a615195930": {
+      "source": "图片保存失败，请重试",
+      "context": "browser"
+    },
+    "browser.18774990ac12": {
+      "source": " · 目标：",
+      "context": "browser"
+    },
+    "browser.8cfd6403f606": {
+      "source": "选中文件夹",
+      "context": "browser"
+    },
+    "browser.42ee2863b6d7": {
+      "source": "根目录",
+      "context": "browser"
+    },
+    "browser.d278f3d759b2": {
+      "source": "图片超过 32 MB",
+      "context": "browser"
+    },
+    "browser.6e0025786a68": {
+      "source": "无法读取图片",
+      "context": "browser"
+    },
+    "browser.7e1a8bdff251": {
+      "source": "请先在 Ripo 中打开一个素材库",
+      "context": "browser"
+    },
+    "browser.b62049dc38ec": {
+      "source": "未连接到 Ripo，请打开软件，并在插件弹窗中检查连接",
+      "context": "browser"
+    },
+    "browser.026afc832e45": {
+      "source": "图片地址无效",
+      "context": "browser"
+    },
+    "browser.ddc0de2f423d": {
+      "source": "图片读取失败",
+      "context": "browser"
+    },
+    "browser.f6ac6b78091e": {
+      "source": "未连接到 Ripo，请打开软件后检查连接",
+      "context": "browser"
+    },
+    "browser.f71de6ec25ee": {
+      "source": "未连接到 Ripo，请打开软件；若仍无法连接，请在 Ripo 设置的“浏览器插件”中检查连接。",
+      "context": "browser"
+    },
+    "browser.d56014499c43": {
+      "source": "无法读取这张图片，请重新拖动。",
+      "context": "browser"
+    },
+    "browser.6cc2e6dd9ce9": {
+      "source": "图片请求返回了网站验证页面",
+      "context": "browser"
+    },
+    "browser.18cf4e09209e": {
+      "source": "作品数据读取失败",
+      "context": "browser"
+    },
+    "browser.cc1bc51fcb38": {
+      "source": "没有可保存的图片",
+      "context": "browser"
+    },
+    "browser.34c087781244": {
+      "source": "网站拒绝下载图片（403），请在作品页完成登录或验证后重新拖动。",
+      "context": "browser"
+    },
+    "browser.9a2ecda77a3a": {
+      "source": "保存图片到 Ripo",
+      "context": "browser"
+    },
+    "browser.1ad6dbc5052b": {
+      "source": "不支持此作品链接",
+      "context": "browser"
+    },
+    "browser.156bc4f810f4": {
+      "source": "未找到这张作品的原图，请打开作品详情页后拖动图片；不会保存缩略图",
+      "context": "browser"
+    },
+    "browser.fec9cb03a634": {
+      "source": "正在连接 Ripo…",
+      "context": "browser"
+    },
+    "browser.1601f4f0137b": {
+      "source": "采集连接中断，请在 Ripo 设置的“浏览器插件”中检查连接",
+      "context": "browser"
+    },
+    "browser.0765c4e23a9d": {
+      "source": "未连接到 Ripo，请先打开软件",
+      "context": "browser"
+    },
+    "browser.1adaedbee21c": {
+      "source": "素材库根目录",
+      "context": "browser"
+    },
+    "browser.b05b24f39579": {
+      "source": "已连接，请先在 Ripo 中打开一个素材库",
+      "context": "browser"
+    },
+    "browser.popup.title": {
+      "source": "Ripo · 图片收集",
+      "context": "browser"
+    },
+    "browser.popup.action_title": {
+      "source": "Ripo 图片收集",
+      "context": "browser"
+    },
+    "browser.popup.guide": {
+      "source": "拖动图片到目标文件夹，或右键图片 → 保存图片到 Ripo。",
+      "context": "browser"
+    },
+    "browser.popup.help": {
+      "source": "使用帮助",
+      "context": "browser"
+    },
+    "browser.popup.help_text": {
+      "source": "首次安装或更新后请刷新已有网页。浏览器设置页、新标签页和插件商店不支持采集，请在普通网页使用。",
+      "context": "browser"
+    },
+    "browser.popup.retry": {
+      "source": "检查连接",
+      "context": "browser"
+    },
+    "browser.manifest.description": {
+      "source": "拖动网页图片到投递面板，保存到 Ripo 当前素材库，保留来源网页。",
+      "context": "browser"
+    },
+    "browser.connected": {
+      "source": "已连接 · %1\n%2",
+      "context": "browser"
+    },
+    "browser.download_failed": {
+      "source": "图片下载失败（%1）",
+      "context": "browser"
+    },
+    "browser.original_failed": {
+      "source": "作品原图读取失败（%1）",
+      "context": "browser"
+    },
+    "browser.saved": {
+      "source": "已保存到 %1 · %2",
+      "context": "browser"
+    },
+    "browser.saving": {
+      "source": "正在保存到 %1…",
+      "context": "browser"
+    },
+    "browser.destination": {
+      "source": " · 目标：%1",
+      "context": "browser"
+    },
+    "error.file_unavailable": {
+      "source": "文件不可用",
+      "context": "errors"
+    },
+    "error.image_metadata_unavailable": {
+      "source": "无法读取图片信息",
+      "context": "errors"
+    },
+    "error.invalid_target": {
+      "source": "目标位置无效",
+      "context": "errors"
+    },
+    "error.cannot_save_clipboard_image": {
+      "source": "无法保存剪贴板图片",
+      "context": "errors"
+    },
+    "error.cannot_write_clipboard_image": {
+      "source": "无法写入剪贴板图片",
+      "context": "errors"
+    },
+    "error.cannot_move": {
+      "source": "无法移动：",
+      "context": "errors"
+    },
+    "error.invalid_rename_operation": {
+      "source": "重命名操作无效",
+      "context": "errors"
+    },
+    "error.duplicate_asset_in_rename_operation": {
+      "source": "重命名列表中有重复素材",
+      "context": "errors"
+    },
+    "error.invalid_move_operation": {
+      "source": "移动操作无效",
+      "context": "errors"
+    },
+    "error.duplicate_asset_in_move_operation": {
+      "source": "移动列表中有重复素材",
+      "context": "errors"
+    },
+    "error.invalid_backup_uid": {
+      "source": "备份标识无效",
+      "context": "errors"
+    },
+    "error.invalid_folder_move": {
+      "source": "文件夹移动操作无效",
+      "context": "errors"
+    },
+    "error.invalid_image_transform": {
+      "source": "图片变换参数无效",
+      "context": "errors"
+    },
+    "error.invalid_image_operation": {
+      "source": "图片编辑操作无效",
+      "context": "errors"
+    },
+    "error.invalid_original_backup_uid": {
+      "source": "原件备份标识无效",
+      "context": "errors"
+    },
+    "error.invalid_cumulative_image_transform": {
+      "source": "图片变换状态无效",
+      "context": "errors"
+    },
+    "error.invalid_logical_path": {
+      "source": "分类路径无效",
+      "context": "errors"
+    },
+    "error.catalog_unavailable": {
+      "source": "无法打开素材索引",
+      "context": "errors"
+    },
+    "error.out_of_memory": {
+      "source": "内存不足",
+      "context": "errors"
+    },
+    "error.invalid_color": {
+      "source": "颜色值无效",
+      "context": "errors"
+    },
+    "error.invalid_tag_operation": {
+      "source": "标签操作无效",
+      "context": "errors"
+    },
+    "error.folder_anchor_missing": {
+      "source": "目标文件夹已不存在",
+      "context": "errors"
+    },
+    "error.unsupported_catalog_method": {
+      "source": "不支持此操作：",
+      "context": "errors"
+    },
+    "error.invalid_rename": {
+      "source": "重命名请求无效",
+      "context": "errors"
+    },
+    "error.invalid_move": {
+      "source": "移动请求无效",
+      "context": "errors"
+    },
+    "error.mixed_library_rename": {
+      "source": "不能跨素材库批量重命名",
+      "context": "errors"
+    },
+    "error.mixed_library_move": {
+      "source": "不能跨素材库批量移动",
+      "context": "errors"
+    },
+    "error.invalid_recycled_folder": {
+      "source": "回收站文件夹无效",
+      "context": "errors"
+    },
+    "error.invalid_recycled_folder_structure": {
+      "source": "回收站文件夹结构无效",
+      "context": "errors"
+    },
+    "error.invalid_recycled_asset": {
+      "source": "回收站素材无效",
+      "context": "errors"
+    },
+    "error.library_unavailable": {
+      "source": "素材库不可用",
+      "context": "errors"
+    },
+    "error.invalid_tombstone_uid": {
+      "source": "已删除素材的标识无效",
+      "context": "errors"
+    },
+    "error.invalid_metadata_directory": {
+      "source": "整理信息目录无效",
+      "context": "errors"
+    },
+    "error.cannot_remove_old_metadata": {
+      "source": "无法移除旧整理信息",
+      "context": "errors"
+    },
+    "error.invalid_asset_uid": {
+      "source": "素材标识无效",
+      "context": "errors"
+    },
+    "error.invalid_library_storage_path": {
+      "source": "素材存储位置无效",
+      "context": "errors"
+    },
+    "error.metadata_directory_unavailable": {
+      "source": "整理信息目录不可用",
+      "context": "errors"
+    },
+    "error.cannot_create_layout_cache": {
+      "source": "无法创建显示索引",
+      "context": "errors"
+    },
+    "error.cannot_update_layout_index": {
+      "source": "无法更新显示索引",
+      "context": "errors"
+    },
+    "error.cannot_save_layout_index": {
+      "source": "无法保存显示索引",
+      "context": "errors"
+    },
+    "error.cannot_read_library_manifest": {
+      "source": "无法读取素材库清单",
+      "context": "errors"
+    },
+    "error.library_identity_changed": {
+      "source": "素材库身份已变化，请重新打开",
+      "context": "errors"
+    },
+    "error.invalid_folder": {
+      "source": "文件夹无效",
+      "context": "errors"
+    },
+    "error.library_is_not_managed": {
+      "source": "此素材库尚未迁移为收纳式管理",
+      "context": "errors"
+    },
+    "error.cannot_create_owned_storage": {
+      "source": "无法创建素材存储目录",
+      "context": "errors"
+    },
+    "error.unsupported_library_format": {
+      "source": "不支持此素材库格式",
+      "context": "errors"
+    },
+    "error.invalid_recycled_folder_identity": {
+      "source": "回收站文件夹标识无效",
+      "context": "errors"
+    },
+    "error.invalid_recycled_folder_path": {
+      "source": "回收站文件夹路径无效",
+      "context": "errors"
+    },
+    "error.cannot_read_asset_metadata": {
+      "source": "无法读取素材整理信息",
+      "context": "errors"
+    },
+    "error.invalid_asset_metadata_name": {
+      "source": "素材整理信息名称无效",
+      "context": "errors"
+    },
+    "error.invalid_asset_metadata_path": {
+      "source": "素材整理信息位置无效",
+      "context": "errors"
+    },
+    "ui.c4a40ea8fe35": {
+      "source": "、",
+      "context": "window_commands.cpp"
+    },
+    "ui.ad9464da161a": {
+      "source": "，",
+      "context": "window_commands.cpp"
+    },
+    "ui.788f8da11e5c": {
+      "source": "（%1）",
+      "context": "window_commands.cpp"
+    },
+    "selection.assets": {
+      "source": "已选择 %n 个素材",
+      "context": "selection",
+      "plural": true
+    },
+    "python.6e83c3d60ce0": {
+      "source": "插件路径越界",
+      "context": "scripts/browser_support.py"
+    },
+    "python.f335287dc360": {
+      "source": "正在检查插件连接…",
+      "context": "scripts/browser_support.py"
+    },
+    "python.d6e0ae79c1c6": {
+      "source": "插件已准备好，请按上方文字步骤在浏览器中手动安装，完成后点击“检查连接”。",
+      "context": "scripts/browser_support.py"
+    },
+    "python.3d62ec5b5859": {
+      "source": "插件已连接，可以采集网页图片。",
+      "context": "scripts/browser_support.py"
+    },
+    "python.068a7ecf1700": {
+      "source": "未检测到连接。请按安装步骤加载并启用 Ripo 插件，然后检查连接。",
+      "context": "scripts/browser_support.py"
+    },
+    "python.3ec74f86f22b": {
+      "source": "插件准备失败，请确认插件文件夹可以访问后重试。",
+      "context": "scripts/browser_support.py"
+    },
+    "python.03c24e4d41bb": {
+      "source": "等待原生构建超时，请查看 build/cpp/auto-build.log",
+      "context": "scripts/run_cpp.py"
+    },
+    "python.86db798c197c": {
+      "source": "原生源码构建或验证失败，请查看 build/cpp/auto-build.log",
+      "context": "scripts/run_cpp.py"
+    },
+    "python.1d5c2cc2a327": {
+      "source": "Ripo 尚未连接",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.0351ff615833": {
+      "source": "发送到 Ripo 失败",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.a5283e015278": {
+      "source": "Ripo 响应超时",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.48fc86ef252b": {
+      "source": "Ripo 连接已关闭",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.bfdf79cf11e5": {
+      "source": "素材库目录列表过大",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.1e75a633c2c5": {
+      "source": "Ripo 操作失败",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.3d5cf63c2c2a": {
+      "source": "接收尚未完成，请在 Ripo 中检查任务",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.8315a138bf3a": {
+      "source": "图片未加入素材库，请重试",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.1b067396daf8": {
+      "source": "Ripo 启动失败，请打开 Ripo 后重试",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.d278f3d759b2": {
+      "source": "图片超过 32 MB",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.7992a68b3105": {
+      "source": "图片数据格式无效",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.8afb2d127948": {
+      "source": "图片地址不支持，请重新拖动图片",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.46f44a2b771f": {
+      "source": "作品图片地址已失效（404），请刷新作品页后重新拖动。",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.c4c358d05441": {
+      "source": "图片下载连接失败，请检查网络后重试。",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.5f025ab59a28": {
+      "source": "图片为空或超过 32 MB",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.be9b2d4db1fd": {
+      "source": "下载结果不是有效图片，网页可能需要登录或禁止采集",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.d1e1f85b8511": {
+      "source": "网页图片",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.771d51be3589": {
+      "source": "图片_",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.f6ac6b78091e": {
+      "source": "未连接到 Ripo，请打开软件后检查连接",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.3e4982237dbd": {
+      "source": "图片参数无效",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.7e1a8bdff251": {
+      "source": "请先在 Ripo 中打开一个素材库",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.3b841e460cc1": {
+      "source": "Ripo 当前素材库已改变，请重新拖动图片",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.f216cb62a202": {
+      "source": "目标文件夹无效",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.598b9113416a": {
+      "source": "目标文件夹已移动或不可访问，请重新拖动图片",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.6b428bbfe444": {
+      "source": "目标文件夹已移动，请重新拖动图片",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.d257a1fb3da3": {
+      "source": "素材库已改变，请重新拖动图片",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.cf5194f61ea1": {
+      "source": "接收结果尚未确认，请先在 Ripo 中检查后再重试",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.4e24480fe3c5": {
+      "source": "Ripo 版本尚不支持保存结果确认，请重新加载最新源码后重试",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.7474b7364e5a": {
+      "source": "同名图片过多，请更换文件夹",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.db86f11fbc29": {
+      "source": "浏览器连接已关闭",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.8174a6ba159e": {
+      "source": "图片数据过大",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.85dade959621": {
+      "source": "不支持的操作",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.657dfedd5657": {
+      "source": "目录列表过大，请缩小素材库范围",
+      "context": "chrome-extension/native/native_host.py"
+    },
+    "python.933f78a673c8": {
+      "source": "无法检查旧进程：",
+      "context": "launch.py"
+    },
+    "python.3eef29a0c572": {
+      "source": "旧进程尚未结束，请再次启动。",
+      "context": "launch.py"
+    },
+    "python.40b16b15a44d": {
+      "source": "启动器未能完成旧进程检查。",
+      "context": "launch.py"
+    },
+    "browser.dev.title": {
+      "source": "Ripo 插件更新",
+      "context": "browser"
+    },
+    "browser.dev.loading": {
+      "source": "正在加载项目中的最新插件…",
+      "context": "browser"
+    },
+    "browser.dev.use_script": {
+      "source": "请通过项目中的插件更新脚本运行。",
+      "context": "browser"
+    },
+    "browser.dev.unavailable": {
+      "source": "本机连接不可用",
+      "context": "browser"
+    },
+    "browser.dev.reloading": {
+      "source": "已请求重新加载。请以更新脚本显示的新版启动回执为准；此页可以关闭。",
+      "context": "browser"
+    },
+    "python.http_denied": {
+      "source": "网站拒绝下载图片（%1），请在作品页完成登录或验证后重新拖动。",
+      "context": "native"
+    },
+    "python.http_failed": {
+      "source": "图片服务器暂时无法下载（%1），请稍后重试。",
+      "context": "native"
+    },
+    "python.enter_to_close": {
+      "source": "按 Enter 关闭…",
+      "context": "launcher"
+    },
+    "python.browser_folder": {
+      "source": "请选择包含 %1 的文件夹。",
+      "context": "browser executable selection error"
+    },
+    "python.browser_missing": {
+      "source": "在所选文件夹及其子目录中没有找到 %1。",
+      "context": "browser executable selection error"
+    },
+    "python.native_build_required": {
+      "source": "需要先构建并验证主程序。",
+      "context": "bootstrap error"
+    },
+    "python.recovery_copy": {
+      "source": "待接收副本保留在 %1",
+      "context": "Failed receipt; original pending copy preserved"
+    },
+    "folder.icon.star": {
+      "source": "星标",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.heart": {
+      "source": "爱心",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.bookmark": {
+      "source": "书签",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.flag": {
+      "source": "旗帜",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.pushpin": {
+      "source": "图钉",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.trophy": {
+      "source": "奖杯",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.medal": {
+      "source": "奖牌",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.crown": {
+      "source": "皇冠",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.gift": {
+      "source": "礼物",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.gem": {
+      "source": "宝石",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.image": {
+      "source": "图片",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.camera": {
+      "source": "相机",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.video": {
+      "source": "摄像机",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.film": {
+      "source": "场记板",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.music": {
+      "source": "音乐",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.headphones": {
+      "source": "耳机",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.microphone": {
+      "source": "麦克风",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.speaker": {
+      "source": "扬声器",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.palette": {
+      "source": "调色板",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.brush": {
+      "source": "画笔",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.pen": {
+      "source": "钢笔",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.pencil": {
+      "source": "铅笔",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.ruler": {
+      "source": "直尺",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.scissors": {
+      "source": "剪刀",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.layers": {
+      "source": "图层",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.cube": {
+      "source": "立方体",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.sphere": {
+      "source": "球体",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.shapes": {
+      "source": "几何图形",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.typography": {
+      "source": "文字",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.vector": {
+      "source": "矢量节点",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.code": {
+      "source": "代码",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.terminal": {
+      "source": "终端",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.browser": {
+      "source": "浏览器",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.globe": {
+      "source": "地球",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.link": {
+      "source": "链接",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.cloud": {
+      "source": "云",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.database": {
+      "source": "数据库",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.server": {
+      "source": "服务器",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.chip": {
+      "source": "芯片",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.puzzle": {
+      "source": "拼图",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.home": {
+      "source": "房屋",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.building": {
+      "source": "办公楼",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.briefcase": {
+      "source": "公文包",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.bag": {
+      "source": "购物袋",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.cart": {
+      "source": "购物车",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.wallet": {
+      "source": "钱包",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.card": {
+      "source": "银行卡",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.receipt": {
+      "source": "收据",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.chart": {
+      "source": "图表",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.calendar": {
+      "source": "日历",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.clock": {
+      "source": "时钟",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.alarm": {
+      "source": "闹钟",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.check": {
+      "source": "对勾",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.checkbox": {
+      "source": "复选框",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.target": {
+      "source": "目标",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.rocket": {
+      "source": "火箭",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.bulb": {
+      "source": "灯泡",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.lightning": {
+      "source": "闪电",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.gear": {
+      "source": "齿轮",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.wrench": {
+      "source": "扳手",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.book": {
+      "source": "书籍",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.notebook": {
+      "source": "笔记本",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.document": {
+      "source": "文档",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.clipboard": {
+      "source": "剪贴板",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.archive": {
+      "source": "归档箱",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.inbox": {
+      "source": "收件箱",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.mail": {
+      "source": "邮件",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.chat": {
+      "source": "聊天",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.phone": {
+      "source": "电话",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.megaphone": {
+      "source": "扩音器",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.person": {
+      "source": "人物",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.group": {
+      "source": "团队",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.smile": {
+      "source": "笑脸",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.robot": {
+      "source": "机器人",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.gamepad": {
+      "source": "游戏手柄",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.paw": {
+      "source": "爪印",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.cat": {
+      "source": "猫",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.dog": {
+      "source": "狗",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.leaf": {
+      "source": "叶子",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.flower": {
+      "source": "花朵",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.tree": {
+      "source": "树木",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.mountain": {
+      "source": "山峰",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.sun": {
+      "source": "太阳",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.moon": {
+      "source": "月亮",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.umbrella": {
+      "source": "雨伞",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.coffee": {
+      "source": "咖啡",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.food": {
+      "source": "餐饮",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.cake": {
+      "source": "蛋糕",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.airplane": {
+      "source": "飞机",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.car": {
+      "source": "汽车",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.train": {
+      "source": "火车",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.boat": {
+      "source": "帆船",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.bicycle": {
+      "source": "自行车",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.map": {
+      "source": "地图",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.compass": {
+      "source": "指南针",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.location": {
+      "source": "位置",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.key": {
+      "source": "钥匙",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.lock": {
+      "source": "锁",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.shield": {
+      "source": "盾牌",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icon.warning": {
+      "source": "警告",
+      "context": "Folder icon tooltip and accessible name"
+    },
+    "folder.icons.title": {
+      "source": "文件夹图标",
+      "context": "Folder context menu and icon grid title"
+    },
+    "folder.icons.reset": {
+      "source": "恢复默认图标",
+      "context": "Restore folder shape without changing its color"
+    },
+    "settings.reset.title": {
+      "source": "清除配置",
+      "context": "Test package console utility; backs up local configuration and cache, never deletes library originals."
+    },
+    "settings.reset.running": {
+      "source": "请先从托盘菜单退出 Ripo，再重新运行此文件。",
+      "context": "Test package console utility; backs up local configuration and cache, never deletes library originals."
+    },
+    "settings.reset.empty": {
+      "source": "没有需要清除的配置信息。",
+      "context": "Test package console utility; backs up local configuration and cache, never deletes library originals."
+    },
+    "settings.reset.done": {
+      "source": "配置已重置。下次启动将按首次使用状态打开。",
+      "context": "Test package console utility; backs up local configuration and cache, never deletes library originals."
+    },
+    "settings.reset.backup": {
+      "source": "原配置已备份到：%1",
+      "context": "Test package console utility; backs up local configuration and cache, never deletes library originals."
+    },
+    "settings.reset.failed": {
+      "source": "无法重置配置：%1",
+      "context": "Test package console utility; backs up local configuration and cache, never deletes library originals."
+    },
+    "settings.reset.unsafe": {
+      "source": "配置目录无法安全重置，操作已停止。",
+      "context": "Test package console utility; backs up local configuration and cache, never deletes library originals."
+    },
+    "library.selection_too_broad": {
+      "source": "请选择更接近素材库的文件夹。",
+      "context": "library selection"
+    },
+    "library.multiple_candidates": {
+      "source": "此文件夹内有多个素材库，请选择要打开的库：\n%1",
+      "context": "library selection"
+    },
+    "library.reopen_owned": {
+      "source": "请重新打开此素材库以恢复素材列表。",
+      "context": "library selection"
+    },
+    "python.firefox_package_missing": {
+      "context": "Firefox permanent installation and signing",
+      "source": "Firefox 安装包尚未准备好，请更新 Ripo 后重试。"
+    },
+    "python.firefox_package_invalid": {
+      "context": "Firefox permanent installation and signing",
+      "source": "Firefox 安装包校验失败，请重新获取最新版安装包。"
+    },
+    "python.firefox_sign_tool_missing": {
+      "context": "Firefox permanent installation and signing",
+      "source": "请先安装 Node.js 和 web-ext@9.4.0 签名工具。"
+    },
+    "python.firefox_sign_version_required": {
+      "context": "Firefox permanent installation and signing",
+      "source": "插件内容已更改，请递增扩展版本号后重新签名。"
+    },
+    "python.firefox_sign_credentials_missing": {
+      "context": "Firefox permanent installation and signing",
+      "source": "请在本地凭据文件中填写 Mozilla JWT 签发者和 JWT 私钥。"
+    },
+    "python.firefox_sign_failed": {
+      "context": "Firefox permanent installation and signing",
+      "source": "Mozilla 签名尚未完成，请查看签名日志中的审核或错误状态。"
+    },
+    "gallery.load_failed": {
+      "source": "无法读取此文件夹",
+      "context": "gallery"
+    },
+    "gallery.load_timeout": {
+      "source": "读取超时，请重试",
+      "context": "gallery"
+    },
+    "gallery.retry": {
+      "source": "重试",
+      "context": "gallery"
+    },
+    "installer.running": {
+      "source": "此目录仍有正在运行的进程或文件占用。请关闭相关程序后重试卸载。",
+      "context": "EXE installer: automatic target-directory shutdown, native file-lock guard and retry before any replacement"
+    },
+    "installer.unsafe_directory": {
+      "source": "请选择软件的独立安装文件夹，不要选择磁盘根目录、Windows 目录、用户主目录或包含链接跳转的目录。",
+      "context": "EXE installer"
+    },
+    "screenshot.name": {
+      "source": "截屏",
+      "context": "screenshots"
+    },
+    "screenshot.shortcut": {
+      "source": "截屏快捷键",
+      "context": "screenshots"
+    },
+    "screenshot.help": {
+      "source": "直接截取鼠标所在的整块屏幕，保存为 PNG 到当前素材库，并自动归入“截屏”。软件在托盘运行时也可使用快捷键。",
+      "context": "screenshots"
+    },
+    "screenshot.failed": {
+      "source": "截屏失败，请重试。",
+      "context": "screenshots"
+    },
+    "screenshot.library_required": {
+      "source": "请先打开素材库，再截屏。",
+      "context": "screenshots"
+    },
+    "screenshot.saved": {
+      "source": "截屏已保存到素材库。",
+      "context": "screenshots"
+    },
+    "screenshot.shortcut_conflict": {
+      "source": "该快捷键已用于另一项操作，请换一个。",
+      "context": "screenshots"
+    },
+    "screenshot.empty": {
+      "source": "还没有截屏",
+      "context": "screenshots"
+    },
+    "screenshot.empty_help": {
+      "source": "点击工具栏的截屏按钮，或在“设置 → 常规”配置截屏快捷键。",
+      "context": "screenshots"
+    },
+    "error.image_files_only": {
+      "source": "仅支持导入图片、矢量、设计源文件、视频和音频。"
+    },
+    "about.action": {
+      "source": "关于",
+      "context": "about and startup announcement"
+    },
+    "announcement.title": {
+      "source": "公告",
+      "context": "about and startup announcement"
+    },
+    "announcement.loading": {
+      "source": "正在检查公告…",
+      "context": "about and startup announcement"
+    },
+    "announcement.empty": {
+      "source": "暂无公告。",
+      "context": "about and startup announcement"
+    },
+    "announcement.unavailable": {
+      "source": "暂时无法获取公告，联网后可重试。",
+      "context": "about and startup announcement"
+    },
+    "announcement.refresh": {
+      "source": "刷新公告",
+      "context": "about and startup announcement"
+    },
+    "video.kind": {
+      "source": "视频",
+      "context": "video_player"
+    },
+    "video.play": {
+      "source": "播放（Space）",
+      "context": "video_player"
+    },
+    "video.pause": {
+      "source": "暂停（Space）",
+      "context": "video_player"
+    },
+    "video.replay": {
+      "source": "重新播放",
+      "context": "video_player"
+    },
+    "video.backward": {
+      "source": "后退 5 秒（←）",
+      "context": "video_player"
+    },
+    "video.forward": {
+      "source": "前进 5 秒（→）",
+      "context": "video_player"
+    },
+    "video.loop": {
+      "source": "循环播放（L）",
+      "context": "video_player"
+    },
+    "video.speed": {
+      "source": "播放速度",
+      "context": "video_player"
+    },
+    "video.mute": {
+      "source": "静音（M）",
+      "context": "video_player"
+    },
+    "video.unmute": {
+      "source": "取消静音（M）",
+      "context": "video_player"
+    },
+    "video.volume": {
+      "source": "音量",
+      "context": "video_player"
+    },
+    "video.seek": {
+      "source": "播放进度；拖动或点击以跳转",
+      "context": "video_player"
+    },
+    "video.surface_hint": {
+      "source": "点击画面播放或暂停",
+      "context": "video_player"
+    },
+    "video.retry": {
+      "source": "重试",
+      "context": "video_player"
+    },
+    "video.external": {
+      "source": "使用系统播放器打开",
+      "context": "video_player"
+    },
+    "video.keys": {
+      "source": "Space 播放 / 暂停　← → 跳转 5 秒　↑ ↓ 音量　Shift + ← → 切换素材　Esc 返回",
+      "context": "video_player"
+    },
+    "video.error": {
+      "source": "无法播放",
+      "context": "video_player"
+    },
+    "video.loading": {
+      "source": "正在加载",
+      "context": "video_player"
+    },
+    "video.buffering": {
+      "source": "正在缓冲",
+      "context": "video_player"
+    },
+    "video.ended": {
+      "source": "播放结束",
+      "context": "video_player"
+    },
+    "video.playing": {
+      "source": "正在播放",
+      "context": "video_player"
+    },
+    "video.paused": {
+      "source": "已暂停",
+      "context": "video_player"
+    },
+    "video.error_detail": {
+      "source": "暂时无法播放此视频。文件可能已损坏，或其编码不受支持。可以重试，或使用系统播放器打开。",
+      "context": "video_player"
+    },
+    "video.loading_detail": {
+      "source": "正在准备视频画面…",
+      "context": "video_player"
+    },
+    "video.close": {
+      "source": "返回素材网格（Esc）",
+      "context": "video_player"
+    },
+    "bili.invalid_url": {
+      "source": "不是有效的 B 站视频或合集链接。",
+      "context": "bilibili"
+    },
+    "bili.disk_error": {
+      "source": "无法写入视频文件，请检查磁盘空间和权限。",
+      "context": "bilibili"
+    },
+    "bili.response_limit": {
+      "source": "响应过大，已停止处理。",
+      "context": "bilibili"
+    },
+    "bili.transfer": {
+      "source": "已下载 %1 / %2 MB",
+      "context": "bilibili"
+    },
+    "bili.http_error": {
+      "source": "B 站连接失败（HTTP %1），请稍后重试。",
+      "context": "bilibili"
+    },
+    "bili.credential_error": {
+      "source": "无法保存或清除本机加密登录信息。",
+      "context": "bilibili"
+    },
+    "bili.login_failed": {
+      "source": "B 站登录未成功，请重新扫码。",
+      "context": "bilibili"
+    },
+    "bili.api_error": {
+      "source": "B 站返回了无效的视频信息。",
+      "context": "bilibili"
+    },
+    "bili.api_code": {
+      "source": "B 站拒绝了请求（%1），请检查账号权限或稍后重试。",
+      "context": "bilibili"
+    },
+    "bili.ffmpeg_missing": {
+      "source": "视频合并组件缺失，请修复软件依赖。",
+      "context": "bilibili"
+    },
+    "bili.resolving": {
+      "source": "正在分析 B 站链接…",
+      "context": "bilibili"
+    },
+    "bili.unavailable": {
+      "source": "该视频当前没有可下载的完整音视频，请检查账号权限。",
+      "context": "bilibili"
+    },
+    "bili.part_missing": {
+      "source": "链接指定的分 P 不存在。",
+      "context": "bilibili"
+    },
+    "bili.restricted": {
+      "source": "该视频为试看或受保护内容，无法下载完整视频。",
+      "context": "bilibili"
+    },
+    "bili.subtitle_error": {
+      "source": "字幕内容无效，未导入不完整的视频。",
+      "context": "bilibili"
+    },
+    "bili.target_missing": {
+      "source": "原目标素材库或文件夹已不可用，请重新投递。",
+      "context": "bilibili"
+    },
+    "bili.choose": {
+      "source": "选择要下载的分 P／单集",
+      "context": "bilibili"
+    },
+    "bili.video_transfer": {
+      "source": "正在下载视频画面…",
+      "context": "bilibili"
+    },
+    "bili.audio_transfer": {
+      "source": "正在下载声音…",
+      "context": "bilibili"
+    },
+    "bili.subtitle_transfer": {
+      "source": "正在下载字幕…",
+      "context": "bilibili"
+    },
+    "bili.muxing": {
+      "source": "正在合并视频、声音和字幕…",
+      "context": "bilibili"
+    },
+    "bili.mux_error": {
+      "source": "视频合并失败，未导入不完整文件。",
+      "context": "bilibili"
+    },
+    "bili.settings_title": {
+      "source": "B 站视频",
+      "context": "bilibili"
+    },
+    "bili.settings_description": {
+      "source": "拖拽视频链接到插件投递窗口，或在素材区按 Ctrl+V 粘贴链接，下载到目标文件夹。仅保存视频、声音和可用字幕，不下载封面、弹幕或其他附件。清晰度取决于该账号可用的权限。",
+      "context": "bilibili"
+    },
+    "bili.not_logged_in": {
+      "source": "尚未登录 B 站",
+      "context": "bilibili"
+    },
+    "bili.login_intro": {
+      "source": "使用自己的 B 站账号扫码登录。登录信息仅在本机加密保存，可随时退出。",
+      "context": "bilibili"
+    },
+    "bili.login": {
+      "source": "扫码登录",
+      "context": "bilibili"
+    },
+    "bili.logout": {
+      "source": "退出此账号",
+      "context": "bilibili"
+    },
+    "bili.login_network": {
+      "source": "登录连接失败，请重新生成二维码。",
+      "context": "bilibili"
+    },
+    "bili.account": {
+      "source": "已登录：%1",
+      "context": "bilibili"
+    },
+    "bili.logged_in": {
+      "source": "登录信息已在本机加密保存，下载时使用账号可用的最高清晰度。",
+      "context": "bilibili"
+    },
+    "bili.relogin": {
+      "source": "更换账号／重新登录",
+      "context": "bilibili"
+    },
+    "bili.scan": {
+      "source": "请使用哔哩哔哩 App 扫描二维码",
+      "context": "bilibili"
+    },
+    "bili.confirm": {
+      "source": "已扫码，请在手机上确认登录",
+      "context": "bilibili"
+    },
+    "bili.expired": {
+      "source": "二维码已过期，请刷新后重新扫码。",
+      "context": "bilibili"
+    },
+    "bili.generating": {
+      "source": "正在生成登录二维码…",
+      "context": "bilibili"
+    },
+    "bili.refresh_qr": {
+      "source": "刷新二维码",
+      "context": "bilibili"
+    },
+    "bili.cancelled": {
+      "source": "已取消下载",
+      "context": "bilibili"
+    },
+    "bili.downloading": {
+      "source": "下载 B 站视频",
+      "context": "bilibili"
+    },
+    "bili.choose_description": {
+      "source": "此链接包含多个分 P／单集。仅下载勾选的内容；取消不会开始下载。",
+      "context": "bilibili"
+    },
+    "bili.select_all": {
+      "source": "全选",
+      "context": "bilibili"
+    },
+    "bili.cancel": {
+      "source": "取消",
+      "context": "bilibili"
+    },
+    "bili.download_selected": {
+      "source": "下载选中项",
+      "context": "bilibili"
+    },
+    "bili.selected_count": {
+      "source": "已选 %1 / %2 项",
+      "context": "bilibili"
+    },
+    "bili.downloads": {
+      "source": "下载列表",
+      "context": "bilibili"
+    },
+    "bili.queued": {
+      "source": "等待下载",
+      "context": "bilibili"
+    },
+    "bili.complete": {
+      "source": "下载完成",
+      "context": "bilibili"
+    },
+    "bili.failed": {
+      "source": "下载失败",
+      "context": "bilibili"
+    },
+    "bili.cancelling": {
+      "source": "正在取消…",
+      "context": "bilibili"
+    },
+    "bili.download_summary": {
+      "source": "下载 %1 / %2",
+      "context": "bilibili"
+    },
+    "video.subtitles": {
+      "source": "字幕",
+      "context": "video_player"
+    },
+    "video.subtitles_off": {
+      "source": "关闭字幕",
+      "context": "video_player"
+    },
+    "video.subtitle_track": {
+      "source": "字幕 %1",
+      "context": "video_player"
+    },
+    "browser.bili_invalid": {
+      "source": "不是有效的 B 站视频或合集链接。",
+      "context": "browser"
+    },
+    "browser.bili_queued": {
+      "source": "已交给 Ripo，下载进度和分 P 选择请在软件中查看。",
+      "context": "browser"
+    },
+    "audio.kind": {
+      "source": "音频",
+      "context": "audio_player"
+    },
+    "audio.local_track": {
+      "source": "本地音频",
+      "context": "audio_player"
+    },
+    "audio.bitrate": {
+      "source": "%1 kbps",
+      "context": "audio_player"
+    },
+    "audio.loading_detail": {
+      "source": "正在读取音频信息…",
+      "context": "audio_player"
+    },
+    "audio.error_detail": {
+      "source": "暂时无法播放此音频。文件可能已损坏，或其编码不受支持。可以重试，或使用系统播放器打开。",
+      "context": "audio_player"
+    },
+    "xhs.invalid": {
+      "source": "不是有效的小红书笔记或媒体地址。",
+      "context": "xiaohongshu"
+    },
+    "xhs.unavailable": {
+      "source": "无法读取这篇笔记的原图或视频。请在浏览器中打开该笔记，完成网站要求的登录或校验后，再拖拽重试。",
+      "context": "xiaohongshu"
+    },
+    "xhs.too_large": {
+      "source": "笔记媒体文件过大：图片上限 32 MB，视频上限 2 GB。",
+      "context": "xiaohongshu"
+    },
+    "xhs.http": {
+      "source": "小红书媒体下载失败（HTTP %1）。请重新打开笔记后重试。",
+      "context": "xiaohongshu"
+    },
+    "xhs.video": {
+      "source": "正在下载笔记视频",
+      "context": "xiaohongshu"
+    },
+    "xhs.image": {
+      "source": "正在下载笔记的第一张图片",
+      "context": "xiaohongshu"
+    },
+    "xhs.importing": {
+      "source": "正在将笔记媒体加入素材库",
+      "context": "xiaohongshu"
+    },
+    "xhs.downloading": {
+      "source": "小红书笔记下载",
+      "context": "xiaohongshu"
+    },
+    "xhs.queued": {
+      "source": "已加入下载队列，进度可在 Ripo 底部查看。图组仅保存第一张，视频笔记保存视频。",
+      "context": "xiaohongshu"
+    },
+    "import.ask_delete_originals": {
+      "source": "询问删除原件",
+      "context": "local_import"
+    },
+    "import.ask_delete_help": {
+      "source": "仅从电脑拖入文件时询问。可保留原件并导入，或确认移动原件；关闭此选项时始终复制并保留原件。",
+      "context": "local_import"
+    },
+    "import.move_question": {
+      "source": "是否移动本次拖入的原件？\n同磁盘直接移动；不同磁盘先复制并校验，成功后删除原件。仅处理支持导入的文件。\n也可以保留原件并导入。取消或关闭不会导入。",
+      "context": "local_import"
+    },
+    "import.move_action": {
+      "source": "移动原件",
+      "context": "local_import"
+    },
+    "import.keep_action": {
+      "source": "保留原件并导入",
+      "context": "local_import"
+    },
+    "import.move_failed": {
+      "source": "无法转移文件：%1",
+      "context": "local_import"
+    },
+    "import.source_changed": {
+      "source": "原件在复制过程中发生变化，已保留原件并停止该文件导入：%1",
+      "context": "local_import"
+    },
+    "import.original_retained": {
+      "source": "文件已导入，但原件未能安全删除，已保留：%1",
+      "context": "local_import"
+    },
+    "import.recovery": {
+      "source": "恢复原件失败，文件已保留在：%1",
+      "context": "local_import"
+    },
+    "import.library_source": {
+      "source": "不能移动已经位于素材库中的原件。请从软件内部移动素材，或选择保留原件并导入。",
+      "context": "local_import"
+    },
+    "import.moving": {
+      "source": "正在移动并导入：%1",
+      "context": "local_import"
+    },
+    "xhs.muxing": {
+      "source": "正在合并笔记视频和声音…",
+      "context": "xiaohongshu"
+    },
+    "installer.running_update": {
+      "source": "安装器已尝试退出 Ripo 并关闭占用此目录的后台进程，但仍有文件被占用或目录不可写。尚未替换任何文件。请关闭相关程序或检查目录权限后重试。",
+      "context": "EXE installer: automatic target-directory shutdown, native file-lock guard and retry before any replacement"
+    },
+    "installer.force_close": {
+      "source": "重新检测并关闭占用进程",
+      "context": "EXE installer: automatic target-directory shutdown, native file-lock guard and retry before any replacement"
+    },
+    "installer.force_close_failed": {
+      "source": "仍无法释放此目录的全部文件占用，或目录不可写。尚未替换任何文件。请关闭相关程序或检查目录权限后重试。",
+      "context": "EXE installer: automatic target-directory shutdown, native file-lock guard and retry before any replacement"
+    },
+    "notes.title": {
+      "source": "快速笔记本",
+      "context": "quick_notebook"
+    },
+    "notes.shortcut": {
+      "source": "快速笔记本快捷键",
+      "context": "quick_notebook"
+    },
+    "notes.new": {
+      "source": "新建笔记",
+      "context": "quick_notebook"
+    },
+    "notes.delete": {
+      "source": "删除笔记",
+      "context": "quick_notebook"
+    },
+    "notes.size": {
+      "source": "字号",
+      "context": "quick_notebook"
+    },
+    "notes.bold": {
+      "source": "加粗",
+      "context": "quick_notebook"
+    },
+    "notes.color": {
+      "source": "文字颜色",
+      "context": "quick_notebook"
+    },
+    "notes.entries": {
+      "source": "笔记条目",
+      "context": "quick_notebook"
+    },
+    "notes.content": {
+      "source": "笔记内容",
+      "context": "quick_notebook"
+    },
+    "notes.untitled": {
+      "source": "未命名笔记",
+      "context": "quick_notebook"
+    },
+    "notes.placeholder": {
+      "source": "随手记录…",
+      "context": "quick_notebook"
+    },
+    "notes.saving": {
+      "source": "正在保存…",
+      "context": "quick_notebook"
+    },
+    "notes.saved": {
+      "source": "已自动保存到当前素材库",
+      "context": "quick_notebook"
+    },
+    "notes.save_failed": {
+      "source": "保存失败，请检查素材库是否可写。内容仍保留在窗口中，关闭前请重试。",
+      "context": "quick_notebook"
+    },
+    "notes.load_failed": {
+      "source": "无法读取笔记文件，原文件未改动。请检查文件内容和读取权限。",
+      "context": "quick_notebook"
+    },
+    "notes.locked": {
+      "source": "无法打开笔记：素材库不可访问，或笔记已在另一个 Ripo 实例中打开。",
+      "context": "quick_notebook"
+    },
+    "notes.no_library": {
+      "source": "请先打开一个素材库，再使用快速笔记本。",
+      "context": "quick_notebook"
+    }
+  }
+}

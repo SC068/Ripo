@@ -1,0 +1,11 @@
+{
+  "extension_name": {
+    "message": "Ripo ·Collection d'images"
+  },
+  "extension_description": {
+    "message": "Faites glisser l'image de la page Web vers le panneau de diffusion pour l'enregistrer dans la bibliothèque de métrage actuelle de Ripo, en conservant la page source."
+  },
+  "extension_action_title": {
+    "message": "Collection d'images Ripo"
+  }
+}

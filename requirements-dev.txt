@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=8
+packaging>=23
+certifi>=2024.8.30

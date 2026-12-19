@@ -1,0 +1,11 @@
+{
+  "extension_name": {
+    "message": "Ripo ·Photo collection"
+  },
+  "extension_description": {
+    "message": "Drag the web page image to the Delivery panel, save it to Ripo's current asset library, and keep the source web page."
+  },
+  "extension_action_title": {
+    "message": "Ripo Photo Collection"
+  }
+}

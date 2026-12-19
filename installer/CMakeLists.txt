@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.24)
+project(RipoUpdateGuard LANGUAGES CXX)
+add_executable(ripo_update_guard update_guard.cpp)
+target_compile_features(ripo_update_guard PRIVATE cxx_std_17)
+target_compile_definitions(ripo_update_guard PRIVATE UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
+target_compile_options(ripo_update_guard PRIVATE /W4 /utf-8 /EHsc)
+set_property(TARGET ripo_update_guard PROPERTY MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>")
+target_link_libraries(ripo_update_guard PRIVATE Rstrtmgr Psapi Bcrypt Shell32 Advapi32)

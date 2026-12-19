@@ -1,0 +1,11 @@
+{
+  "extension_name": {
+    "message": "Ripo写真コレクション"
+  },
+  "extension_description": {
+    "message": "ページ画像をドロップパネルにドラッグし、Ripoの現在のライブラリに保存し、元のページを保持します。"
+  },
+  "extension_action_title": {
+    "message": "Ripoの写真集"
+  }
+}

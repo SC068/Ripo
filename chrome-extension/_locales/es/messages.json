@@ -1,0 +1,11 @@
+{
+  "extension_name": {
+    "message": "Colección de imágenes de Ripo ·"
+  },
+  "extension_description": {
+    "message": "Arrastre la imagen de la página web al panel de entrega para guardarla en la biblioteca de material actual de Ripo, conservando la página web de origen."
+  },
+  "extension_action_title": {
+    "message": "Colección de imágenes de Ripo"
+  }
+}
