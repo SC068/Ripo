@@ -2,6 +2,10 @@
 
 面向设计师、插画师和创作者的 Windows 本地素材管理工具。
 
+**[下载 Ripo 最新版 · Windows x64](https://github.com/SC068/Ripo/releases/latest/download/Ripo-Setup.exe)**　·　[更新记录与历史版本](https://github.com/SC068/Ripo/releases)
+
+下载后双击 `Ripo-Setup.exe`，按提示完成安装即可使用，无需单独安装 Python 或 Qt。
+
 从网页收下参考图，按项目整理，再用颜色、标签和尺寸找回它们。灵感积累得越多，越需要一个能找到「上周看到的那张蓝色海报」的地方。
 
 ## 从第一张参考图开始
